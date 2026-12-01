@@ -1,0 +1,182 @@
+[
+ {
+  "game": "behind-the-peephole",
+  "location": "back-stair",
+  "verdict": "Does not read as the reference: orange box shaft, no brick, no stair rail, no light pools, no chute box visible"
+ },
+ {
+  "game": "behind-the-peephole",
+  "location": "river-wall",
+  "verdict": "Overview is slabs on grey void; end_open_door tile is empty grey sky over a brown strip, no building, no window"
+ },
+ {
+  "game": "dr-tox-altrulan",
+  "location": "metabolic-city",
+  "verdict": "An empty grey-green hall with a few tiny stalls; none of the reference's vines, roots, arch, plaque or glowing fungus read."
+ },
+ {
+  "game": "dr-tox-fall",
+  "location": "bloom-district",
+  "verdict": "Empty grey canyon between two plain blocks; none of the reference's dense shed market or rooftop; rooftop tile is a flat plain"
+ },
+ {
+  "game": "dr-tox-fall",
+  "location": "spire-gala",
+  "verdict": "No glass wall, lit columns, teal city or table field; four of five tiles show grey wall, a rail or a mirror"
+ },
+ {
+  "game": "dr-tox-rise",
+  "location": "idaho-river-town",
+  "verdict": "Flat grey void: no storefronts, river or water tower in overview; s3_river_town shows only a bike on an empty plain"
+ },
+ {
+  "game": "dr-tox-rise",
+  "location": "spire-plaza",
+  "verdict": "Overview is a grey platform corner; no towers, screens, wet plaza or amber room; both tiles are near-blank"
+ },
+ {
+  "game": "endless-temple",
+  "location": "abyss-edge",
+  "verdict": "Overview is an empty pale-blue field with a thin ledge; no cliff face, cairn or rim light; both tiles near-empty"
+ },
+ {
+  "game": "endless-temple",
+  "location": "deep-desert",
+  "verdict": "Dark grey-brown dusk instead of bleached cream/gold noon; bones tiny; herd_sighting and xandrix_back are empty bands"
+ },
+ {
+  "game": "endless-temple",
+  "location": "pantry",
+  "verdict": "The defining jar-filled shelves are empty; no stove, window or table in frame; warm amber only"
+ },
+ {
+  "game": "endless-temple",
+  "location": "silver-dunes",
+  "verdict": "Moonlit overview is flat navy: no moon, mountains or vines; dunes_day/cairns grey-brown and empty; only evening_camp works"
+ },
+ {
+  "game": "heartstream",
+  "location": "beast-hold",
+  "verdict": "Flat grey, almost featureless; none of the reference's pale pink-lavender mass or red glow above; s3_hold subject is a speck"
+ },
+ {
+  "game": "heartstream",
+  "location": "bloodstream",
+  "verdict": "Red family right and boulders/raft models good, but the river, canyon walls and pool are not readable; frames show a bank edge and a slab wall"
+ },
+ {
+  "game": "heartstream",
+  "location": "heart-atrium",
+  "verdict": "Orange/red mood right, but camera looks at floor and ceiling; the fibre columns and yellow glow are not in frame; s3_heart is nearly a flat pink field"
+ },
+ {
+  "game": "lira-calyx",
+  "location": "harvest-terrace",
+  "verdict": "Washed-out flat yellow plane; no gorge, mountains, river or pond; b3-midlander shows one tiny table on empty yellow"
+ },
+ {
+  "game": "lira-calyx",
+  "location": "harvester-ridge",
+  "verdict": "Grey blob and flat grey floor; rig tiny and cropped at the top; no planks, trees or cliff read; b2-hearing is a blob on a plane"
+ },
+ {
+  "game": "lira-calyx",
+  "location": "spore-weaver-valley",
+  "verdict": "Bright mint floor and large white panels; reference is dark with cyan lightning-lit dead trees, none present"
+ },
+ {
+  "game": "lord-of-the-sea",
+  "location": "boat-deck",
+  "verdict": "Overview is mostly empty wall and fog; s-deck-dinghy shows a long box and a mast from outside and above, not the deck."
+ },
+ {
+  "game": "lord-of-the-sea",
+  "location": "company-lane",
+  "verdict": "The reference's big buoys in a receding line are not there: in the scene tile they are two specks on an empty grey plane."
+ },
+ {
+  "game": "lord-of-the-sea",
+  "location": "lamplit-strait",
+  "verdict": "A near-black slab fills the right half; the lighthouse silhouettes and the dusk glow do not read."
+ },
+ {
+  "game": "lord-of-the-sea",
+  "location": "spice-mouth",
+  "verdict": "The quay, stair and water edge barely read; one big orange box and a small pavilion dominate a monochrome scene."
+ },
+ {
+  "game": "missing-campsites",
+  "location": "creek-trail",
+  "verdict": "Tunnel of green slabs and a pole; no creek, bar, rock or cairn visible; reads as a corridor"
+ },
+ {
+  "game": "missing-campsites",
+  "location": "gravel-clearing",
+  "verdict": "Wedge of green walls and flat plane; no road ribbon, no tents, tiny props; very dark and grey"
+ },
+ {
+  "game": "missing-campsites",
+  "location": "other-entrance",
+  "verdict": "Booth does not appear in either hero tile; overview near-black; reference card only"
+ },
+ {
+  "game": "missing-campsites",
+  "location": "other-side-sites",
+  "verdict": "Tent row, table, boulder and stump not visible; green slab wall, stray tiny props; wrong_forest not showing the trunk pattern"
+ },
+ {
+  "game": "missing-campsites",
+  "location": "van-interior",
+  "verdict": "Cab reads as a cargo box with two box seats; no windscreen view, wheel is a blob, no road beyond, wrong palette (white walls)"
+ },
+ {
+  "game": "people-of-the-bark",
+  "location": "highridge-square",
+  "verdict": "Plaza is a plain brown slab with two drums; no cobbles, huts, rope or valley; c3_thumb is a featureless brown wall"
+ },
+ {
+  "game": "people-of-the-bark",
+  "location": "shadow-edge",
+  "verdict": "Does not read as the reference: striped flat panels with a few tiny cubes, no curved shadow edge, no bark wall; c6_edge shows a single cube"
+ },
+ {
+  "game": "people-of-the-bark",
+  "location": "the-branch",
+  "verdict": "Dark grey cylinder under a navy void: no blue sky, no red foliage, no knot; the knot is a sphere at the end of the branch, props are tiny"
+ },
+ {
+  "game": "stuffed-ones",
+  "location": "car-interior",
+  "verdict": "two box seats and a white wall: no windshield view, no dashboard, no leather, no road"
+ },
+ {
+  "game": "stuffed-ones",
+  "location": "creek-trail",
+  "verdict": "no creek, no canopy, no rocks to speak of: flat plane, two pipes and a grey-green wall"
+ },
+ {
+  "game": "stuffed-ones",
+  "location": "labyrinth",
+  "verdict": "overview is an empty pink room with a rug; the scene tile is a blurry corridor ending in black"
+ },
+ {
+  "game": "stuffed-ones",
+  "location": "overlook-trail",
+  "verdict": "brown wedge, cone trees, a cylinder log; no rock outcrop, no valley, no sunset sky"
+ },
+ {
+  "game": "stuffed-ones",
+  "location": "ridge-path",
+  "verdict": "dark brown wedge under a grey void; no sky, no forest, no sandy path line"
+ },
+ {
+  "game": "wrymwretch",
+  "location": "seabed",
+  "verdict": "Flat teal fill; no monolith, no sea floor, no coral; both overview and s_seabed are unreadable"
+ },
+ {
+  "game": "wrymwretch",
+  "location": "sky-above-realms",
+  "verdict": "Overview and s_first_light/s_end_architect are flat grey fields with one tiny shard; only s_end_dormant shows the six slabs"
+ }
+]
