@@ -118,7 +118,7 @@ export default {
     wrap.className = P + "wrap";
     const css = document.createElement("style");
     css.textContent = `
-.${P}wrap{position:absolute;inset:0;display:flex;flex-direction:column;background:${DEEP};color:${INK};font-family:Georgia,"Times New Roman",serif;user-select:none;-webkit-user-select:none;overflow:hidden}
+.${P}wrap{position:absolute;inset:0;display:flex;flex-direction:column;background:${DEEP};color:${INK};font-family:Georgia,"Times New Roman",serif;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;overflow:hidden}
 .${P}top{flex:0 0 auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:6px 12px;background:${STONE2};border-bottom:4px solid ${STONE3};box-shadow:inset 0 -2px 0 ${STONE};font:600 12px Georgia,serif;letter-spacing:.14em;text-transform:uppercase;color:${INK}}
 .${P}top span{white-space:nowrap}
 .${P}top .${P}sp{flex:1}
@@ -345,7 +345,7 @@ export default {
       lv = level;
       R = buildRoute(level);
       S = { t: 0, breath: makeBreath(`rootway/${level.id}/${seq++}`), allow: 0, rest: null, heard: [], agatheCaught: 0,
-        carry: false, over: false, gapHint: false, braceHint: false, lightSaid: 0, passed: [], stillSaid: false, caughtSaid: {} };
+        agSpans: new Set(), carry: false, over: false, gapHint: false, braceHint: false, lightSaid: 0, passed: [], stillSaid: false, caughtSaid: {} };
       const list = bandList();
       const st = R.start;
       K = { s: st.len - 30, dir: 1, moving: false, bob: 0, brace: null, sit: false };
@@ -439,7 +439,7 @@ export default {
         if (g.kind === "span" && !walkable(g.span, t)) {
           if (!p.caught) {
             p.caught = true;
-            if (p.name === "Agathe Rowe" && lv.n === 2) { S.agatheCaught++; say("The span slackens under Agathe. The vine catches her; she holds on and waits for the next breath. That crossing was not hers alone."); }
+            if (p.name === "Agathe Rowe" && lv.n === 2) { if (S.agSpans.has(g.span.idx)) continue; S.agSpans.add(g.span.idx); S.agatheCaught++; say("The span slackens under Agathe. The vine catches her; she holds on and waits for the next breath. That crossing was not hers alone."); }
             else if (!S.caughtSaid[p.name]) { S.caughtSaid[p.name] = 1; say(`${p.name} is caught on the span as it slackens. The vine holds; nobody falls. The next breath carries them on.`); }
           }
           continue;
@@ -455,7 +455,8 @@ export default {
           if (go && !sp.dry) {
             const rem = remain(sp, t);
             const fresh = eff(sp, t - 0.45) < THR; // the window has only just opened
-            go = rem >= cross + 0.1 || (cross > 2.2 && fresh) || (sp.brace && t < sp.brace.until && rem >= cross * 0.6);
+            // a braced span is stepped onto only if the staff holds it the whole way (Agathe's crossing must be hers)
+            go = rem >= cross + 0.1 || (cross > 2.2 && fresh && !(sp.brace && t < sp.brace.until));
           }
           if (go && cap < n.s1 + 8) go = false; // somewhere to stand on the far side
           if (!go) ns = Math.min(ns, n.s0 - 0.5);
@@ -467,13 +468,14 @@ export default {
       if (lv.n === 2 && !S.carry) {
         const lastSpan = R.segs.filter((g) => g.kind === "span").pop();
         const ag = band.find((p) => p.name === "Agathe Rowe"), br = band.find((p) => p.name === "Bram Ilves");
-        if (ag && br && S.agatheCaught > 0) {
+        // only while both are still short of the last span: he lifts her at its near node, never from mid-span
+        if (ag && br && S.agatheCaught > 0 && br.s <= lastSpan.s0 + 1 && ag.s <= lastSpan.s0 + 1) {
           S.carryWait = lastSpan;
           if (br.s >= lastSpan.s0 - 2 && ag.s >= lastSpan.s0 - 140) {
             S.carry = true; S.carryWait = null; ag.gone = true; br.carry = true; br.sp = 150 * lv.spMul;
             say("Bram lifts Agathe onto his back for the last stretch. Nobody falls.");
           }
-        }
+        } else S.carryWait = null;
       }
       // the Ghost's footprints: on a span ahead that will swell within a breath and a half
       for (const sp of R.spans) {
@@ -600,7 +602,9 @@ export default {
         outcome = own ? "win" : "done";
         text = own
           ? `Agathe Rowe reaches the broken crown on her own feet: every span she crossed was held for her. It is all she wanted. The bells hang over the band in the frame. ${names}${passed}`
-          : `Bram Ilves carries Agathe the last stretch to the crown, Tove beside her father. Nobody fell. ${S.agatheCaught === 1 ? "One span" : S.agatheCaught + " spans"} slackened under her before the crown. ${names}${passed}`;
+          : S.carry
+            ? `Bram Ilves carries Agathe the last stretch to the crown, Tove beside her father. Nobody fell. ${S.agatheCaught === 1 ? "One span" : S.agatheCaught + " spans"} slackened under her before the crown. ${names}${passed}`
+            : `Agathe Rowe reaches the broken crown, but the last span slackened under her: the vine held her until the next breath carried her up. Nobody fell. ${names}${passed}`;
       }
       later(() => { if (!dead) api.end({ outcome, text }); }, RM ? 150 : 900);
     }
@@ -819,7 +823,7 @@ export default {
       if (!S) return;
       const fr = S.t / lv.day;
       const light = fr < 0.3 ? "morning" : fr < 0.55 ? "midday" : fr < 0.85 ? "afternoon" : fr <= 1 ? "evening" : "after dusk";
-      const open = R.rests.filter((r) => r.seg && !r.used).length;
+      const open = R.rests.filter((r) => r.seg && !r.used && r.seg.s1 > K.s).length;
       const txt = `<span><b>${esc(lv.title)}</b></span><span>breath ${flags.steady ? "steady" : "ragged"}</span><span class="${P}sp"></span><span>light: ${light}</span><span>rests ahead ${open}</span><span>heard ${S.heard.length}</span>`;
       if (topEl.__t !== txt) { topEl.__t = txt; topEl.innerHTML = txt; }
       const g = segAt(K.s);
