@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="rubbing-doorplate-paper-t rubbing-doorplate-paper-d">
+<title id="rubbing-doorplate-paper-t">Rubbing: the door's small plate (blank sheet)</title>
+<desc id="rubbing-doorplate-paper-d">Rubbing, the door's small plate (Rubbing 2), low under the garlands: three raised letters, RCC, in a riveted border: a white sheet laid on it, the faint grey impression of what is under showing through, nothing rubbed yet.</desc>
+<defs><filter id="rubbing-doorplate-paper-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves="3" seed="269" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.292"/><feFuncG type="linear" slope="1.292"/><feFuncB type="linear" slope="1.292"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rubbing-doorplate-paper-grain2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="976"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="800" height="600" fill="#F4F1E8" filter="url(#rubbing-doorplate-paper-mat1)"/>
+<rect x="170" y="180" width="460" height="240" rx="8" fill="none" stroke="#d9d3c4" stroke-width="12"/>
+<circle cx="192" cy="202" r="8" fill="#d9d3c4"/>
+<circle cx="608" cy="202" r="8" fill="#d9d3c4"/>
+<circle cx="192" cy="398" r="8" fill="#d9d3c4"/>
+<circle cx="608" cy="398" r="8" fill="#d9d3c4"/>
+<text x="400" y="350" font-size="140" font-family="sans-serif" fill="#d9d3c4" text-anchor="middle" font-weight="bold" letter-spacing="18">RCC</text>
+<rect x="0" y="0" width="800" height="600" filter="url(#rubbing-doorplate-paper-grain2)"/>
+</svg>

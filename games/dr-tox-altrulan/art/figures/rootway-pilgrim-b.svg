@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 200" width="140" height="200" role="img" aria-labelledby="rootway-pilgrim-b-t rootway-pilgrim-b-d">
+<title id="rootway-pilgrim-b-t">Root-way: a pilgrim (walking, hooded and bowed)</title>
+<desc id="rootway-pilgrim-b-d">A second pilgrim glyph, hood drawn forward and head a little bowed, a pack low on the back.</desc>
+<defs><filter id="rootway-pilgrim-b-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="487" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M66.5,36.6 L78.5,32.1 L90.5,38.1 L91.7,55.5 L83.9,66 L97.1,84 L98,153 L105.5,198 L36.5,198 L44,147 L47,84 L57.5,66 L51.5,51Z" fill="#3a3224" opacity="0.3" transform="translate(4 5)"/>
+<g filter="url(#rootway-pilgrim-b-mat1)">
+<path d="M66.5,36.6 L78.5,32.1 L90.5,38.1 L91.7,55.5 L83.9,66 L97.1,84 L98,153 L105.5,198 L36.5,198 L44,147 L47,84 L57.5,66 L51.5,51Z" fill="#DDD3BC"/>
+<rect x="76" y="90" width="24" height="40" rx="8" fill="#d4cab2"/>
+</g>
+</svg>

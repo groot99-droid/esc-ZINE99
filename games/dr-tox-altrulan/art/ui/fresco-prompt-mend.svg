@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 96" width="240" height="96" role="img" aria-labelledby="fresco-prompt-mend-t fresco-prompt-mend-d">
+<title id="fresco-prompt-mend-t">Fresco walk: choice MEND</title>
+<desc id="fresco-prompt-mend-d">A choice at a crack, painted on the plaster: a sinopia-bordered cartouche lettered MEND (trowel lime in while the patch is wet).</desc>
+<defs><filter id="fresco-prompt-mend-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="824" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.279"/><feFuncG type="linear" slope="1.279"/><feFuncB type="linear" slope="1.279"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="fresco-prompt-mend-pig2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="843" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-prompt-mend-mot3" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="975"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-prompt-mend-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="988"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-prompt-mend-grain5" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="890"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="240" height="96" fill="#EDE4D0" filter="url(#fresco-prompt-mend-mat1)"/>
+<g filter="url(#fresco-prompt-mend-pig2)" opacity="0.9">
+<path d="M20,48 Q20,12 60,12 L180,12 Q220,12 220,48 Q220,84 180,84 L60,84 Q20,84 20,48Z" fill="#ead9ae"/>
+<path d="M20,48 Q20,12 60,12 L180,12 Q220,12 220,48 Q220,84 180,84 L60,84 Q20,84 20,48Z" fill="none" stroke="#9A4A30" stroke-width="5"/>
+</g>
+<text x="120" y="60" font-size="30" font-family="serif" fill="#9A4A30" text-anchor="middle" font-weight="bold" letter-spacing="4">MEND</text>
+<g opacity="0.2">
+<rect x="0" y="0" width="240" height="96" fill="#ffffff" filter="url(#fresco-prompt-mend-mot3)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="240" height="96" fill="#b9a98a" filter="url(#fresco-prompt-mend-mot4)"/>
+</g>
+<rect x="0" y="0" width="240" height="96" filter="url(#fresco-prompt-mend-grain5)"/>
+</svg>

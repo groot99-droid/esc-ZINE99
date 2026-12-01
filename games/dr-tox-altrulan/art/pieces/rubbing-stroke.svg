@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 64" width="128" height="64" role="img" aria-labelledby="rubbing-stroke-t rubbing-stroke-d">
+<title id="rubbing-stroke-t">Rubbing: one wax stroke (brush stamp)</title>
+<desc id="rubbing-stroke-d">One short heelball stroke in one direction, ragged at its ends with paper showing in its grain: the stamp the page lays along the player's drag (as a mask or a mark).</desc>
+<defs><clipPath id="rubbing-stroke-clip1"><path d="M8,40 C30,22 90,18 120,24 L118,40 C90,38 40,44 10,52Z"/></clipPath></defs>
+<path d="M8,40 C30,22 90,18 120,24 L118,40 C90,38 40,44 10,52Z" fill="#151311"/>
+<g clip-path="url(#rubbing-stroke-clip1)">
+<path d="M-0.4,-52.7 L149.2,-31.7 M-0.9,-49.2 L148.7,-28.1 M-1.3,-46.4 L148.4,-25.4 M-2,-41.1 L147.6,-20.1 M-2.5,-37.5 L147.1,-16.5 M-3.1,-33.8 L146.6,-12.7 M-3.7,-29.4 L146,-8.3 M-4.3,-25.1 L145.4,-4 M-4.6,-22.4 L145,-1.4 M-5.2,-18.2 L144.4,2.8 M-5.8,-14.4 L143.9,6.6 M-6.6,-8.9 L143.1,12.2 M-6.9,-6.3 L142.7,14.7 M-7.7,-0.9 L142,20.2 M-8.2,2.6 L141.5,23.7 M-8.6,5.7 L141,26.7 M-9.3,10.5 L140.4,31.5 M-9.9,14.9 L139.7,36 M-10.2,17.4 L139.4,38.4 M-10.8,21.7 L138.8,42.7 M-11.5,26 L138.2,47.1 M-11.9,29.5 L137.7,50.5 M-12.7,34.7 L137,55.7 M-13.2,38.5 L136.4,59.5 M-13.6,41.1 L136.1,62.1 M-14.3,46.1 L135.4,67.1 M-14.9,50.4 L134.7,71.5 M-15.5,54.6 L134.2,75.6 M-16,58 L133.7,79.1 M-16.5,61.9 L133.1,82.9 M-17.1,66.4 L132.5,87.4 M-17.5,69 L132.1,90 M-18.2,74.3 L131.4,95.3 M-18.5,76.5 L131.1,97.5 M-19.1,80.3 L130.5,101.4 M-19.9,86.2 L129.7,107.3 M-20.2,88.2 L129.4,109.3 M-21.1,94.3 L128.6,115.3" fill="none" stroke="#F4F1E8" stroke-width="0.8"/>
+</g>
+</svg>

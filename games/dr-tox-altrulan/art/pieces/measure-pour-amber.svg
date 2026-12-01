@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 260" width="160" height="260" role="img" aria-labelledby="measure-pour-amber-t measure-pour-amber-d">
+<title id="measure-pour-amber-t">The Measure: an amber pour</title>
+<desc id="measure-pour-amber-d">A pour of the sacrament from a lip at the top left, falling in a thick amber rope with a glossy light.</desc>
+<defs><filter id="measure-pour-amber-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2" result="b"/><feDiffuseLighting in="b" surfaceScale="3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="b" surfaceScale="3" specularConstant="1" specularExponent="26" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M30,10 C80,0 120,40 120,110 C120,170 110,220 112,250 L100,250 C98,220 106,170 104,110 C104,50 70,20 30,22Z" fill="#D99A2B" filter="url(#measure-pour-amber-mat1)"/>
+<ellipse cx="106" cy="252" rx="20" ry="6" fill="#D99A2B" opacity="0.8"/>
+</svg>

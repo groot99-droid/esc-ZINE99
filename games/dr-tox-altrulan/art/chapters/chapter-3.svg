@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="chapter-3-t chapter-3-d">
+<title id="chapter-3-t">Chapter III: The Breathing City</title>
+<desc id="chapter-3-d">Chapter card 3, The Breathing City: a dressed limestone stele with a carved caption, THE SEVENTH YEAR OF THE BREATH, the chapter's number gilded and its name in V-cut capitals over the place, and in a round-headed niche one object cut in sunk relief: a tower wrapped in vines, the breath's arcs either side, fungus-light points.</desc>
+<defs><filter id="chapter-3-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="241" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.9" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1.5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="chapter-3-mot2" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="661"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><radialGradient id="chapter-3-vig3" cx="50%" cy="50%" r="70%"><stop offset="55%" stop-color="#2a2418" stop-opacity="0"/><stop offset="100%" stop-color="#2a2418" stop-opacity="0.5"/></radialGradient><filter id="chapter-3-mat4" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="671" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.6" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="-7" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="chapter-3-mat5" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b"/><feDiffuseLighting in="b" surfaceScale="-3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="chapter-3-mat6" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="341" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.253"/><feFuncG type="linear" slope="1.253"/><feFuncB type="linear" slope="1.253"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="chapter-3-mat7" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.5" result="b"/><feDiffuseLighting in="b" surfaceScale="-1.4" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="chapter-3-mat8" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.5" result="b"/><feDiffuseLighting in="b" surfaceScale="-1.4" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="b" surfaceScale="-1.4" specularConstant="0.9" specularExponent="14" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><filter id="chapter-3-mat9" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.9" result="b"/><feDiffuseLighting in="b" surfaceScale="-2.2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="0" y="0" width="1280" height="720" fill="#DCD3BF" filter="url(#chapter-3-mat1)"/>
+<g opacity="0.2">
+<rect x="0" y="0" width="1280" height="720" fill="#A89C84" filter="url(#chapter-3-mot2)"/>
+</g>
+<rect x="0" y="0" width="1280" height="720" fill="url(#chapter-3-vig3)"/>
+<path d="M700,650 L700,290 A240.0,200.0 0 0 1 1180,290 L1180,650Z" fill="#cfc4ad" filter="url(#chapter-3-mat4)"/>
+<g filter="url(#chapter-3-mat5)">
+<rect x="870" y="230" width="140" height="380" fill="#8d826b"/>
+<path d="M870.0,270 C920.0,310 960.0,260 1010.0,300" fill="none" stroke="#7b705a" stroke-width="12"/>
+<path d="M870.0,360 C920.0,400 960.0,350 1010.0,390" fill="none" stroke="#7b705a" stroke-width="12"/>
+<path d="M870.0,450 C920.0,490 960.0,440 1010.0,480" fill="none" stroke="#7b705a" stroke-width="12"/>
+<path d="M870.0,540 C920.0,580 960.0,530 1010.0,570" fill="none" stroke="#7b705a" stroke-width="12"/>
+<path d="M830.0,343.0 Q790.0,420 830.0,497.0" fill="none" stroke="#7b705a" stroke-width="6"/>
+<path d="M790.0,315.0 Q750.0,420 790.0,525.0" fill="none" stroke="#7b705a" stroke-width="6"/>
+<path d="M750.0,287.0 Q710.0,420 750.0,553.0" fill="none" stroke="#7b705a" stroke-width="6"/>
+<path d="M1050.0,343.0 Q1090.0,420 1050.0,497.0" fill="none" stroke="#7b705a" stroke-width="6"/>
+<path d="M1090.0,315.0 Q1130.0,420 1090.0,525.0" fill="none" stroke="#7b705a" stroke-width="6"/>
+<path d="M1130.0,287.0 Q1170.0,420 1130.0,553.0" fill="none" stroke="#7b705a" stroke-width="6"/>
+</g>
+<circle cx="957.8" cy="479.4" r="4" fill="#CFE6EA"/>
+<circle cx="958.3" cy="515.5" r="4" fill="#CFE6EA"/>
+<circle cx="889.6" cy="475.6" r="4" fill="#CFE6EA"/>
+<circle cx="998.2" cy="359.7" r="4" fill="#CFE6EA"/>
+<circle cx="881.9" cy="529.9" r="4" fill="#CFE6EA"/>
+<circle cx="884.3" cy="531.7" r="4" fill="#CFE6EA"/>
+<circle cx="971.3" cy="334.8" r="4" fill="#CFE6EA"/>
+<circle cx="897" cy="295.9" r="4" fill="#CFE6EA"/>
+<circle cx="933.4" cy="466" r="4" fill="#CFE6EA"/>
+<circle cx="978.3" cy="453.8" r="4" fill="#CFE6EA"/>
+<circle cx="974.2" cy="427.5" r="4" fill="#CFE6EA"/>
+<circle cx="899.4" cy="418.5" r="4" fill="#CFE6EA"/>
+<circle cx="996.6" cy="480.7" r="4" fill="#CFE6EA"/>
+<circle cx="895.2" cy="278.3" r="4" fill="#CFE6EA"/>
+<rect x="76" y="88" width="560" height="70" rx="6" fill="#000" opacity="0.3"/>
+<rect x="70" y="80" width="560" height="70" rx="6" fill="#DCD3BF" filter="url(#chapter-3-mat6)"/>
+<g filter="url(#chapter-3-mat7)">
+<text x="350" y="126" font-size="22" font-family="serif" fill="#574d3d" text-anchor="middle" letter-spacing="3" font-weight="normal">THE SEVENTH YEAR OF THE BREATH</text>
+</g>
+<g filter="url(#chapter-3-mat8)">
+<text x="72" y="440" font-size="34" font-family="serif" fill="#D9B45A" text-anchor="start" letter-spacing="8" font-weight="bold">CHAPTER III</text>
+</g>
+<g filter="url(#chapter-3-mat9)">
+<text x="68" y="536" font-size="60" font-family="serif" fill="#8a7f69" text-anchor="start" letter-spacing="3" font-weight="bold" textLength="600" lengthAdjust="spacingAndGlyphs">THE BREATHING CITY</text>
+</g>
+<rect x="72" y="628" width="560" height="3" fill="#8a7f69"/>
+</svg>

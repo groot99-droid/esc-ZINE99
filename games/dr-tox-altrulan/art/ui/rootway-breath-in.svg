@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" width="320" height="72" role="img" aria-labelledby="rootway-breath-in-t rootway-breath-in-d">
+<title id="rootway-breath-in-t">Root-way: upper register, the in-breath</title>
+<desc id="rootway-breath-in-d">A panel of the frieze's upper register for the in-breath: carved ripples swelling out wide from a centre, four rings deep.</desc>
+<defs><filter id="rootway-breath-in-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="145" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.5" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rootway-breath-in-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.9" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="253" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3.5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="0" y="0" width="320" height="72" fill="#BDB29A" filter="url(#rootway-breath-in-mat1)"/>
+<g filter="url(#rootway-breath-in-mat2)">
+<ellipse cx="160" cy="36" rx="42" ry="9.6" fill="none" stroke="#E8E0CF" stroke-width="6"/>
+<ellipse cx="160" cy="36" rx="71.4" ry="16.3" fill="none" stroke="#E8E0CF" stroke-width="5"/>
+<ellipse cx="160" cy="36" rx="100.8" ry="23" fill="none" stroke="#E8E0CF" stroke-width="4"/>
+<ellipse cx="160" cy="36" rx="130.2" ry="29.8" fill="none" stroke="#E8E0CF" stroke-width="3"/>
+<rect x="0" y="0" width="320" height="6" fill="#E8E0CF"/>
+<rect x="0" y="66" width="320" height="6" fill="#E8E0CF"/>
+</g>
+</svg>

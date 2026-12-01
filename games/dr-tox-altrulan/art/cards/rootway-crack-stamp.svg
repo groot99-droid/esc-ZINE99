@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 170" width="260" height="170" role="img" aria-labelledby="rootway-crack-stamp-t rootway-crack-stamp-d">
+<title id="rootway-crack-stamp-t">Root-way: crack panel, a stamp and forms; a queue beyond glass (Lucan)</title>
+<desc id="rootway-crack-stamp-d">A small wordless panel: a hand-stamp lifted over a stack of forms on a desk, and behind a pane of glass a row of small upright shapes waiting.</desc>
+<defs><filter id="rootway-crack-stamp-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.7" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="833" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.6" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rootway-crack-stamp-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="833" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.5" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="-3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rootway-crack-stamp-mat3" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.9" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="958" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3.5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="0" y="0" width="260" height="170" fill="#BDB29A" filter="url(#rootway-crack-stamp-mat1)"/>
+<rect x="14" y="14" width="232" height="142" fill="#cdc2aa" filter="url(#rootway-crack-stamp-mat2)"/>
+<g filter="url(#rootway-crack-stamp-mat3)">
+<rect x="30" y="110" width="120" height="12" fill="#e6dec9"/>
+<rect x="44" y="96" width="60" height="8" fill="#e6dec9"/>
+<rect x="48" y="90" width="60" height="8" fill="#e6dec9"/>
+<rect x="52" y="84" width="60" height="8" fill="#e6dec9"/>
+<rect x="62" y="40" width="26" height="20" fill="#e6dec9"/>
+<rect x="70" y="60" width="10" height="18" fill="#e6dec9"/>
+<rect x="58" y="78" width="34" height="8" fill="#e6dec9"/>
+<line x1="166" y1="30" x2="166" y2="146" stroke="#e6dec9" stroke-width="4"/>
+<rect x="180" y="100" width="9" height="40" rx="4" fill="#e6dec9"/>
+<rect x="194" y="100" width="9" height="40" rx="4" fill="#e6dec9"/>
+<rect x="208" y="100" width="9" height="40" rx="4" fill="#e6dec9"/>
+<rect x="222" y="100" width="9" height="40" rx="4" fill="#e6dec9"/>
+</g>
+</svg>

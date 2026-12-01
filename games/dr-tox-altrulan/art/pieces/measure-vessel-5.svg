@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="measure-vessel-5-t measure-vessel-5-d">
+<title id="measure-vessel-5-t">The Measure: the jug (5 lulls, unmarked)</title>
+<desc id="measure-vessel-5-d">The jug, the vessel of 5 lulls, unmarked: red clay dipped in cream slip to a wavy line above the foot, a band of sgraffito lines and zigzags scratched through to the red, a soft glaze sheen; its mouth dark. Nothing on it says how much it holds: the shape is the only mark.</desc>
+<defs><clipPath id="measure-vessel-5-clip1"><path d="M90.0,30 L142.0,30 L164.0,16 L154.0,40 C160.0,70 208.0,100 200.0,160 C194.0,200 170.0,220 150.0,220 L90.0,220 C70.0,220 46.0,200 40.0,160 C32.0,100 80.0,70 90.0,40Z"/></clipPath><filter id="measure-vessel-5-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="438" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="5" specularConstant="0.3" specularExponent="22" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><filter id="measure-vessel-5-mat3" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="28" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.5" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="4" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="4" specularConstant="0.2" specularExponent="22" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M90.0,30 L142.0,30 L164.0,16 L154.0,40 C160.0,70 208.0,100 200.0,160 C194.0,200 170.0,220 150.0,220 L90.0,220 C70.0,220 46.0,200 40.0,160 C32.0,100 80.0,70 90.0,40Z" fill="#000" opacity="0.3" transform="translate(8 8)"/>
+<g filter="url(#measure-vessel-5-mat2)">
+<path d="M90.0,30 L142.0,30 L164.0,16 L154.0,40 C160.0,70 208.0,100 200.0,160 C194.0,200 170.0,220 150.0,220 L90.0,220 C70.0,220 46.0,200 40.0,160 C32.0,100 80.0,70 90.0,40Z" fill="#B5653A"/>
+<g clip-path="url(#measure-vessel-5-clip1)">
+<path d="M-20.0,158.8 Q60.0,172.8 120.0,154.8 T260.0,164.8 L260.0,-4 L-20.0,-4Z" fill="#E9D9BC"/>
+<path d="M0.0,118.0 Q80.0,106.0 120.0,118.0 T240.0,118.0" fill="none" stroke="#8E4A2C" stroke-width="3"/>
+<path d="M0.0,97.60000000000001 Q80.0,85.60000000000001 120.0,97.60000000000001 T240.0,97.60000000000001" fill="none" stroke="#8E4A2C" stroke-width="3"/>
+<path d="M0.0,77.20000000000002 Q80.0,65.20000000000002 120.0,77.20000000000002 T240.0,77.20000000000002" fill="none" stroke="#8E4A2C" stroke-width="3"/>
+<path d="M0.0,56.79999999999998 Q80.0,44.79999999999998 120.0,56.79999999999998 T240.0,56.79999999999998" fill="none" stroke="#8E4A2C" stroke-width="3"/>
+<path d="M30.0,134.32 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M60.0,134.32 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M90.0,134.32 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M120.0,134.32 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M150.0,134.32 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M180.0,134.32 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M210.0,134.32 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+</g>
+</g>
+<path d="M94.0,50 C10.0,50 10.0,140 50.0,150" fill="none" stroke="#B5653A" stroke-width="14" filter="url(#measure-vessel-5-mat3)"/>
+<ellipse cx="116" cy="30" rx="26" ry="9" fill="#5E2F1C"/>
+</svg>

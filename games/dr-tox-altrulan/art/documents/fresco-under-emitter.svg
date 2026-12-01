@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-labelledby="fresco-under-emitter-t fresco-under-emitter-d">
+<title id="fresco-under-emitter-t">Under the crack: a hard-light emitter housing stamped RCC</title>
+<desc id="fresco-under-emitter-d">Behind Aleglethan's halos, the housing of a hard-light emitter, a ribbed steel box with a dead lens, stamped RCC. Gray-teal concrete and film grain: the Age's own look, seen only through a crack.</desc>
+<defs><filter id="fresco-under-emitter-mot1" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="227"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-under-emitter-mot2" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="934"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-under-emitter-grain3" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="316"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.4 0"/></filter><radialGradient id="fresco-under-emitter-vig4" cx="50%" cy="50%" r="70%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.5"/></radialGradient></defs>
+<rect x="0" y="0" width="320" height="240" fill="#6f7c7b"/>
+<g opacity="0.6">
+<rect x="0" y="0" width="320" height="240" fill="#5E7375" filter="url(#fresco-under-emitter-mot1)"/>
+</g>
+<g opacity="0.3">
+<rect x="0" y="0" width="320" height="240" fill="#3b4748" filter="url(#fresco-under-emitter-mot2)"/>
+</g>
+<line x1="0" y1="40" x2="320" y2="40" stroke="#4b5859" stroke-width="1" opacity="0.4"/>
+<line x1="0" y1="100" x2="320" y2="100" stroke="#4b5859" stroke-width="1" opacity="0.4"/>
+<line x1="0" y1="160" x2="320" y2="160" stroke="#4b5859" stroke-width="1" opacity="0.4"/>
+<line x1="0" y1="220" x2="320" y2="220" stroke="#4b5859" stroke-width="1" opacity="0.4"/>
+<rect x="60" y="50" width="200" height="120" rx="8" fill="#4f5b5c" stroke="#1b1f20" stroke-width="3"/>
+<rect x="70" y="60" width="8" height="100" fill="#3b4748"/>
+<rect x="88" y="60" width="8" height="100" fill="#3b4748"/>
+<rect x="106" y="60" width="8" height="100" fill="#3b4748"/>
+<rect x="124" y="60" width="8" height="100" fill="#3b4748"/>
+<circle cx="210" cy="110" r="30" fill="#c4cdcb" stroke="#1b1f20" stroke-width="4"/>
+<rect x="70" y="180" width="100" height="40" rx="4" fill="#9aa5a4" stroke="#1b1f20" stroke-width="3"/>
+<circle cx="78" cy="188" r="3" fill="#1b1f20"/>
+<circle cx="162" cy="188" r="3" fill="#1b1f20"/>
+<circle cx="78" cy="212" r="3" fill="#1b1f20"/>
+<circle cx="162" cy="212" r="3" fill="#1b1f20"/>
+<text x="120" y="208" font-size="20.8" font-family="sans-serif" fill="#1b1f20" text-anchor="middle" font-weight="bold" letter-spacing="4">RCC</text>
+<rect x="0" y="0" width="320" height="240" filter="url(#fresco-under-emitter-grain3)"/>
+<rect x="0" y="0" width="320" height="240" fill="url(#fresco-under-emitter-vig4)"/>
+</svg>

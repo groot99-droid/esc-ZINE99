@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="fresco-panel-sower-t fresco-panel-sower-d">
+<title id="fresco-panel-sower-t">Fresco walk: the Ochre Sower</title>
+<desc id="fresco-panel-sower-d">A fresco panel in rust and ochre: from a black block on a green Mountain a long arc of ochre seed is sown across the sky and falls into rust-red blooms at the foot. No figure: the sowing is the arc.</desc>
+<defs><filter id="fresco-panel-sower-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="677" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.279"/><feFuncG type="linear" slope="1.279"/><feFuncB type="linear" slope="1.279"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="fresco-panel-sower-pig2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="117" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-sower-pig3" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="849" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-sower-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="171"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-sower-mot5" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="426"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-sower-grain6" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="739"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="480" height="360" fill="#EDE4D0" filter="url(#fresco-panel-sower-mat1)"/>
+<path d="M237.8,0 L244.7,45 L236.7,90 L255.5,135 L236.1,180 L246.9,225 L241.9,270 L250,315 L239.3,360" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<g filter="url(#fresco-panel-sower-pig2)" opacity="0.9">
+<rect x="16" y="16" width="448" height="328" fill="#e0c79a" opacity="0.5"/>
+<polygon points="20,320 40,60 120,60 140,320" fill="#8A957A"/>
+<line x1="38" y1="103.3" x2="122" y2="103.3" stroke="#EDE4D0" stroke-width="2" opacity="0.6"/>
+<line x1="38" y1="146.7" x2="122" y2="146.7" stroke="#EDE4D0" stroke-width="2" opacity="0.6"/>
+<line x1="38" y1="190" x2="122" y2="190" stroke="#EDE4D0" stroke-width="2" opacity="0.6"/>
+<line x1="38" y1="233.3" x2="122" y2="233.3" stroke="#EDE4D0" stroke-width="2" opacity="0.6"/>
+<line x1="38" y1="276.7" x2="122" y2="276.7" stroke="#EDE4D0" stroke-width="2" opacity="0.6"/>
+<rect x="56" y="34" width="48" height="26" fill="#3a3530"/>
+<path d="M110,60 Q260,10 430,200" fill="none" stroke="#9C4A2A" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+<circle cx="286.8" cy="70.1" r="3.9" fill="#C98F3B"/>
+<circle cx="251.5" cy="40.3" r="3.5" fill="#C98F3B"/>
+<circle cx="150.6" cy="58.9" r="3.2" fill="#C98F3B"/>
+<circle cx="184.1" cy="53.3" r="3.2" fill="#C98F3B"/>
+<circle cx="401.5" cy="150.4" r="3.2" fill="#C98F3B"/>
+<circle cx="162.1" cy="33.8" r="2.9" fill="#C98F3B"/>
+<circle cx="247.2" cy="46" r="2.4" fill="#C98F3B"/>
+<circle cx="280" cy="62.1" r="2.2" fill="#C98F3B"/>
+<circle cx="357.4" cy="116.1" r="3.6" fill="#C98F3B"/>
+<circle cx="178.6" cy="52.8" r="2.4" fill="#C98F3B"/>
+<circle cx="364.5" cy="119.4" r="3.6" fill="#C98F3B"/>
+<circle cx="330.3" cy="89.6" r="2.7" fill="#C98F3B"/>
+<circle cx="399.9" cy="146.9" r="3.4" fill="#C98F3B"/>
+<circle cx="387.9" cy="145.3" r="3.7" fill="#C98F3B"/>
+<circle cx="289.5" cy="63.7" r="2" fill="#C98F3B"/>
+<circle cx="160.6" cy="42.8" r="3.7" fill="#C98F3B"/>
+<circle cx="405.5" cy="164" r="3.1" fill="#C98F3B"/>
+<circle cx="335.3" cy="97.2" r="2.4" fill="#C98F3B"/>
+<circle cx="362.9" cy="129.2" r="2.7" fill="#C98F3B"/>
+<circle cx="387" cy="147.9" r="2.9" fill="#C98F3B"/>
+<circle cx="329.8" cy="86.2" r="3.9" fill="#C98F3B"/>
+<circle cx="284.2" cy="61.6" r="2.4" fill="#C98F3B"/>
+<circle cx="263.9" cy="45.7" r="3" fill="#C98F3B"/>
+<circle cx="188" cy="55.7" r="3.9" fill="#C98F3B"/>
+<circle cx="426.7" cy="187.8" r="2.4" fill="#C98F3B"/>
+<circle cx="262.6" cy="60.9" r="2.8" fill="#C98F3B"/>
+<circle cx="199.9" cy="26.8" r="3.4" fill="#C98F3B"/>
+<circle cx="351.4" cy="113.7" r="2.3" fill="#C98F3B"/>
+<circle cx="257.3" cy="67.8" r="3.1" fill="#C98F3B"/>
+<circle cx="436.7" cy="186.1" r="3.4" fill="#C98F3B"/>
+<circle cx="167.4" cy="40.7" r="2.8" fill="#C98F3B"/>
+<circle cx="262.4" cy="43.5" r="3" fill="#C98F3B"/>
+<circle cx="214.9" cy="28.8" r="2.5" fill="#C98F3B"/>
+<circle cx="152.7" cy="57.9" r="2.8" fill="#C98F3B"/>
+<circle cx="403.1" cy="168.1" r="2.6" fill="#C98F3B"/>
+<circle cx="401" cy="167.7" r="3.8" fill="#C98F3B"/>
+<circle cx="271.3" cy="58.3" r="3.7" fill="#C98F3B"/>
+<circle cx="345.7" cy="106.4" r="2.7" fill="#C98F3B"/>
+<circle cx="203.4" cy="53.9" r="3.6" fill="#C98F3B"/>
+<circle cx="398" cy="165.6" r="2.4" fill="#C98F3B"/>
+<ellipse cx="314" cy="300" rx="10" ry="6" fill="#9C4A2A" transform="rotate(0 314.0 300.0)"/>
+<ellipse cx="307" cy="312.1" rx="10" ry="6" fill="#9C4A2A" transform="rotate(60 307.0 312.12435565298216)"/>
+<ellipse cx="293" cy="312.1" rx="10" ry="6" fill="#9C4A2A" transform="rotate(120 293.0 312.12435565298216)"/>
+<ellipse cx="286" cy="300" rx="10" ry="6" fill="#9C4A2A" transform="rotate(180 286.0 300.0)"/>
+<ellipse cx="293" cy="287.9" rx="10" ry="6" fill="#9C4A2A" transform="rotate(240 293.0 287.87564434701784)"/>
+<ellipse cx="307" cy="287.9" rx="10" ry="6" fill="#9C4A2A" transform="rotate(300 307.0 287.87564434701784)"/>
+<ellipse cx="374" cy="300" rx="10" ry="6" fill="#9C4A2A" transform="rotate(0 374.0 300.0)"/>
+<ellipse cx="367" cy="312.1" rx="10" ry="6" fill="#9C4A2A" transform="rotate(60 367.0 312.12435565298216)"/>
+<ellipse cx="353" cy="312.1" rx="10" ry="6" fill="#9C4A2A" transform="rotate(120 353.0 312.12435565298216)"/>
+<ellipse cx="346" cy="300" rx="10" ry="6" fill="#9C4A2A" transform="rotate(180 346.0 300.0)"/>
+<ellipse cx="353" cy="287.9" rx="10" ry="6" fill="#9C4A2A" transform="rotate(240 353.0 287.87564434701784)"/>
+<ellipse cx="367" cy="287.9" rx="10" ry="6" fill="#9C4A2A" transform="rotate(300 367.0 287.87564434701784)"/>
+<ellipse cx="434" cy="300" rx="10" ry="6" fill="#9C4A2A" transform="rotate(0 434.0 300.0)"/>
+<ellipse cx="427" cy="312.1" rx="10" ry="6" fill="#9C4A2A" transform="rotate(60 427.0 312.12435565298216)"/>
+<ellipse cx="413" cy="312.1" rx="10" ry="6" fill="#9C4A2A" transform="rotate(120 413.0 312.12435565298216)"/>
+<ellipse cx="406" cy="300" rx="10" ry="6" fill="#9C4A2A" transform="rotate(180 406.0 300.0)"/>
+<ellipse cx="413" cy="287.9" rx="10" ry="6" fill="#9C4A2A" transform="rotate(240 413.0 287.87564434701784)"/>
+<ellipse cx="427" cy="287.9" rx="10" ry="6" fill="#9C4A2A" transform="rotate(300 427.0 287.87564434701784)"/>
+</g>
+<g filter="url(#fresco-panel-sower-pig3)" opacity="0.9">
+<rect x="8" y="8" width="464" height="344" fill="none" stroke="#9A4A30" stroke-width="8"/>
+</g>
+<g opacity="0.2">
+<rect x="0" y="0" width="480" height="360" fill="#ffffff" filter="url(#fresco-panel-sower-mot4)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="480" height="360" fill="#b9a98a" filter="url(#fresco-panel-sower-mot5)"/>
+</g>
+<rect x="0" y="0" width="480" height="360" filter="url(#fresco-panel-sower-grain6)"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 720" width="2560" height="720" role="img" aria-labelledby="fresco-corridor-wall-t fresco-corridor-wall-d">
+<title id="fresco-corridor-wall-t">Fresco walk: the corridor wall (Fresco 1)</title>
+<desc id="fresco-corridor-wall-d">The corridor at Snakehead plastered as scripture: lime plaster in day patches with their seams showing, a sinopia band at the top, a terre verte dado painted as marble at the foot, and empty painted frames every 640 units where the scene panels hang. Tiles left to right; the back layer.</desc>
+<defs><filter id="fresco-corridor-wall-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="343" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.279"/><feFuncG type="linear" slope="1.279"/><feFuncB type="linear" slope="1.279"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="fresco-corridor-wall-pig2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="441" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-corridor-wall-mot3" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="130"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-corridor-wall-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="829"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-corridor-wall-grain5" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="951"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="2560" height="720" fill="#EDE4D0" filter="url(#fresco-corridor-wall-mat1)"/>
+<g filter="url(#fresco-corridor-wall-pig2)" opacity="0.9">
+<rect x="0" y="0" width="2560" height="44" fill="#9A4A30" opacity="0.8"/>
+<rect x="0" y="44" width="2560" height="8" fill="#C98F3B" opacity="0.8"/>
+<rect x="0" y="560" width="2560" height="10" fill="#C98F3B" opacity="0.8"/>
+<rect x="0" y="570" width="2560" height="150" fill="#8A957A" opacity="0.6"/>
+<path d="M40,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M200,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M360,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M520,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M680,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M840,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1000,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1160,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1320,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1480,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1640,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1800,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1960,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M2120,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M2280,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M2440,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<rect x="50" y="80" width="540" height="450" fill="none" stroke="#9A4A30" stroke-width="6" opacity="0.6"/>
+<rect x="690" y="80" width="540" height="450" fill="none" stroke="#9A4A30" stroke-width="6" opacity="0.6"/>
+<rect x="1330" y="80" width="540" height="450" fill="none" stroke="#9A4A30" stroke-width="6" opacity="0.6"/>
+<rect x="1970" y="80" width="540" height="450" fill="none" stroke="#9A4A30" stroke-width="6" opacity="0.6"/>
+</g>
+<path d="M311.8,0 L306.1,90 L309.4,180 L310.7,270 L313.2,360 L311.8,450 L310.4,540 L310.2,630 L306.8,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<path d="M718.6,0 L706.3,90 L727.9,180 L729.1,270 L725.6,360 L733.6,450 L721.7,540 L712.5,630 L710.5,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<path d="M1147.4,0 L1132.3,90 L1153,180 L1133.1,270 L1133.2,360 L1139.3,450 L1130.5,540 L1149.9,630 L1128.5,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<path d="M1558.2,0 L1550.3,90 L1570.5,180 L1548.2,270 L1547.8,360 L1571.1,450 L1553.7,540 L1568.4,630 L1569.6,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<path d="M1979.5,0 L1986.1,90 L1992,180 L1974.7,270 L1985.1,360 L1986.2,450 L1975.6,540 L1967.1,630 L1968.7,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<path d="M2396.8,0 L2396.6,90 L2397.3,180 L2412.8,270 L2400.3,360 L2407.8,450 L2398.8,540 L2388.5,630 L2403.3,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<g opacity="0.2">
+<rect x="0" y="0" width="2560" height="720" fill="#ffffff" filter="url(#fresco-corridor-wall-mot3)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="2560" height="720" fill="#b9a98a" filter="url(#fresco-corridor-wall-mot4)"/>
+</g>
+<rect x="0" y="0" width="2560" height="720" filter="url(#fresco-corridor-wall-grain5)"/>
+</svg>

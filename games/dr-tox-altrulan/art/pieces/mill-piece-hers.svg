@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-labelledby="mill-piece-hers-t mill-piece-hers-d">
+<title id="mill-piece-hers-t">The Mill: her piece (polished bronze)</title>
+<desc id="mill-piece-hers-d">The keeper's piece: a cast bronze disc polished bright from handling, a raised ring on its face.</desc>
+<defs><filter id="mill-piece-hers-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3.6" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.07" numOctaves="3" seed="212" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="6" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="6" specularConstant="1" specularExponent="20" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<circle cx="50" cy="54" r="38" fill="#000" opacity="0.4"/>
+<circle cx="46" cy="46" r="38" fill="#C9A25E" filter="url(#mill-piece-hers-mat1)"/>
+<circle cx="46" cy="46" r="24" fill="none" stroke="#A07A3C" stroke-width="3"/>
+</svg>

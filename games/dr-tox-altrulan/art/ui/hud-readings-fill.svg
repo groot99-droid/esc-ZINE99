@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 12" width="424" height="12" role="img" aria-labelledby="hud-readings-fill-t hud-readings-fill-d">
+<title id="hud-readings-fill-t">Readings: the Ghost's reading (groove fill)</title>
+<desc id="hud-readings-fill-d">The lower groove's fill: still pale water with a light ripple along it, to lay into hud-readings at (28, 42) and crop from the left to balance / 60 of its width.</desc>
+<rect x="0" y="0" width="424" height="12" rx="6" fill="#cfe0de"/>
+<path d="M0,6 q11,-3 22,0 t22,0" fill="none" stroke="#9fb9b6" stroke-width="1.5"/>
+<path d="M44,6 q11,-3 22,0 t22,0" fill="none" stroke="#9fb9b6" stroke-width="1.5"/>
+<path d="M88,6 q11,-3 22,0 t22,0" fill="none" stroke="#9fb9b6" stroke-width="1.5"/>
+<path d="M132,6 q11,-3 22,0 t22,0" fill="none" stroke="#9fb9b6" stroke-width="1.5"/>
+<path d="M176,6 q11,-3 22,0 t22,0" fill="none" stroke="#9fb9b6" stroke-width="1.5"/>
+<path d="M220,6 q11,-3 22,0 t22,0" fill="none" stroke="#9fb9b6" stroke-width="1.5"/>
+<path d="M264,6 q11,-3 22,0 t22,0" fill="none" stroke="#9fb9b6" stroke-width="1.5"/>
+<path d="M308,6 q11,-3 22,0 t22,0" fill="none" stroke="#9fb9b6" stroke-width="1.5"/>
+<path d="M352,6 q11,-3 22,0 t22,0" fill="none" stroke="#9fb9b6" stroke-width="1.5"/>
+<path d="M396,6 q11,-3 22,0 t22,0" fill="none" stroke="#9fb9b6" stroke-width="1.5"/>
+<rect x="0" y="0" width="424" height="4" rx="2" fill="#f2f7f6" opacity="0.6"/>
+<rect x="0" y="9" width="424" height="3" fill="#7d9996" opacity="0.4"/>
+</svg>

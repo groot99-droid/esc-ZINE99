@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 240" width="180" height="240" role="img" aria-labelledby="fresco-keeper-lean-t fresco-keeper-lean-d">
+<title id="fresco-keeper-lean-t">Fresco walk: the keeper (leaning in to look)</title>
+<desc id="fresco-keeper-lean-d">The keeper leaning in to a crack, the glyph bent forward toward the wall.</desc>
+<defs><filter id="fresco-keeper-lean-pig1" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="271" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter></defs>
+<g filter="url(#fresco-keeper-lean-pig1)" opacity="0.9">
+<path d="M96,29.7 L111.5,23.9 L127.1,31.7 L127.9,52.8 L112.2,66.4 L123.8,89.8 L109,179.5 L118.8,238 L29.1,238 L38.8,171.7 L57.1,89.8 L75.6,66.4 L72.5,46.9Z" fill="#6f5a45"/>
+<path d="M96,29.7 L111.5,23.9 L127.1,31.7 L127.9,52.8 L112.2,66.4 L123.8,89.8 L109,179.5 L118.8,238 L29.1,238 L38.8,171.7 L57.1,89.8 L75.6,66.4 L72.5,46.9Z" fill="none" stroke="#9A4A30" stroke-width="3"/>
+<ellipse cx="30" cy="232" rx="20" ry="8" fill="#E2D7BF" stroke="#6f5a45" stroke-width="3"/>
+</g>
+</svg>

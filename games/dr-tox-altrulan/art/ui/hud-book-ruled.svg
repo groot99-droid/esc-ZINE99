@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240" role="img" aria-labelledby="hud-book-ruled-t hud-book-ruled-d">
+<title id="hud-book-ruled-t">The Book, open: a second column faintly ruled (balance 40 or more)</title>
+<desc id="hud-book-ruled-d">The Book open with its right-hand page faintly ruled down the middle for a second column, the only sign that the Ghost's reading has reached 40: never a number.</desc>
+<defs><filter id="hud-book-ruled-mot1" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="602"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="hud-book-ruled-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="417" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.266"/><feFuncG type="linear" slope="1.266"/><feFuncB type="linear" slope="1.266"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="hud-book-ruled-mat3" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="961" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.266"/><feFuncG type="linear" slope="1.266"/><feFuncB type="linear" slope="1.266"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="0" y="0" width="360" height="240" fill="#2b261e"/>
+<g opacity="0.5">
+<rect x="0" y="0" width="360" height="240" fill="#4a4234" filter="url(#hud-book-ruled-mot1)"/>
+</g>
+<path d="M20,40 Q100,24 178,40 L178,214 Q100,198 20,214Z" fill="#efe6cf" filter="url(#hud-book-ruled-mat2)"/>
+<path d="M182,40 Q260,24 340,40 L340,214 Q260,198 182,214Z" fill="#efe6cf" filter="url(#hud-book-ruled-mat3)"/>
+<rect x="176" y="36" width="8" height="182" fill="#8d7a5c"/>
+<line x1="34" y1="60" x2="137.5" y2="60" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="34" y1="73.5" x2="160.6" y2="73.5" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="34" y1="87" x2="154.4" y2="87" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="34" y1="100.5" x2="160.9" y2="100.5" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="34" y1="114" x2="156.1" y2="114" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="34" y1="127.5" x2="125.9" y2="127.5" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="34" y1="141" x2="157.5" y2="141" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="34" y1="154.5" x2="138.3" y2="154.5" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="34" y1="168" x2="157.8" y2="168" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="34" y1="181.5" x2="152.6" y2="181.5" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="34" y1="195" x2="151.6" y2="195" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="60" x2="290.3" y2="60" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="73.5" x2="304.5" y2="73.5" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="87" x2="276.8" y2="87" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="100.5" x2="322.4" y2="100.5" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="114" x2="292.8" y2="114" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="127.5" x2="307.2" y2="127.5" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="141" x2="309.4" y2="141" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="154.5" x2="287.2" y2="154.5" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="168" x2="327.1" y2="168" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="181.5" x2="320.4" y2="181.5" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="196" y1="195" x2="323.1" y2="195" stroke="#5a4a34" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 3 4 3"/>
+<line x1="262" y1="50" x2="262" y2="204" stroke="#b9a88a" stroke-width="1.2" opacity="0.8"/>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="measure-floor-spring-t measure-floor-spring-d">
+<title id="measure-floor-spring-t">The Measure: the spring in the cave (Measure 1)</title>
+<desc id="measure-floor-spring-d">The spring at Snakehead: the cave wall dark at the top, a terracotta trough built into it with a clay spout running clear water into it, and the tiled floor in front.</desc>
+<defs><filter id="measure-floor-spring-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="937" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.9" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="measure-floor-spring-mot2" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.01" numOctaves="3" seed="150"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="measure-floor-spring-mot3" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="565"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="measure-floor-spring-mat4" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="39" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="measure-floor-spring-mat5" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4.8" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="173" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="6" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="6" specularConstant="0.2" specularExponent="22" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><filter id="measure-floor-spring-mat6" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="600" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="5" specularConstant="0.2" specularExponent="22" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><radialGradient id="measure-floor-spring-vig7" cx="50%" cy="50%" r="70%"><stop offset="55%" stop-color="#2a140a" stop-opacity="0"/><stop offset="100%" stop-color="#2a140a" stop-opacity="0.5"/></radialGradient></defs>
+<rect x="0" y="0" width="1280" height="720" fill="#5E2F1C"/>
+<g filter="url(#measure-floor-spring-mat1)">
+<rect x="4" y="4" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="4" y="124" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="4" y="244" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="4" y="364" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="4" y="484" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="4" y="604" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="164" y="4" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="164" y="124" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="164" y="244" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="164" y="364" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="164" y="484" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="164" y="604" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="324" y="4" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="324" y="124" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="324" y="244" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="324" y="364" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="324" y="484" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="324" y="604" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="484" y="4" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="484" y="124" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="484" y="244" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="484" y="364" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="484" y="484" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="484" y="604" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="644" y="4" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="644" y="124" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="644" y="244" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="644" y="364" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="644" y="484" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="644" y="604" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="804" y="4" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="804" y="124" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="804" y="244" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="804" y="364" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="804" y="484" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="804" y="604" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="964" y="4" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="964" y="124" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="964" y="244" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="964" y="364" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="964" y="484" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="964" y="604" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="1124" y="4" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="1124" y="124" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="1124" y="244" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="1124" y="364" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="1124" y="484" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="1124" y="604" width="152" height="112" rx="4" fill="#B5653A"/>
+</g>
+<g opacity="0.3">
+<rect x="0" y="0" width="1280" height="720" fill="#5E2F1C" filter="url(#measure-floor-spring-mot2)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="1280" height="720" fill="#E9D9BC" filter="url(#measure-floor-spring-mot3)"/>
+</g>
+<rect x="0" y="0" width="1280" height="300" fill="#5d4a3a" filter="url(#measure-floor-spring-mat4)"/>
+<rect x="520" y="120" width="240" height="200" rx="20" fill="#8E4A2C" filter="url(#measure-floor-spring-mat5)"/>
+<ellipse cx="640" cy="140" rx="110" ry="22" fill="#cfe0e2" opacity="0.8"/>
+<path d="M640,60 q4,40 0,80" fill="none" stroke="#cfe0e2" stroke-width="10" opacity="0.7"/>
+<rect x="610" y="40" width="60" height="24" rx="6" fill="#B5653A" filter="url(#measure-floor-spring-mat6)"/>
+<rect x="0" y="0" width="1280" height="720" fill="url(#measure-floor-spring-vig7)"/>
+</svg>

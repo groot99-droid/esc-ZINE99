@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720" role="img" aria-labelledby="mill-board-nine-t mill-board-nine-d">
+<title id="mill-board-nine-t">The Mill: nine men's morris board (bronze plaque)</title>
+<desc id="mill-board-nine-d">Nine men's morris (The Mill 2, the crown): a square bronze plaque cast with three nested squares as raised ribs, joined at their midpoints, every one of the 24 points a raised boss; verdigris in the low field. Points sit at 56, 156, 256, 356, 456, 556 and 656 on each axis (square half-sides 300, 200, 100 round 356).</desc>
+<defs><filter id="mill-board-nine-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4.8" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.07" numOctaves="3" seed="596" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.8" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="8" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="8" specularConstant="0.4" specularExponent="20" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><filter id="mill-board-nine-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="197" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.9" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="-5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="mill-board-nine-mot3" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="618"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="mill-board-nine-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="276"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="mill-board-nine-mat5" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.07" numOctaves="3" seed="403" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="4" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="4" specularConstant="0.9" specularExponent="20" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="14" y="18" width="700" height="700" rx="26" fill="#000" opacity="0.4"/>
+<rect x="6" y="6" width="700" height="700" rx="26" fill="#6B5530" filter="url(#mill-board-nine-mat1)"/>
+<rect x="30" y="30" width="652" height="652" rx="14" fill="#A07A3C" filter="url(#mill-board-nine-mat2)"/>
+<g opacity="0.4">
+<rect x="30" y="30" width="652" height="652" fill="#5E8A80" filter="url(#mill-board-nine-mot3)"/>
+</g>
+<g opacity="0.2">
+<rect x="30" y="30" width="652" height="652" fill="#3A2D18" filter="url(#mill-board-nine-mot4)"/>
+</g>
+<g filter="url(#mill-board-nine-mat5)">
+<rect x="56" y="56" width="600" height="600" fill="none" stroke="#C9A25E" stroke-width="12"/>
+<rect x="156" y="156" width="400" height="400" fill="none" stroke="#C9A25E" stroke-width="12"/>
+<rect x="256" y="256" width="200" height="200" fill="none" stroke="#C9A25E" stroke-width="12"/>
+<line x1="356" y1="56" x2="356" y2="256" stroke="#C9A25E" stroke-width="12"/>
+<line x1="356" y1="456" x2="356" y2="656" stroke="#C9A25E" stroke-width="12"/>
+<line x1="56" y1="356" x2="256" y2="356" stroke="#C9A25E" stroke-width="12"/>
+<line x1="456" y1="356" x2="656" y2="356" stroke="#C9A25E" stroke-width="12"/>
+<circle cx="56" cy="56" r="20" fill="#C9A25E"/>
+<circle cx="356" cy="56" r="20" fill="#C9A25E"/>
+<circle cx="656" cy="56" r="20" fill="#C9A25E"/>
+<circle cx="656" cy="356" r="20" fill="#C9A25E"/>
+<circle cx="656" cy="656" r="20" fill="#C9A25E"/>
+<circle cx="356" cy="656" r="20" fill="#C9A25E"/>
+<circle cx="56" cy="656" r="20" fill="#C9A25E"/>
+<circle cx="56" cy="356" r="20" fill="#C9A25E"/>
+<circle cx="156" cy="156" r="20" fill="#C9A25E"/>
+<circle cx="356" cy="156" r="20" fill="#C9A25E"/>
+<circle cx="556" cy="156" r="20" fill="#C9A25E"/>
+<circle cx="556" cy="356" r="20" fill="#C9A25E"/>
+<circle cx="556" cy="556" r="20" fill="#C9A25E"/>
+<circle cx="356" cy="556" r="20" fill="#C9A25E"/>
+<circle cx="156" cy="556" r="20" fill="#C9A25E"/>
+<circle cx="156" cy="356" r="20" fill="#C9A25E"/>
+<circle cx="256" cy="256" r="20" fill="#C9A25E"/>
+<circle cx="356" cy="256" r="20" fill="#C9A25E"/>
+<circle cx="456" cy="256" r="20" fill="#C9A25E"/>
+<circle cx="456" cy="356" r="20" fill="#C9A25E"/>
+<circle cx="456" cy="456" r="20" fill="#C9A25E"/>
+<circle cx="356" cy="456" r="20" fill="#C9A25E"/>
+<circle cx="256" cy="456" r="20" fill="#C9A25E"/>
+<circle cx="256" cy="356" r="20" fill="#C9A25E"/>
+</g>
+</svg>

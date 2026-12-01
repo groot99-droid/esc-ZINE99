@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 300" width="280" height="300" role="img" aria-labelledby="measure-vessel-8-t measure-vessel-8-d">
+<title id="measure-vessel-8-t">The Measure: the jar (8 lulls, unmarked)</title>
+<desc id="measure-vessel-8-d">The jar, the vessel of 8 lulls, unmarked: red clay dipped in cream slip to a wavy line above the foot, a band of sgraffito lines and zigzags scratched through to the red, a soft glaze sheen; its mouth dark. Nothing on it says how much it holds: the shape is the only mark.</desc>
+<defs><clipPath id="measure-vessel-8-clip1"><path d="M96.0,20 L184.0,20 L180.0,44 C260.0,70 256.0,200 210.0,270 Q200.0,280 184.0,280 L96.0,280 Q80.0,280 70.0,270 C24.0,200 20.0,70 100.0,44Z"/></clipPath><filter id="measure-vessel-8-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="390" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="5" specularConstant="0.3" specularExponent="22" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M96.0,20 L184.0,20 L180.0,44 C260.0,70 256.0,200 210.0,270 Q200.0,280 184.0,280 L96.0,280 Q80.0,280 70.0,270 C24.0,200 20.0,70 100.0,44Z" fill="#000" opacity="0.3" transform="translate(8 8)"/>
+<g filter="url(#measure-vessel-8-mat2)">
+<path d="M96.0,20 L184.0,20 L180.0,44 C260.0,70 256.0,200 210.0,270 Q200.0,280 184.0,280 L96.0,280 Q80.0,280 70.0,270 C24.0,200 20.0,70 100.0,44Z" fill="#B5653A"/>
+<g clip-path="url(#measure-vessel-8-clip1)">
+<path d="M0.0,202.0 Q80.0,216.0 140.0,198.0 T280.0,208.0 L280.0,0 L0.0,0Z" fill="#E9D9BC"/>
+<path d="M20.0,150.0 Q100.0,138.0 140.0,150.0 T260.0,150.0" fill="none" stroke="#8E4A2C" stroke-width="3"/>
+<path d="M20.0,124.0 Q100.0,112.0 140.0,124.0 T260.0,124.0" fill="none" stroke="#8E4A2C" stroke-width="3"/>
+<path d="M20.0,98.0 Q100.0,86.0 140.0,98.0 T260.0,98.0" fill="none" stroke="#8E4A2C" stroke-width="3"/>
+<path d="M20.0,72.0 Q100.0,60.0 140.0,72.0 T260.0,72.0" fill="none" stroke="#8E4A2C" stroke-width="3"/>
+<path d="M50.0,170.8 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M80.0,170.8 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M110.0,170.8 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M140.0,170.8 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M170.0,170.8 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M200.0,170.8 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M230.0,170.8 l8,-14 l8,14" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+</g>
+</g>
+<ellipse cx="140" cy="20" rx="44" ry="9" fill="#5E2F1C"/>
+</svg>

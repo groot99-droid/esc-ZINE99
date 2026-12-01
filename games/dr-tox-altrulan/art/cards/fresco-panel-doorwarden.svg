@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="fresco-panel-doorwarden-t fresco-panel-doorwarden-d">
+<title id="fresco-panel-doorwarden-t">Fresco walk: the Doorwarden's key</title>
+<desc id="fresco-panel-doorwarden-d">A fresco panel: a terre verte door and over it, large, the ochre-gold key she kept: the Doorwarden, who kept the key and said Hope. Fresco 2, when The First Word was not played.</desc>
+<defs><filter id="fresco-panel-doorwarden-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="733" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.279"/><feFuncG type="linear" slope="1.279"/><feFuncB type="linear" slope="1.279"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="fresco-panel-doorwarden-pig2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="543" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-doorwarden-pig3" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="367" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-doorwarden-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="132"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-doorwarden-mot5" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="842"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-doorwarden-grain6" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="449"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="480" height="360" fill="#EDE4D0" filter="url(#fresco-panel-doorwarden-mat1)"/>
+<path d="M216.4,0 L223.3,45 L233.2,90 L227.9,135 L224.3,180 L221.1,225 L220.4,270 L226.6,315 L234,360" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<g filter="url(#fresco-panel-doorwarden-pig2)" opacity="0.9">
+<rect x="16" y="16" width="448" height="328" fill="#d9c9a2" opacity="0.5"/>
+<rect x="150" y="70" width="180" height="260" fill="#8A957A"/>
+<circle cx="240" cy="170" r="36" fill="none" stroke="#C9A44A" stroke-width="12"/>
+<rect x="234" y="204" width="12" height="110" fill="#C9A44A"/>
+<rect x="246" y="270" width="30" height="12" fill="#C9A44A"/>
+<rect x="246" y="296" width="22" height="12" fill="#C9A44A"/>
+</g>
+<g filter="url(#fresco-panel-doorwarden-pig3)" opacity="0.9">
+<rect x="8" y="8" width="464" height="344" fill="none" stroke="#9A4A30" stroke-width="8"/>
+</g>
+<g opacity="0.2">
+<rect x="0" y="0" width="480" height="360" fill="#ffffff" filter="url(#fresco-panel-doorwarden-mot4)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="480" height="360" fill="#b9a98a" filter="url(#fresco-panel-doorwarden-mot5)"/>
+</g>
+<rect x="0" y="0" width="480" height="360" filter="url(#fresco-panel-doorwarden-grain6)"/>
+</svg>

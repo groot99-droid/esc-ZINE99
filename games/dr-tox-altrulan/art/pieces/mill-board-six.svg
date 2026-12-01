@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720" role="img" aria-labelledby="mill-board-six-t mill-board-six-d">
+<title id="mill-board-six-t">The Mill: six men's morris board (bronze plaque)</title>
+<desc id="mill-board-six-d">Six men's morris (The Mill 1, the city): the same casting with two nested squares (half-sides 280 and 140 round 356) and their 16 bosses.</desc>
+<defs><filter id="mill-board-six-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4.8" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.07" numOctaves="3" seed="365" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.8" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="8" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="8" specularConstant="0.4" specularExponent="20" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><filter id="mill-board-six-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="899" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.9" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="-5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="mill-board-six-mot3" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="732"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="mill-board-six-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="224"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="mill-board-six-mat5" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.07" numOctaves="3" seed="620" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="4" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="4" specularConstant="0.9" specularExponent="20" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="14" y="18" width="700" height="700" rx="26" fill="#000" opacity="0.4"/>
+<rect x="6" y="6" width="700" height="700" rx="26" fill="#6B5530" filter="url(#mill-board-six-mat1)"/>
+<rect x="30" y="30" width="652" height="652" rx="14" fill="#A07A3C" filter="url(#mill-board-six-mat2)"/>
+<g opacity="0.4">
+<rect x="30" y="30" width="652" height="652" fill="#5E8A80" filter="url(#mill-board-six-mot3)"/>
+</g>
+<g opacity="0.2">
+<rect x="30" y="30" width="652" height="652" fill="#3A2D18" filter="url(#mill-board-six-mot4)"/>
+</g>
+<g filter="url(#mill-board-six-mat5)">
+<rect x="76" y="76" width="560" height="560" fill="none" stroke="#C9A25E" stroke-width="12"/>
+<rect x="216" y="216" width="280" height="280" fill="none" stroke="#C9A25E" stroke-width="12"/>
+<line x1="356" y1="76" x2="356" y2="216" stroke="#C9A25E" stroke-width="12"/>
+<line x1="356" y1="496" x2="356" y2="636" stroke="#C9A25E" stroke-width="12"/>
+<line x1="76" y1="356" x2="216" y2="356" stroke="#C9A25E" stroke-width="12"/>
+<line x1="496" y1="356" x2="636" y2="356" stroke="#C9A25E" stroke-width="12"/>
+<circle cx="76" cy="76" r="20" fill="#C9A25E"/>
+<circle cx="356" cy="76" r="20" fill="#C9A25E"/>
+<circle cx="636" cy="76" r="20" fill="#C9A25E"/>
+<circle cx="636" cy="356" r="20" fill="#C9A25E"/>
+<circle cx="636" cy="636" r="20" fill="#C9A25E"/>
+<circle cx="356" cy="636" r="20" fill="#C9A25E"/>
+<circle cx="76" cy="636" r="20" fill="#C9A25E"/>
+<circle cx="76" cy="356" r="20" fill="#C9A25E"/>
+<circle cx="216" cy="216" r="20" fill="#C9A25E"/>
+<circle cx="356" cy="216" r="20" fill="#C9A25E"/>
+<circle cx="496" cy="216" r="20" fill="#C9A25E"/>
+<circle cx="496" cy="356" r="20" fill="#C9A25E"/>
+<circle cx="496" cy="496" r="20" fill="#C9A25E"/>
+<circle cx="356" cy="496" r="20" fill="#C9A25E"/>
+<circle cx="216" cy="496" r="20" fill="#C9A25E"/>
+<circle cx="216" cy="356" r="20" fill="#C9A25E"/>
+</g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 720" width="2560" height="720" role="img" aria-labelledby="fresco-drum-wall-t fresco-drum-wall-d">
+<title id="fresco-drum-wall-t">Fresco walk: the drum's scripture ring (Fresco 2)</title>
+<desc id="fresco-drum-wall-d">The plaster ring inside the shrine's drum: the same day-patched plaster with a lapis band above and a sinopia dado, the wall shading as it curves away between frames, oil-lamp light pooled low.</desc>
+<defs><filter id="fresco-drum-wall-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="401" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.279"/><feFuncG type="linear" slope="1.279"/><feFuncB type="linear" slope="1.279"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="fresco-drum-wall-pig2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="598" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><linearGradient id="fresco-drum-wall-lg3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#000"/><stop offset="50%" stop-color="#000"/><stop offset="100%" stop-color="#000"/></linearGradient><linearGradient id="fresco-drum-wall-lg4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3a3020"/><stop offset="50%" stop-color="#fff6dc"/><stop offset="100%" stop-color="#3a3020"/></linearGradient><linearGradient id="fresco-drum-wall-lg5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3a3020"/><stop offset="50%" stop-color="#fff6dc"/><stop offset="100%" stop-color="#3a3020"/></linearGradient><linearGradient id="fresco-drum-wall-lg6" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3a3020"/><stop offset="50%" stop-color="#fff6dc"/><stop offset="100%" stop-color="#3a3020"/></linearGradient><linearGradient id="fresco-drum-wall-lg7" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3a3020"/><stop offset="50%" stop-color="#fff6dc"/><stop offset="100%" stop-color="#3a3020"/></linearGradient><radialGradient id="fresco-drum-wall-rg8" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#F2C14E" stop-opacity="0.3"/><stop offset="100%" stop-color="#F2C14E" stop-opacity="0"/></radialGradient><radialGradient id="fresco-drum-wall-rg9" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#F2C14E" stop-opacity="0.3"/><stop offset="100%" stop-color="#F2C14E" stop-opacity="0"/></radialGradient><radialGradient id="fresco-drum-wall-rg10" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#F2C14E" stop-opacity="0.3"/><stop offset="100%" stop-color="#F2C14E" stop-opacity="0"/></radialGradient><radialGradient id="fresco-drum-wall-rg11" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#F2C14E" stop-opacity="0.3"/><stop offset="100%" stop-color="#F2C14E" stop-opacity="0"/></radialGradient><filter id="fresco-drum-wall-mot12" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="725"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-drum-wall-mot13" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="558"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-drum-wall-grain14" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="626"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="2560" height="720" fill="#E2D7BF" filter="url(#fresco-drum-wall-mat1)"/>
+<g filter="url(#fresco-drum-wall-pig2)" opacity="0.9">
+<rect x="0" y="0" width="2560" height="44" fill="#3F5E8C" opacity="0.8"/>
+<rect x="0" y="44" width="2560" height="8" fill="#C98F3B" opacity="0.8"/>
+<rect x="0" y="560" width="2560" height="10" fill="#C98F3B" opacity="0.8"/>
+<rect x="0" y="570" width="2560" height="150" fill="#9A4A30" opacity="0.6"/>
+<path d="M40,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M200,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M360,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M520,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M680,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M840,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1000,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1160,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1320,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1480,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1640,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1800,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M1960,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M2120,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M2280,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<path d="M2440,590 q30,40 70,20 t70,40" fill="none" stroke="#3a3530" stroke-width="2" opacity="0.2"/>
+<rect x="50" y="80" width="540" height="450" fill="none" stroke="#9A4A30" stroke-width="6" opacity="0.6"/>
+<rect x="690" y="80" width="540" height="450" fill="none" stroke="#9A4A30" stroke-width="6" opacity="0.6"/>
+<rect x="1330" y="80" width="540" height="450" fill="none" stroke="#9A4A30" stroke-width="6" opacity="0.6"/>
+<rect x="1970" y="80" width="540" height="450" fill="none" stroke="#9A4A30" stroke-width="6" opacity="0.6"/>
+</g>
+<path d="M313.4,0 L312,90 L312.9,180 L312.6,270 L294.3,360 L295.4,450 L301,540 L288.2,630 L299.8,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<path d="M723.2,0 L727,90 L732.1,180 L707.1,270 L711.7,360 L714.4,450 L709.1,540 L707.8,630 L730.6,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<path d="M1146.3,0 L1149.5,90 L1131.4,180 L1126.4,270 L1126.1,360 L1126.6,450 L1137.2,540 L1139.4,630 L1148.1,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<path d="M1567.4,0 L1551.8,90 L1564.7,180 L1556.7,270 L1571.8,360 L1565.4,450 L1555.7,540 L1549.3,630 L1556.1,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<path d="M1971.2,0 L1989.3,90 L1993.8,180 L1969.1,270 L1972.6,360 L1968.2,450 L1976.1,540 L1984.4,630 L1974.5,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<path d="M2408.3,0 L2386.6,90 L2402,180 L2412.4,270 L2410.9,360 L2408.7,450 L2405.9,540 L2397.5,630 L2399.1,720" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<rect x="0" y="0" width="2560" height="720" fill="url(#fresco-drum-wall-lg3)" opacity="0"/>
+<rect x="0" y="0" width="640" height="720" fill="url(#fresco-drum-wall-lg4)" opacity="0.2"/>
+<rect x="640" y="0" width="640" height="720" fill="url(#fresco-drum-wall-lg5)" opacity="0.2"/>
+<rect x="1280" y="0" width="640" height="720" fill="url(#fresco-drum-wall-lg6)" opacity="0.2"/>
+<rect x="1920" y="0" width="640" height="720" fill="url(#fresco-drum-wall-lg7)" opacity="0.2"/>
+<circle cx="320" cy="600" r="150" fill="url(#fresco-drum-wall-rg8)"/>
+<circle cx="960" cy="600" r="150" fill="url(#fresco-drum-wall-rg9)"/>
+<circle cx="1600" cy="600" r="150" fill="url(#fresco-drum-wall-rg10)"/>
+<circle cx="2240" cy="600" r="150" fill="url(#fresco-drum-wall-rg11)"/>
+<g opacity="0.2">
+<rect x="0" y="0" width="2560" height="720" fill="#ffffff" filter="url(#fresco-drum-wall-mot12)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="2560" height="720" fill="#b9a98a" filter="url(#fresco-drum-wall-mot13)"/>
+</g>
+<rect x="0" y="0" width="2560" height="720" filter="url(#fresco-drum-wall-grain14)"/>
+</svg>

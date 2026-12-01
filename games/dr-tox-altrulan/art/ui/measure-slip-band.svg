@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 96" width="1280" height="96" role="img" aria-labelledby="measure-slip-band-t measure-slip-band-d">
+<title id="measure-slip-band-t">The Measure: the slip band for tallies (blank)</title>
+<desc id="measure-slip-band-d">The band across the top of the page: a strip of cream slip brushed over red clay, its edges ragged where the brush ran out, blank for tallies to be scratched in.</desc>
+<defs><filter id="measure-slip-band-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="540" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.6" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="measure-slip-band-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="861" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.8" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.253"/><feFuncG type="linear" slope="1.253"/><feFuncB type="linear" slope="1.253"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="0" y="0" width="1280" height="96" fill="#B5653A" filter="url(#measure-slip-band-mat1)"/>
+<path d="M10,14 L1270,10 L1274,84 L6,88Z" fill="#E9D9BC" filter="url(#measure-slip-band-mat2)"/>
+<line x1="413.3" y1="12" x2="451.7" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="583.2" y1="12" x2="617.8" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="261.7" y1="12" x2="278" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="92.5" y1="12" x2="113.7" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="891.7" y1="12" x2="906.2" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="485.2" y1="12" x2="497.7" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="46.1" y1="12" x2="67.6" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="862.1" y1="12" x2="898.6" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="732.2" y1="12" x2="752.3" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="1066.3" y1="12" x2="1094.2" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="241.5" y1="12" x2="276.8" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="208.6" y1="12" x2="238.2" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="1024.1" y1="12" x2="1064" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="17" y1="12" x2="28.3" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="243" y1="12" x2="260.3" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="631.9" y1="12" x2="667" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="969.2" y1="12" x2="986.8" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="1188.1" y1="12" x2="1216.8" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="820.9" y1="12" x2="842.8" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="258.7" y1="12" x2="297.2" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="786.6" y1="12" x2="824.3" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="88.9" y1="12" x2="119.9" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="478.3" y1="12" x2="515.8" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="190" y1="12" x2="215.3" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="718" y1="12" x2="738.6" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="251.1" y1="12" x2="290.2" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="1129.8" y1="12" x2="1142.4" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="564.1" y1="12" x2="582.9" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="1036.6" y1="12" x2="1065.6" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+<line x1="248.7" y1="12" x2="274.4" y2="14" stroke="#B5653A" stroke-width="2" opacity="0.5"/>
+</svg>

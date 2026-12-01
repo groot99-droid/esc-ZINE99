@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 60" width="24" height="60" role="img" aria-labelledby="measure-tally-t measure-tally-d">
+<title id="measure-tally-t">The Measure: a tally (one pour)</title>
+<desc id="measure-tally-d">One tally scratched through the slip to the red clay: a single upright stroke with a burr at its ends.</desc>
+<defs><filter id="measure-tally-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.8" result="b"/><feDiffuseLighting in="b" surfaceScale="-1.5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M12,6 L10,54" fill="none" stroke="#8E4A2C" stroke-width="5" stroke-linecap="round" filter="url(#measure-tally-mat1)"/>
+</svg>

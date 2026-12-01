@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="rubbing-ground-door-t rubbing-ground-door-d">
+<title id="rubbing-ground-door-t">Rubbing: the ground round the sheet (the shrine door)</title>
+<desc id="rubbing-ground-door-d">The ground at the shrine door: the old steel door's dark face with its centre seam, curving stone above where the relief is, all in the rubbing's greys.</desc>
+<defs><filter id="rubbing-ground-door-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="310" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.6" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rubbing-ground-door-mot2" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="557"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter></defs>
+<rect x="0" y="0" width="1280" height="720" fill="#3a3733" filter="url(#rubbing-ground-door-mat1)"/>
+<path d="M120,720 L120,260 A520,200 0 0 1 1160,260 L1160,720Z" fill="#26231f"/>
+<line x1="640" y1="300" x2="640" y2="720" stroke="#151311" stroke-width="6"/>
+<g opacity="0.5">
+<rect x="0" y="0" width="1280" height="720" fill="#151311" filter="url(#rubbing-ground-door-mot2)"/>
+</g>
+</svg>

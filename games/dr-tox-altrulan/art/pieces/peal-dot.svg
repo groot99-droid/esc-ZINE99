@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="peal-dot-t peal-dot-d">
+<title id="peal-dot-t">The Peal: a punched dot (a bell's number, counted)</title>
+<desc id="peal-dot-d">One punched dot, sunk into the gold: count them under a bell for its number.</desc>
+<defs><filter id="peal-dot-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.8" result="b"/><feDiffuseLighting in="b" surfaceScale="-2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="b" surfaceScale="-2" specularConstant="0.5" specularExponent="18" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<circle cx="12" cy="12" r="6" fill="#A9852F" filter="url(#peal-dot-mat1)"/>
+</svg>

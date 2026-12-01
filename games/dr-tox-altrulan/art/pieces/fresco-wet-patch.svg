@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 480" width="420" height="480" role="img" aria-labelledby="fresco-wet-patch-t fresco-wet-patch-d">
+<title id="fresco-wet-patch-t">Fresco walk: the day's wet plaster (giornata)</title>
+<desc id="fresco-wet-patch-d">The day's patch of fresh plaster ahead of her: a darker, wetter, irregular patch with a sheen and a trowelled edge, still unpainted; mend only while it is under the light.</desc>
+<defs><filter id="fresco-wet-patch-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="320" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.5" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M20,30 L200,10 L400,40 L410,260 L390,470 L180,450 L10,470 L30,250Z" fill="#C9BEA6" filter="url(#fresco-wet-patch-mat1)"/>
+<path d="M20,30 L200,10 L400,40 L410,260 L390,470 L180,450 L10,470 L30,250Z" fill="none" stroke="#c2b69e" stroke-width="3"/>
+<path d="M60,80 q60,-20 120,0" fill="none" stroke="#f2ecdc" stroke-width="3" opacity="0.5"/>
+<path d="M110,110 q60,-20 120,0" fill="none" stroke="#f2ecdc" stroke-width="3" opacity="0.5"/>
+<path d="M160,140 q60,-20 120,0" fill="none" stroke="#f2ecdc" stroke-width="3" opacity="0.5"/>
+<path d="M210,170 q60,-20 120,0" fill="none" stroke="#f2ecdc" stroke-width="3" opacity="0.5"/>
+<path d="M260,200 q60,-20 120,0" fill="none" stroke="#f2ecdc" stroke-width="3" opacity="0.5"/>
+<path d="M310,230 q60,-20 120,0" fill="none" stroke="#f2ecdc" stroke-width="3" opacity="0.5"/>
+</svg>

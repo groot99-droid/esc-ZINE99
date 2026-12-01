@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 80" width="1280" height="80" role="img" aria-labelledby="rootway-border-t rootway-border-d">
+<title id="rootway-border-t">Root-way: the meander border (tiles)</title>
+<desc id="rootway-border-d">The frieze's foot: a Greek-key meander carved along a moulding, read left to right; it tiles, and the amber marker travels along it.</desc>
+<defs><filter id="rootway-border-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="481" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.6" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rootway-border-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="961" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rootway-border-mat3" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.9" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="833" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3.5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="0" y="0" width="1280" height="80" fill="#BDB29A" filter="url(#rootway-border-mat1)"/>
+<rect x="0" y="0" width="1280" height="8" fill="#E8E0CF" filter="url(#rootway-border-mat2)"/>
+<g filter="url(#rootway-border-mat3)">
+<path d="M6,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="6" y1="62" x2="52.8" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M52.8,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="52.8" y1="62" x2="99.6" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M99.6,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="99.6" y1="62" x2="146.4" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M146.4,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="146.4" y1="62" x2="193.2" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M193.2,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="193.2" y1="62" x2="240" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M240,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="240" y1="62" x2="286.8" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M286.8,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="286.8" y1="62" x2="333.6" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M333.6,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="333.6" y1="62" x2="380.4" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M380.4,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="380.4" y1="62" x2="427.2" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M427.2,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="427.2" y1="62" x2="474" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M474,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="474" y1="62" x2="520.8" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M520.8,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="520.8" y1="62" x2="567.6" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M567.6,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="567.6" y1="62" x2="614.4" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M614.4,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="614.4" y1="62" x2="661.2" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M661.2,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="661.2" y1="62" x2="708" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M708,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="708" y1="62" x2="754.8" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M754.8,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="754.8" y1="62" x2="801.6" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M801.6,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="801.6" y1="62" x2="848.4" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M848.4,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="848.4" y1="62" x2="895.2" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M895.2,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="895.2" y1="62" x2="942" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M942,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="942" y1="62" x2="988.8" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M988.8,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="988.8" y1="62" x2="1035.6" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M1035.6,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="1035.6" y1="62" x2="1082.4" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M1082.4,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="1082.4" y1="62" x2="1129.2" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M1129.2,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="1129.2" y1="62" x2="1176" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M1176,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="1176" y1="62" x2="1222.8" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+<path d="M1222.8,62 l0,-36 l36,0 l0,27 l-19.8,0 l0,-14.4 l7.2,0" fill="none" stroke="#E8E0CF" stroke-width="8" stroke-linejoin="miter"/>
+<line x1="1222.8" y1="62" x2="1269.6" y2="62" stroke="#E8E0CF" stroke-width="8"/>
+</g>
+</svg>

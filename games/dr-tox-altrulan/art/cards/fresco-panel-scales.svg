@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="fresco-panel-scales-t fresco-panel-scales-d">
+<title id="fresco-panel-scales-t">Fresco walk: he weighed the peace and it was even</title>
+<desc id="fresco-panel-scales-d">A fresco panel: the Scales in sinopia on an ochre plinth, their two ochre-gold pans level.</desc>
+<defs><filter id="fresco-panel-scales-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="446" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.279"/><feFuncG type="linear" slope="1.279"/><feFuncB type="linear" slope="1.279"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="fresco-panel-scales-pig2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="764" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-scales-pig3" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="980" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-scales-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="952"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-scales-mot5" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="960"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-scales-grain6" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="378"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="480" height="360" fill="#EDE4D0" filter="url(#fresco-panel-scales-mat1)"/>
+<path d="M227.6,0 L247.9,45 L238.4,90 L247.3,135 L254.5,180 L254.2,225 L229,270 L249.1,315 L236.1,360" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<g filter="url(#fresco-panel-scales-pig2)" opacity="0.9">
+<rect x="16" y="16" width="448" height="328" fill="#e6d6ae" opacity="0.6"/>
+<rect x="232" y="90" width="16" height="210" fill="#9A4A30"/>
+<rect x="110" y="84" width="260" height="12" fill="#9A4A30"/>
+<line x1="130" y1="96" x2="90" y2="180" stroke="#9A4A30" stroke-width="3"/>
+<line x1="130" y1="96" x2="170" y2="180" stroke="#9A4A30" stroke-width="3"/>
+<path d="M70,180 Q130,220 190,180Z" fill="#C9A44A"/>
+<line x1="350" y1="96" x2="310" y2="180" stroke="#9A4A30" stroke-width="3"/>
+<line x1="350" y1="96" x2="390" y2="180" stroke="#9A4A30" stroke-width="3"/>
+<path d="M290,180 Q350,220 410,180Z" fill="#C9A44A"/>
+<rect x="180" y="300" width="120" height="24" fill="#C98F3B"/>
+</g>
+<g filter="url(#fresco-panel-scales-pig3)" opacity="0.9">
+<rect x="8" y="8" width="464" height="344" fill="none" stroke="#9A4A30" stroke-width="8"/>
+</g>
+<g opacity="0.2">
+<rect x="0" y="0" width="480" height="360" fill="#ffffff" filter="url(#fresco-panel-scales-mot4)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="480" height="360" fill="#b9a98a" filter="url(#fresco-panel-scales-mot5)"/>
+</g>
+<rect x="0" y="0" width="480" height="360" filter="url(#fresco-panel-scales-grain6)"/>
+</svg>

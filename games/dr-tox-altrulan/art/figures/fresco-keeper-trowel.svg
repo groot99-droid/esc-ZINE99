@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 240" width="180" height="240" role="img" aria-labelledby="fresco-keeper-trowel-t fresco-keeper-trowel-d">
+<title id="fresco-keeper-trowel-t">Fresco walk: the keeper (mending)</title>
+<desc id="fresco-keeper-trowel-d">The keeper mending: the same painted glyph with a trowel raised to the wall.</desc>
+<defs><filter id="fresco-keeper-trowel-pig1" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="414" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter></defs>
+<g filter="url(#fresco-keeper-trowel-pig1)" opacity="0.9">
+<path d="M56.4,23.5 L72,17.6 L87.5,25.4 L91.5,52.8 L83.7,66.4 L103.2,89.8 L109,179.5 L118.8,238 L29.1,238 L38.8,171.7 L42.7,89.8 L56.4,66.4 L48.5,46.9Z" fill="#6f5a45"/>
+<path d="M56.4,23.5 L72,17.6 L87.5,25.4 L91.5,52.8 L83.7,66.4 L103.2,89.8 L109,179.5 L118.8,238 L29.1,238 L38.8,171.7 L42.7,89.8 L56.4,66.4 L48.5,46.9Z" fill="none" stroke="#9A4A30" stroke-width="3"/>
+<path d="M96,120 L134,84" stroke="#3d3229" stroke-width="7" stroke-linecap="round"/>
+<polygon points="128,72 152,78 142,98" fill="#9a8f80"/>
+<ellipse cx="36" cy="232" rx="20" ry="8" fill="#E2D7BF" stroke="#6f5a45" stroke-width="3"/>
+</g>
+</svg>

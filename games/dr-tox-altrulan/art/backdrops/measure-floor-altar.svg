@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="measure-floor-altar-t measure-floor-altar-d">
+<title id="measure-floor-altar-t">The Measure: the altar's terracotta floor (Measure 2)</title>
+<desc id="measure-floor-altar-d">The altar's floor: large square terracotta tiles in uneven reds, dark joints, worn smooth and stained, the light falling off at the edges.</desc>
+<defs><filter id="measure-floor-altar-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="275" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.9" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="measure-floor-altar-mot2" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.01" numOctaves="3" seed="844"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="measure-floor-altar-mot3" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="189"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><radialGradient id="measure-floor-altar-vig4" cx="50%" cy="50%" r="70%"><stop offset="55%" stop-color="#2a140a" stop-opacity="0"/><stop offset="100%" stop-color="#2a140a" stop-opacity="0.5"/></radialGradient></defs>
+<rect x="0" y="0" width="1280" height="720" fill="#5E2F1C"/>
+<g filter="url(#measure-floor-altar-mat1)">
+<rect x="4" y="4" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="4" y="124" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="4" y="244" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="4" y="364" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="4" y="484" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="4" y="604" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="164" y="4" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="164" y="124" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="164" y="244" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="164" y="364" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="164" y="484" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="164" y="604" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="324" y="4" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="324" y="124" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="324" y="244" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="324" y="364" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="324" y="484" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="324" y="604" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="484" y="4" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="484" y="124" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="484" y="244" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="484" y="364" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="484" y="484" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="484" y="604" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="644" y="4" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="644" y="124" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="644" y="244" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="644" y="364" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="644" y="484" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="644" y="604" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="804" y="4" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="804" y="124" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="804" y="244" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="804" y="364" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="804" y="484" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="804" y="604" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="964" y="4" width="152" height="112" rx="4" fill="#b86d42"/>
+<rect x="964" y="124" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="964" y="244" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="964" y="364" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="964" y="484" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="964" y="604" width="152" height="112" rx="4" fill="#B5653A"/>
+<rect x="1124" y="4" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="1124" y="124" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="1124" y="244" width="152" height="112" rx="4" fill="#a85b33"/>
+<rect x="1124" y="364" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="1124" y="484" width="152" height="112" rx="4" fill="#8E4A2C"/>
+<rect x="1124" y="604" width="152" height="112" rx="4" fill="#a85b33"/>
+</g>
+<g opacity="0.3">
+<rect x="0" y="0" width="1280" height="720" fill="#5E2F1C" filter="url(#measure-floor-altar-mot2)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="1280" height="720" fill="#E9D9BC" filter="url(#measure-floor-altar-mot3)"/>
+</g>
+<rect x="0" y="0" width="1280" height="720" fill="url(#measure-floor-altar-vig4)"/>
+</svg>

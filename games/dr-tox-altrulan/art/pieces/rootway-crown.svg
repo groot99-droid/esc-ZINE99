@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img" aria-labelledby="rootway-crown-t rootway-crown-d">
+<title id="rootway-crown-t">Root-way: the broken crown with its bell frame (the goal)</title>
+<desc id="rootway-crown-d">Root-way 2's goal: the tower's broken crown carved as a jagged parapet, a timber bell frame standing in it with six bells hung, the whole in relief.</desc>
+<defs><filter id="rootway-crown-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3.3" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="335" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.8" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="6" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rootway-crown-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="916" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="4" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M0,400 L0,220 L60,170 L110,210 L170,150 L260,190 L330,140 L420,200 L500,160 L560,210 L560,400Z" fill="#3a3224" opacity="0.2" transform="translate(5 6)"/>
+<g filter="url(#rootway-crown-mat1)">
+<path d="M0,400 L0,220 L60,170 L110,210 L170,150 L260,190 L330,140 L420,200 L500,160 L560,210 L560,400Z" fill="#DCD2BC"/>
+</g>
+<g filter="url(#rootway-crown-mat2)">
+<path d="M120,250 L140,40 L420,40 L440,250" fill="none" stroke="#d9cfb7" stroke-width="14"/>
+<rect x="130" y="64" width="300" height="14" fill="#d9cfb7"/>
+<path d="M151,98 Q160,91 169,98 L172,118 Q175,124.4 180,126.4 L140,126.4 Q145,124.4 148,118Z" fill="#e6dec9"/>
+<path d="M199,98 Q208,91 217,98 L220,118 Q223,124.4 228,126.4 L188,126.4 Q193,124.4 196,118Z" fill="#e6dec9"/>
+<path d="M247,98 Q256,91 265,98 L268,118 Q271,124.4 276,126.4 L236,126.4 Q241,124.4 244,118Z" fill="#e6dec9"/>
+<path d="M295,98 Q304,91 313,98 L316,118 Q319,124.4 324,126.4 L284,126.4 Q289,124.4 292,118Z" fill="#e6dec9"/>
+<path d="M343,98 Q352,91 361,98 L364,118 Q367,124.4 372,126.4 L332,126.4 Q337,124.4 340,118Z" fill="#e6dec9"/>
+<path d="M391,98 Q400,91 409,98 L412,118 Q415,124.4 420,126.4 L380,126.4 Q385,124.4 388,118Z" fill="#e6dec9"/>
+</g>
+</svg>

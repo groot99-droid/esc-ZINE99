@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="ending-two-readings-t ending-two-readings-d">
+<title id="ending-two-readings-t">Ending: Two Readings</title>
+<desc id="ending-two-readings-d">Ending lettering plate for Two Readings, a proposed ending (none in Altrulan is as written): the ending's last image small and still in a niche on the left; on the right its name gilded into a limestone stele, the cost first, then where the keeper, the Ghost and one more thing stand. Nobody is shown.</desc>
+<defs><filter id="ending-two-readings-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="8" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.9" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1.5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="ending-two-readings-mot2" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="413"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><radialGradient id="ending-two-readings-vig3" cx="50%" cy="50%" r="70%"><stop offset="55%" stop-color="#2a2418" stop-opacity="0"/><stop offset="100%" stop-color="#2a2418" stop-opacity="0.6"/></radialGradient><filter id="ending-two-readings-mat4" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feDiffuseLighting in="b" surfaceScale="-6" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><clipPath id="ending-two-readings-clip5"><rect x="40" y="40" width="520" height="595" rx="6"/></clipPath><linearGradient id="ending-two-readings-lg6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#bcd8db"/><stop offset="100%" stop-color="#6f9296"/></linearGradient><radialGradient id="ending-two-readings-rg7" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#F2C14E" stop-opacity="0.5"/><stop offset="100%" stop-color="#D99A2B" stop-opacity="0"/></radialGradient><filter id="ending-two-readings-mat8" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.5" result="b"/><feDiffuseLighting in="b" surfaceScale="-1.4" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="ending-two-readings-mat9" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.9" result="b"/><feDiffuseLighting in="b" surfaceScale="-2.2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="b" surfaceScale="-2.2" specularConstant="0.9" specularExponent="14" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><filter id="ending-two-readings-mat10" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.5" result="b"/><feDiffuseLighting in="b" surfaceScale="-1.4" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="0" y="0" width="1200" height="675" fill="#C7BCA4" filter="url(#ending-two-readings-mat1)"/>
+<g opacity="0.2">
+<rect x="0" y="0" width="1200" height="675" fill="#A89C84" filter="url(#ending-two-readings-mot2)"/>
+</g>
+<rect x="0" y="0" width="1200" height="675" fill="url(#ending-two-readings-vig3)"/>
+<rect x="34" y="34" width="532" height="607" rx="8" fill="#7b705a" filter="url(#ending-two-readings-mat4)"/>
+<g clip-path="url(#ending-two-readings-clip5)">
+<rect x="40" y="40" width="520" height="595" fill="#0e1517"/>
+<rect x="330" y="40" width="230" height="595" fill="url(#ending-two-readings-lg6)" opacity="0.6"/>
+<line x1="340" y1="90" x2="550" y2="90" stroke="#e2f0f1" stroke-width="1.5" opacity="0.3"/>
+<line x1="340" y1="154" x2="550" y2="154" stroke="#e2f0f1" stroke-width="1.5" opacity="0.3"/>
+<line x1="340" y1="218" x2="550" y2="218" stroke="#e2f0f1" stroke-width="1.5" opacity="0.3"/>
+<line x1="340" y1="282" x2="550" y2="282" stroke="#e2f0f1" stroke-width="1.5" opacity="0.3"/>
+<line x1="340" y1="346" x2="550" y2="346" stroke="#e2f0f1" stroke-width="1.5" opacity="0.3"/>
+<line x1="340" y1="410" x2="550" y2="410" stroke="#e2f0f1" stroke-width="1.5" opacity="0.3"/>
+<line x1="340" y1="474" x2="550" y2="474" stroke="#e2f0f1" stroke-width="1.5" opacity="0.3"/>
+<line x1="340" y1="538" x2="550" y2="538" stroke="#e2f0f1" stroke-width="1.5" opacity="0.3"/>
+<circle cx="150" cy="250" r="170" fill="url(#ending-two-readings-rg7)"/>
+<rect x="140" y="200" width="20" height="40" fill="#3a2c1c"/>
+<ellipse cx="150" cy="196" rx="12" ry="18" fill="#F2C14E"/>
+<path d="M80,420 Q190,396 300,420 L300,560 Q190,540 80,560Z" fill="#e8dfc8"/>
+<path d="M304,420 Q414,396 520,420 L520,560 Q414,540 304,560Z" fill="#e8dfc8"/>
+<line x1="96" y1="440" x2="280" y2="440" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<line x1="320" y1="440" x2="400" y2="440" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<path d="M420,439.1 L429,439.7 L438,439.4 L447,439.5 L456,440.9 L465,440.6 L474,438.9 L483,439.8 L492,438.8 L501,441.2 L510,438.9" fill="none" stroke="#3f5e7a" stroke-width="2.2"/>
+<line x1="96" y1="454" x2="280" y2="454" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<line x1="320" y1="454" x2="400" y2="454" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<path d="M420,454 L429,455 L438,452.9 L447,453.1 L456,454.3 L465,454.6 L474,454.4 L483,455.2 L492,454.8 L501,454.2 L510,452.9" fill="none" stroke="#3f5e7a" stroke-width="2.2"/>
+<line x1="96" y1="468" x2="280" y2="468" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<line x1="320" y1="468" x2="400" y2="468" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<path d="M420,468.5 L429,467.2 L438,468.4 L447,467.1 L456,466.8 L465,467.7 L474,466.9 L483,468.5 L492,467.9 L501,468.8 L510,467.5" fill="none" stroke="#3f5e7a" stroke-width="2.2"/>
+<line x1="96" y1="482" x2="280" y2="482" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<line x1="320" y1="482" x2="400" y2="482" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<path d="M420,482.9 L429,482.2 L438,482.3 L447,481.3 L456,480.7 L465,482.4 L474,482.4 L483,482.8 L492,482 L501,482 L510,481.5" fill="none" stroke="#3f5e7a" stroke-width="2.2"/>
+<line x1="96" y1="496" x2="280" y2="496" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<line x1="320" y1="496" x2="400" y2="496" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<path d="M420,496.9 L429,496 L438,495.8 L447,497.1 L456,495.1 L465,497.1 L474,496.1 L483,497 L492,496.3 L501,495 L510,495.7" fill="none" stroke="#3f5e7a" stroke-width="2.2"/>
+<line x1="96" y1="510" x2="280" y2="510" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<line x1="320" y1="510" x2="400" y2="510" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<path d="M420,508.9 L429,510.7 L438,508.9 L447,509 L456,510.9 L465,509.4 L474,509.1 L483,510.8 L492,509.6 L501,509.4 L510,511.3" fill="none" stroke="#3f5e7a" stroke-width="2.2"/>
+<line x1="96" y1="524" x2="280" y2="524" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<line x1="320" y1="524" x2="400" y2="524" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<path d="M420,522.7 L429,524.7 L438,523.4 L447,524.9 L456,523.3 L465,522.7 L474,523.5 L483,522.9 L492,523.5 L501,523.1 L510,525.1" fill="none" stroke="#3f5e7a" stroke-width="2.2"/>
+<line x1="96" y1="538" x2="280" y2="538" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<line x1="320" y1="538" x2="400" y2="538" stroke="#5a4a34" stroke-width="2.4" stroke-dasharray="10 3 5 3"/>
+<path d="M420,537.5 L429,539 L438,538.9 L447,539.2 L456,538.7 L465,538.2 L474,537.1 L483,537.3 L492,537.9 L501,538.5 L510,536.8" fill="none" stroke="#3f5e7a" stroke-width="2.2"/>
+<line x1="410" y1="430" x2="410" y2="556" stroke="#a08c6c" stroke-width="1.4"/>
+</g>
+<g filter="url(#ending-two-readings-mat8)">
+<text x="610" y="88" font-size="20" font-family="serif" fill="#574d3d" text-anchor="start" letter-spacing="6" font-weight="normal">ENDING  ·  PROPOSED</text>
+</g>
+<g filter="url(#ending-two-readings-mat9)">
+<text x="606" y="160" font-size="58" font-family="serif" fill="#D9B45A" text-anchor="start" letter-spacing="2" font-weight="bold">TWO READINGS</text>
+</g>
+<g filter="url(#ending-two-readings-mat10)">
+<text x="610" y="214" font-size="17" font-family="serif" fill="#574d3d" text-anchor="start" letter-spacing="6" font-weight="normal">THE COST</text>
+</g>
+<text x="610" y="250" font-size="24" font-family="serif" fill="#3b3226" text-anchor="start">The keeper carries both alone; she can say</text>
+<text x="610" y="282" font-size="24" font-family="serif" fill="#3b3226" text-anchor="start">neither to anyone without the other.</text>
+<line x1="610" y1="316" x2="1150" y2="316" stroke="#8a7f69" stroke-width="2"/>
+<text x="610" y="344" font-size="14" font-family="serif" fill="#7a5a24" text-anchor="start" font-weight="bold" letter-spacing="3">THE KEEPER</text>
+<text x="764" y="344" font-size="19" font-family="serif" fill="#3b3226" text-anchor="start" textLength="390" lengthAdjust="spacingAndGlyphs">two columns in one book, and nobody to read the second</text>
+<text x="610" y="382" font-size="14" font-family="serif" fill="#7a5a24" text-anchor="start" font-weight="bold" letter-spacing="3">THE GHOST</text>
+<text x="764" y="382" font-size="19" font-family="serif" fill="#3b3226" text-anchor="start">his hands go still in the water, resting</text>
+<text x="610" y="420" font-size="14" font-family="serif" fill="#7a5a24" text-anchor="start" font-weight="bold" letter-spacing="3">THE BOOK</text>
+<text x="764" y="420" font-size="19" font-family="serif" fill="#3b3226" text-anchor="start" textLength="390" lengthAdjust="spacingAndGlyphs">neither column a lie; neither corrects the other</text>
+</svg>

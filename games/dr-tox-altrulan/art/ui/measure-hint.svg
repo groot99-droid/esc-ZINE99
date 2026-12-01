@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="measure-hint-t measure-hint-d">
+<title id="measure-hint-t">The Measure: the hint outline (slip trail)</title>
+<desc id="measure-hint-d">The hint: a ring of cream slip trailed round a vessel's place, dotted as a slip-trailer leaves it, to outline the pour that starts a waste-free solution.</desc>
+<defs><filter id="measure-hint-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feDiffuseLighting in="b" surfaceScale="2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="b" surfaceScale="2" specularConstant="0.4" specularExponent="18" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<circle cx="186" cy="100" r="5" fill="#E9D9BC" filter="url(#measure-hint-mat1)"/>
+<circle cx="184.7" cy="114.9" r="5" fill="#E9D9BC"/>
+<circle cx="180.8" cy="129.4" r="5" fill="#E9D9BC"/>
+<circle cx="174.5" cy="143" r="5" fill="#E9D9BC"/>
+<circle cx="165.9" cy="155.3" r="5" fill="#E9D9BC"/>
+<circle cx="155.3" cy="165.9" r="5" fill="#E9D9BC"/>
+<circle cx="143" cy="174.5" r="5" fill="#E9D9BC"/>
+<circle cx="129.4" cy="180.8" r="5" fill="#E9D9BC"/>
+<circle cx="114.9" cy="184.7" r="5" fill="#E9D9BC"/>
+<circle cx="100" cy="186" r="5" fill="#E9D9BC"/>
+<circle cx="85.1" cy="184.7" r="5" fill="#E9D9BC"/>
+<circle cx="70.6" cy="180.8" r="5" fill="#E9D9BC"/>
+<circle cx="57" cy="174.5" r="5" fill="#E9D9BC"/>
+<circle cx="44.7" cy="165.9" r="5" fill="#E9D9BC"/>
+<circle cx="34.1" cy="155.3" r="5" fill="#E9D9BC"/>
+<circle cx="25.5" cy="143" r="5" fill="#E9D9BC"/>
+<circle cx="19.2" cy="129.4" r="5" fill="#E9D9BC"/>
+<circle cx="15.3" cy="114.9" r="5" fill="#E9D9BC"/>
+<circle cx="14" cy="100" r="5" fill="#E9D9BC"/>
+<circle cx="15.3" cy="85.1" r="5" fill="#E9D9BC"/>
+<circle cx="19.2" cy="70.6" r="5" fill="#E9D9BC"/>
+<circle cx="25.5" cy="57" r="5" fill="#E9D9BC"/>
+<circle cx="34.1" cy="44.7" r="5" fill="#E9D9BC"/>
+<circle cx="44.7" cy="34.1" r="5" fill="#E9D9BC"/>
+<circle cx="57" cy="25.5" r="5" fill="#E9D9BC"/>
+<circle cx="70.6" cy="19.2" r="5" fill="#E9D9BC"/>
+<circle cx="85.1" cy="15.3" r="5" fill="#E9D9BC"/>
+<circle cx="100" cy="14" r="5" fill="#E9D9BC"/>
+<circle cx="114.9" cy="15.3" r="5" fill="#E9D9BC"/>
+<circle cx="129.4" cy="19.2" r="5" fill="#E9D9BC"/>
+<circle cx="143" cy="25.5" r="5" fill="#E9D9BC"/>
+<circle cx="155.3" cy="34.1" r="5" fill="#E9D9BC"/>
+<circle cx="165.9" cy="44.7" r="5" fill="#E9D9BC"/>
+<circle cx="174.5" cy="57" r="5" fill="#E9D9BC"/>
+<circle cx="180.8" cy="70.6" r="5" fill="#E9D9BC"/>
+<circle cx="184.7" cy="85.1" r="5" fill="#E9D9BC"/>
+</svg>

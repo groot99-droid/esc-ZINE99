@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 310" width="260" height="310" role="img" aria-labelledby="measure-toad-last-t measure-toad-last-d">
+<title id="measure-toad-last-t">The Measure: the Last Toad, sealed</title>
+<desc id="measure-toad-last-d">The Last Toad, set apart: a darker amber jar bound twice with cord and stopped with a clay disc pressed with a toad, the only place a toad appears.</desc>
+<defs><filter id="measure-toad-last-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="24" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.5" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="5" specularConstant="0.9" specularExponent="22" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><filter id="measure-toad-last-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="486" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.8" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="4" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M88,40 L172,40 L172,65 C254,80 246,240 190,290 L70,290 C14,240 6,80 88,65Z" fill="#000" opacity="0.3" transform="translate(8 8)"/>
+<path d="M88,40 L172,40 L172,65 C254,80 246,240 190,290 L70,290 C14,240 6,80 88,65Z" fill="#b47a24" filter="url(#measure-toad-last-mat1)"/>
+<path d="M44,80 Q130,92 216,80" fill="none" stroke="#5a4636" stroke-width="5"/>
+<path d="M44,94 Q130,106 216,94" fill="none" stroke="#5a4636" stroke-width="5"/>
+<circle cx="130" cy="40" r="40" fill="#a99e8a" filter="url(#measure-toad-last-mat2)"/>
+<path d="M130,23.2 C144.4,23.2 146,52.8 130,55.2 C114,52.8 115.6,23.2 130,23.2Z" fill="none" stroke="#5a4636" stroke-width="3"/>
+<path d="M119.6,33.6 l-8.8,-4 l-0.8,-6.4" fill="none" stroke="#5a4636" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118.8,48 l-8,1.6 l1.6,8" fill="none" stroke="#5a4636" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140.4,33.6 l8.8,-4 l0.8,-6.4" fill="none" stroke="#5a4636" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M141.2,48 l8,1.6 l-1.6,8" fill="none" stroke="#5a4636" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="135.8" cy="38.7" r="1.2" fill="#5a4636"/>
+<circle cx="134.1" cy="31.3" r="1.2" fill="#5a4636"/>
+<circle cx="132.9" cy="43.1" r="1.2" fill="#5a4636"/>
+<circle cx="122.7" cy="38.1" r="1.2" fill="#5a4636"/>
+<circle cx="130.1" cy="36.9" r="1.2" fill="#5a4636"/>
+<circle cx="131.6" cy="49.3" r="1.2" fill="#5a4636"/>
+<circle cx="125.7" cy="36.5" r="1.2" fill="#5a4636"/>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="rubbing-halos-paper-t rubbing-halos-paper-d">
+<title id="rubbing-halos-paper-t">Rubbing: the relief of Aleglethan's halos (blank sheet)</title>
+<desc id="rubbing-halos-paper-d">Rubbing, the shrine's relief (Rubbing 2): a calm faceless standing shape ringed by five halos and thirty-two rays, rings round its hands, a garland below: a white sheet laid on it, the faint grey impression of what is under showing through, nothing rubbed yet.</desc>
+<defs><filter id="rubbing-halos-paper-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves="3" seed="9" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.292"/><feFuncG type="linear" slope="1.292"/><feFuncB type="linear" slope="1.292"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rubbing-halos-paper-grain2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="642"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="800" height="600" fill="#F4F1E8" filter="url(#rubbing-halos-paper-mat1)"/>
+<path d="M40,560 L40,180 A360,150 0 0 1 760,180 L760,560" fill="none" stroke="#d9d3c4" stroke-width="4.2"/>
+<circle cx="400" cy="300" r="70" fill="none" stroke="#d9d3c4" stroke-width="3.6"/>
+<circle cx="400" cy="300" r="110" fill="none" stroke="#d9d3c4" stroke-width="3.6"/>
+<circle cx="400" cy="300" r="150" fill="none" stroke="#d9d3c4" stroke-width="3.6"/>
+<circle cx="400" cy="300" r="190" fill="none" stroke="#d9d3c4" stroke-width="3.6"/>
+<circle cx="400" cy="300" r="230" fill="none" stroke="#d9d3c4" stroke-width="3.6"/>
+<line x1="636" y1="300" x2="670" y2="300" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="631.5" y1="346" x2="664.8" y2="352.7" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="618" y1="390.3" x2="649.4" y2="403.3" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="596.2" y1="431.1" x2="624.5" y2="450" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="566.9" y1="466.9" x2="590.9" y2="490.9" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="531.1" y1="496.2" x2="550" y2="524.5" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="490.3" y1="518" x2="503.3" y2="549.4" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="446" y1="531.5" x2="452.7" y2="564.8" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="400" y1="536" x2="400" y2="570" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="354" y1="531.5" x2="347.3" y2="564.8" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="309.7" y1="518" x2="296.7" y2="549.4" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="268.9" y1="496.2" x2="250" y2="524.5" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="233.1" y1="466.9" x2="209.1" y2="490.9" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="203.8" y1="431.1" x2="175.5" y2="450" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="182" y1="390.3" x2="150.6" y2="403.3" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="168.5" y1="346" x2="135.2" y2="352.7" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="164" y1="300" x2="130" y2="300" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="168.5" y1="254" x2="135.2" y2="247.3" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="182" y1="209.7" x2="150.6" y2="196.7" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="203.8" y1="168.9" x2="175.5" y2="150" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="233.1" y1="133.1" x2="209.1" y2="109.1" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="268.9" y1="103.8" x2="250" y2="75.5" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="309.7" y1="82" x2="296.7" y2="50.6" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="354" y1="68.5" x2="347.3" y2="35.2" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="400" y1="64" x2="400" y2="30" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="446" y1="68.5" x2="452.7" y2="35.2" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="490.3" y1="82" x2="503.3" y2="50.6" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="531.1" y1="103.8" x2="550" y2="75.5" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="566.9" y1="133.1" x2="590.9" y2="109.1" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="596.2" y1="168.9" x2="624.5" y2="150" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="618" y1="209.7" x2="649.4" y2="196.7" stroke="#d9d3c4" stroke-width="3"/>
+<line x1="631.5" y1="254" x2="664.8" y2="247.3" stroke="#d9d3c4" stroke-width="3"/>
+<path d="M381.8,184 L402.6,176.2 L423.4,186.6 L428.6,223 L418.2,241.2 L444.2,272.4 L452,392 L465,470 L345.4,470 L358.4,381.6 L363.6,272.4 L381.8,241.2 L371.4,215.2Z" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="330" cy="380" r="26" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="330" cy="380" r="14" fill="none" stroke="#d9d3c4" stroke-width="2.1"/>
+<circle cx="470" cy="380" r="26" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="470" cy="380" r="14" fill="none" stroke="#d9d3c4" stroke-width="2.1"/>
+<circle cx="120" cy="520" r="16" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="190" cy="528.4" r="16" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="260" cy="535.6" r="16" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="330" cy="540.3" r="16" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="400" cy="542" r="16" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="470" cy="540.3" r="16" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="540" cy="535.6" r="16" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="610" cy="528.4" r="16" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<circle cx="680" cy="520" r="16" fill="none" stroke="#d9d3c4" stroke-width="3"/>
+<rect x="0" y="0" width="800" height="600" filter="url(#rubbing-halos-paper-grain2)"/>
+</svg>

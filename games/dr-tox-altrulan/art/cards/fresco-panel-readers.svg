@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="fresco-panel-readers-t fresco-panel-readers-d">
+<title id="fresco-panel-readers-t">Fresco walk: the Readers and the Marchers (a crowd of lamps)</title>
+<desc id="fresco-panel-readers-d">A fresco panel: the crowd as scripture paints it, rows of small sinopia and black cloaks each under a lamp, massed up the panel. No faces.</desc>
+<defs><filter id="fresco-panel-readers-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="972" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.279"/><feFuncG type="linear" slope="1.279"/><feFuncB type="linear" slope="1.279"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="fresco-panel-readers-pig2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="357" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-readers-pig3" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="247" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-readers-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="339"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-readers-mot5" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="538"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-readers-grain6" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="291"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="480" height="360" fill="#EDE4D0" filter="url(#fresco-panel-readers-mat1)"/>
+<path d="M249.2,0 L239.3,45 L238.4,90 L245.9,135 L248.8,180 L239.9,225 L246.9,270 L246.3,315 L252.4,360" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<g filter="url(#fresco-panel-readers-pig2)" opacity="0.9">
+<rect x="16" y="16" width="448" height="328" fill="#cdb98f" opacity="0.5"/>
+<path d="M40,320 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="50" cy="290" r="4" fill="#F2C14E"/>
+<path d="M70,320 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="80" cy="290" r="4" fill="#F2C14E"/>
+<path d="M100,320 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="110" cy="290" r="4" fill="#F2C14E"/>
+<path d="M130,320 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="140" cy="290" r="4" fill="#F2C14E"/>
+<path d="M160,320 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="170" cy="290" r="4" fill="#F2C14E"/>
+<path d="M190,320 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="200" cy="290" r="4" fill="#F2C14E"/>
+<path d="M220,320 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="230" cy="290" r="4" fill="#F2C14E"/>
+<path d="M250,320 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="260" cy="290" r="4" fill="#F2C14E"/>
+<path d="M280,320 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="290" cy="290" r="4" fill="#F2C14E"/>
+<path d="M310,320 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="320" cy="290" r="4" fill="#F2C14E"/>
+<path d="M340,320 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="350" cy="290" r="4" fill="#F2C14E"/>
+<path d="M370,320 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="380" cy="290" r="4" fill="#F2C14E"/>
+<path d="M400,320 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="410" cy="290" r="4" fill="#F2C14E"/>
+<path d="M430,320 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="440" cy="290" r="4" fill="#F2C14E"/>
+<path d="M54,286 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="64" cy="256" r="4" fill="#F2C14E"/>
+<path d="M84,286 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="94" cy="256" r="4" fill="#F2C14E"/>
+<path d="M114,286 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="124" cy="256" r="4" fill="#F2C14E"/>
+<path d="M144,286 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="154" cy="256" r="4" fill="#F2C14E"/>
+<path d="M174,286 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="184" cy="256" r="4" fill="#F2C14E"/>
+<path d="M204,286 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="214" cy="256" r="4" fill="#F2C14E"/>
+<path d="M234,286 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="244" cy="256" r="4" fill="#F2C14E"/>
+<path d="M264,286 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="274" cy="256" r="4" fill="#F2C14E"/>
+<path d="M294,286 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="304" cy="256" r="4" fill="#F2C14E"/>
+<path d="M324,286 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="334" cy="256" r="4" fill="#F2C14E"/>
+<path d="M354,286 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="364" cy="256" r="4" fill="#F2C14E"/>
+<path d="M384,286 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="394" cy="256" r="4" fill="#F2C14E"/>
+<path d="M414,286 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="424" cy="256" r="4" fill="#F2C14E"/>
+<path d="M68,252 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="78" cy="222" r="4" fill="#F2C14E"/>
+<path d="M98,252 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="108" cy="222" r="4" fill="#F2C14E"/>
+<path d="M128,252 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="138" cy="222" r="4" fill="#F2C14E"/>
+<path d="M158,252 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="168" cy="222" r="4" fill="#F2C14E"/>
+<path d="M188,252 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="198" cy="222" r="4" fill="#F2C14E"/>
+<path d="M218,252 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="228" cy="222" r="4" fill="#F2C14E"/>
+<path d="M248,252 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="258" cy="222" r="4" fill="#F2C14E"/>
+<path d="M278,252 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="288" cy="222" r="4" fill="#F2C14E"/>
+<path d="M308,252 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="318" cy="222" r="4" fill="#F2C14E"/>
+<path d="M338,252 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="348" cy="222" r="4" fill="#F2C14E"/>
+<path d="M368,252 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="378" cy="222" r="4" fill="#F2C14E"/>
+<path d="M398,252 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="408" cy="222" r="4" fill="#F2C14E"/>
+<path d="M82,218 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="92" cy="188" r="4" fill="#F2C14E"/>
+<path d="M112,218 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="122" cy="188" r="4" fill="#F2C14E"/>
+<path d="M142,218 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="152" cy="188" r="4" fill="#F2C14E"/>
+<path d="M172,218 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="182" cy="188" r="4" fill="#F2C14E"/>
+<path d="M202,218 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="212" cy="188" r="4" fill="#F2C14E"/>
+<path d="M232,218 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="242" cy="188" r="4" fill="#F2C14E"/>
+<path d="M262,218 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="272" cy="188" r="4" fill="#F2C14E"/>
+<path d="M292,218 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="302" cy="188" r="4" fill="#F2C14E"/>
+<path d="M322,218 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="332" cy="188" r="4" fill="#F2C14E"/>
+<path d="M352,218 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="362" cy="188" r="4" fill="#F2C14E"/>
+<path d="M382,218 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="392" cy="188" r="4" fill="#F2C14E"/>
+<path d="M96,184 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="106" cy="154" r="4" fill="#F2C14E"/>
+<path d="M126,184 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="136" cy="154" r="4" fill="#F2C14E"/>
+<path d="M156,184 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="166" cy="154" r="4" fill="#F2C14E"/>
+<path d="M186,184 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="196" cy="154" r="4" fill="#F2C14E"/>
+<path d="M216,184 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="226" cy="154" r="4" fill="#F2C14E"/>
+<path d="M246,184 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="256" cy="154" r="4" fill="#F2C14E"/>
+<path d="M276,184 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="286" cy="154" r="4" fill="#F2C14E"/>
+<path d="M306,184 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="316" cy="154" r="4" fill="#F2C14E"/>
+<path d="M336,184 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="346" cy="154" r="4" fill="#F2C14E"/>
+<path d="M366,184 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="376" cy="154" r="4" fill="#F2C14E"/>
+<path d="M110,150 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="120" cy="120" r="4" fill="#F2C14E"/>
+<path d="M140,150 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="150" cy="120" r="4" fill="#F2C14E"/>
+<path d="M170,150 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="180" cy="120" r="4" fill="#F2C14E"/>
+<path d="M200,150 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="210" cy="120" r="4" fill="#F2C14E"/>
+<path d="M230,150 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="240" cy="120" r="4" fill="#F2C14E"/>
+<path d="M260,150 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="270" cy="120" r="4" fill="#F2C14E"/>
+<path d="M290,150 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="300" cy="120" r="4" fill="#F2C14E"/>
+<path d="M320,150 l10,-26 l10,26Z" fill="#3a3530"/>
+<circle cx="330" cy="120" r="4" fill="#F2C14E"/>
+<path d="M350,150 l10,-26 l10,26Z" fill="#9A4A30"/>
+<circle cx="360" cy="120" r="4" fill="#F2C14E"/>
+</g>
+<g filter="url(#fresco-panel-readers-pig3)" opacity="0.9">
+<rect x="8" y="8" width="464" height="344" fill="none" stroke="#9A4A30" stroke-width="8"/>
+</g>
+<g opacity="0.2">
+<rect x="0" y="0" width="480" height="360" fill="#ffffff" filter="url(#fresco-panel-readers-mot4)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="480" height="360" fill="#b9a98a" filter="url(#fresco-panel-readers-mot5)"/>
+</g>
+<rect x="0" y="0" width="480" height="360" filter="url(#fresco-panel-readers-grain6)"/>
+</svg>

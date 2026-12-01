@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190" role="img" aria-labelledby="measure-bowl-t measure-bowl-d">
+<title id="measure-bowl-t">The Measure: a pilgrim's bowl (empty)</title>
+<desc id="measure-bowl-d">A pilgrim's bowl: a wide cream-slipped bowl with a red foot, four strokes incised on its side for the four lulls it takes, its inside dark and empty.</desc>
+<defs><filter id="measure-bowl-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="671" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="5" specularConstant="0.4" specularExponent="22" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><clipPath id="measure-bowl-clip2"><path d="M20,40 L300,40 Q300,150 160,170 Q20,150 20,40Z"/></clipPath><filter id="measure-bowl-mat3" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2" result="b"/><feDiffuseLighting in="b" surfaceScale="2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M20,40 L300,40 Q300,150 160,170 Q20,150 20,40Z" fill="#000" opacity="0.3" transform="translate(6 8)"/>
+<g filter="url(#measure-bowl-mat1)">
+<path d="M20,40 L300,40 Q300,150 160,170 Q20,150 20,40Z" fill="#E9D9BC"/>
+<path d="M30,110 Q160,140 290,110 L290,200 L30,200Z" fill="#B5653A" clip-path="url(#measure-bowl-clip2)"/>
+</g>
+<ellipse cx="160" cy="40" rx="140" ry="22" fill="#8E4A2C"/>
+<ellipse cx="160" cy="42" rx="128" ry="17" fill="#6f3a20" filter="url(#measure-bowl-mat3)"/>
+<line x1="118" y1="76" x2="118" y2="116" stroke="#8E4A2C" stroke-width="5" stroke-linecap="round"/>
+<line x1="146" y1="76" x2="146" y2="116" stroke="#8E4A2C" stroke-width="5" stroke-linecap="round"/>
+<line x1="174" y1="76" x2="174" y2="116" stroke="#8E4A2C" stroke-width="5" stroke-linecap="round"/>
+<line x1="202" y1="76" x2="202" y2="116" stroke="#8E4A2C" stroke-width="5" stroke-linecap="round"/>
+</svg>

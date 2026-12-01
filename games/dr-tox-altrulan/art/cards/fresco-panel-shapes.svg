@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="fresco-panel-shapes-t fresco-panel-shapes-d">
+<title id="fresco-panel-shapes-t">Fresco walk: his shapes were many (blank niches)</title>
+<desc id="fresco-panel-shapes-d">A fresco panel: five painted niches in a row on ochre plinths, each left blank: his shapes were many and no two alike. With carried shapes, the page lays one in a niche; with none, they stay blank.</desc>
+<defs><filter id="fresco-panel-shapes-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="205" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.279"/><feFuncG type="linear" slope="1.279"/><feFuncB type="linear" slope="1.279"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="fresco-panel-shapes-pig2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="951" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-shapes-pig3" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="730" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-shapes-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="592"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-shapes-mot5" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="270"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-shapes-grain6" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="39"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="480" height="360" fill="#EDE4D0" filter="url(#fresco-panel-shapes-mat1)"/>
+<path d="M169.1,0 L169.6,45 L151.8,90 L166.1,135 L147.3,180 L162.8,225 L160.2,270 L143,315 L143.7,360" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<g filter="url(#fresco-panel-shapes-pig2)" opacity="0.9">
+<path d="M40,300 L40,120 A34,34 0 0 1 108,120 L108,300Z" fill="#d2c2a0"/>
+<path d="M40,300 L40,120 A34,34 0 0 1 108,120 L108,300Z" fill="none" stroke="#9A4A30" stroke-width="3"/>
+<rect x="36" y="300" width="76" height="12" fill="#C98F3B"/>
+<path d="M124,300 L124,120 A34,34 0 0 1 192,120 L192,300Z" fill="#d2c2a0"/>
+<path d="M124,300 L124,120 A34,34 0 0 1 192,120 L192,300Z" fill="none" stroke="#9A4A30" stroke-width="3"/>
+<rect x="120" y="300" width="76" height="12" fill="#C98F3B"/>
+<path d="M208,300 L208,120 A34,34 0 0 1 276,120 L276,300Z" fill="#d2c2a0"/>
+<path d="M208,300 L208,120 A34,34 0 0 1 276,120 L276,300Z" fill="none" stroke="#9A4A30" stroke-width="3"/>
+<rect x="204" y="300" width="76" height="12" fill="#C98F3B"/>
+<path d="M292,300 L292,120 A34,34 0 0 1 360,120 L360,300Z" fill="#d2c2a0"/>
+<path d="M292,300 L292,120 A34,34 0 0 1 360,120 L360,300Z" fill="none" stroke="#9A4A30" stroke-width="3"/>
+<rect x="288" y="300" width="76" height="12" fill="#C98F3B"/>
+<path d="M376,300 L376,120 A34,34 0 0 1 444,120 L444,300Z" fill="#d2c2a0"/>
+<path d="M376,300 L376,120 A34,34 0 0 1 444,120 L444,300Z" fill="none" stroke="#9A4A30" stroke-width="3"/>
+<rect x="372" y="300" width="76" height="12" fill="#C98F3B"/>
+<rect x="30" y="40" width="420" height="30" fill="#C98F3B" opacity="0.5"/>
+</g>
+<g filter="url(#fresco-panel-shapes-pig3)" opacity="0.9">
+<rect x="8" y="8" width="464" height="344" fill="none" stroke="#9A4A30" stroke-width="8"/>
+</g>
+<g opacity="0.2">
+<rect x="0" y="0" width="480" height="360" fill="#ffffff" filter="url(#fresco-panel-shapes-mot4)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="480" height="360" fill="#b9a98a" filter="url(#fresco-panel-shapes-mot5)"/>
+</g>
+<rect x="0" y="0" width="480" height="360" filter="url(#fresco-panel-shapes-grain6)"/>
+</svg>

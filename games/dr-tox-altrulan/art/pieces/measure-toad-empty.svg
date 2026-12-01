@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 310" width="260" height="310" role="img" aria-labelledby="measure-toad-empty-t measure-toad-empty-d">
+<title id="measure-toad-empty-t">The Measure: an open Toad, spent</title>
+<desc id="measure-toad-empty-d">An open Toad poured out: dull brown clay where the glaze looked full, its mouth dark.</desc>
+<defs><filter id="measure-toad-empty-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="80" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.5" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M88,40 L172,40 L172,65 C254,80 246,240 190,290 L70,290 C14,240 6,80 88,65Z" fill="#000" opacity="0.3" transform="translate(8 8)"/>
+<path d="M88,40 L172,40 L172,65 C254,80 246,240 190,290 L70,290 C14,240 6,80 88,65Z" fill="#7a4226" filter="url(#measure-toad-empty-mat1)"/>
+<ellipse cx="130" cy="42" rx="42" ry="9" fill="#5E2F1C"/>
+</svg>

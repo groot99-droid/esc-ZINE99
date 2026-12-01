@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-labelledby="fresco-under-glass-t fresco-under-glass-d">
+<title id="fresco-under-glass-t">Under the crack: the hub's glass, its etched panel code</title>
+<desc id="fresco-under-glass-d">Behind the drum's plaster, the hub's own glass: a pale pane in a steel frame with a small etched code in one corner. Gray-teal concrete and film grain: the Age's own look, seen only through a crack.</desc>
+<defs><filter id="fresco-under-glass-mot1" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="242"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-under-glass-mot2" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="680"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-under-glass-grain3" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="862"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.4 0"/></filter><radialGradient id="fresco-under-glass-vig4" cx="50%" cy="50%" r="70%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.5"/></radialGradient></defs>
+<rect x="0" y="0" width="320" height="240" fill="#6f7c7b"/>
+<g opacity="0.6">
+<rect x="0" y="0" width="320" height="240" fill="#5E7375" filter="url(#fresco-under-glass-mot1)"/>
+</g>
+<g opacity="0.3">
+<rect x="0" y="0" width="320" height="240" fill="#3b4748" filter="url(#fresco-under-glass-mot2)"/>
+</g>
+<line x1="0" y1="40" x2="320" y2="40" stroke="#4b5859" stroke-width="1" opacity="0.4"/>
+<line x1="0" y1="100" x2="320" y2="100" stroke="#4b5859" stroke-width="1" opacity="0.4"/>
+<line x1="0" y1="160" x2="320" y2="160" stroke="#4b5859" stroke-width="1" opacity="0.4"/>
+<line x1="0" y1="220" x2="320" y2="220" stroke="#4b5859" stroke-width="1" opacity="0.4"/>
+<rect x="30" y="20" width="260" height="200" fill="#c4d2d3" opacity="0.6" stroke="#2f393a" stroke-width="6"/>
+<line x1="60" y1="40" x2="140" y2="200" stroke="#ffffff" stroke-width="3" opacity="0.4"/>
+<text x="270" y="206" font-size="13" font-family="monospace" fill="#2f393a" text-anchor="end">PNL 3-C-117</text>
+<rect x="0" y="0" width="320" height="240" filter="url(#fresco-under-glass-grain3)"/>
+<rect x="0" y="0" width="320" height="240" fill="url(#fresco-under-glass-vig4)"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 60" width="48" height="60" role="img" aria-labelledby="measure-tally-crossed-t measure-tally-crossed-d">
+<title id="measure-tally-crossed-t">The Measure: a crossed tally (a lull poured to the earth)</title>
+<desc id="measure-tally-crossed-d">A crossed tally for a lull poured to the earth: two strokes scratched across each other through the slip.</desc>
+<defs><filter id="measure-tally-crossed-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.8" result="b"/><feDiffuseLighting in="b" surfaceScale="-1.5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<g filter="url(#measure-tally-crossed-mat1)">
+<path d="M8,8 L40,52 M40,8 L8,52" fill="none" stroke="#8E4A2C" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>

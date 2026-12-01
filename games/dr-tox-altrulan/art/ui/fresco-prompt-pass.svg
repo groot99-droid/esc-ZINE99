@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 96" width="240" height="96" role="img" aria-labelledby="fresco-prompt-pass-t fresco-prompt-pass-d">
+<title id="fresco-prompt-pass-t">Fresco walk: choice PASS</title>
+<desc id="fresco-prompt-pass-d">A choice at a crack, painted on the plaster: a cartouche lettered PASS in vine black (leave the crack as it is).</desc>
+<defs><filter id="fresco-prompt-pass-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="524" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.279"/><feFuncG type="linear" slope="1.279"/><feFuncB type="linear" slope="1.279"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="fresco-prompt-pass-pig2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="124" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-prompt-pass-mot3" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="331"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-prompt-pass-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="524"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-prompt-pass-grain5" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="378"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="240" height="96" fill="#EDE4D0" filter="url(#fresco-prompt-pass-mat1)"/>
+<g filter="url(#fresco-prompt-pass-pig2)" opacity="0.9">
+<path d="M20,48 Q20,12 60,12 L180,12 Q220,12 220,48 Q220,84 180,84 L60,84 Q20,84 20,48Z" fill="#ead9ae"/>
+<path d="M20,48 Q20,12 60,12 L180,12 Q220,12 220,48 Q220,84 180,84 L60,84 Q20,84 20,48Z" fill="none" stroke="#3a3530" stroke-width="5"/>
+</g>
+<text x="120" y="60" font-size="30" font-family="serif" fill="#3a3530" text-anchor="middle" font-weight="bold" letter-spacing="4">PASS</text>
+<g opacity="0.2">
+<rect x="0" y="0" width="240" height="96" fill="#ffffff" filter="url(#fresco-prompt-pass-mot3)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="240" height="96" fill="#b9a98a" filter="url(#fresco-prompt-pass-mot4)"/>
+</g>
+<rect x="0" y="0" width="240" height="96" filter="url(#fresco-prompt-pass-grain5)"/>
+</svg>

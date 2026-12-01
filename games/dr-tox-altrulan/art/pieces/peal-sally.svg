@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 420" width="80" height="420" role="img" aria-labelledby="peal-sally-t peal-sally-d">
+<title id="peal-sally-t">The Peal: the sally (the rope's grip, in gold)</title>
+<desc id="peal-sally-d">The bell rope at the side of the page, worked into the gold like everything else: a twisted rope raised from the sheet, thickening into the sally's tufted grip, its bands told by chased rings.</desc>
+<defs><filter id="peal-sally-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" seed="985" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.2" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="5" specularConstant="0.8" specularExponent="16" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><filter id="peal-sally-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.8" result="b"/><feDiffuseLighting in="b" surfaceScale="-2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.175"/><feFuncG type="linear" slope="1.175"/><feFuncB type="linear" slope="1.175"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="b" surfaceScale="-2" specularConstant="0.5" specularExponent="18" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<g filter="url(#peal-sally-mat1)">
+<path d="M40,0 L40,220" fill="none" stroke="#D9B45A" stroke-width="10"/>
+<rect x="22" y="220" width="36" height="150" rx="16" fill="#D9B45A"/>
+<path d="M40,370 L40,410" fill="none" stroke="#D9B45A" stroke-width="10"/>
+</g>
+<g filter="url(#peal-sally-mat2)">
+<line x1="34" y1="12" x2="46" y2="22" stroke="#A9852F" stroke-width="2"/>
+<line x1="34" y1="32" x2="46" y2="42" stroke="#A9852F" stroke-width="2"/>
+<line x1="34" y1="52" x2="46" y2="62" stroke="#A9852F" stroke-width="2"/>
+<line x1="34" y1="72" x2="46" y2="82" stroke="#A9852F" stroke-width="2"/>
+<line x1="34" y1="92" x2="46" y2="102" stroke="#A9852F" stroke-width="2"/>
+<line x1="34" y1="112" x2="46" y2="122" stroke="#A9852F" stroke-width="2"/>
+<line x1="34" y1="132" x2="46" y2="142" stroke="#A9852F" stroke-width="2"/>
+<line x1="34" y1="152" x2="46" y2="162" stroke="#A9852F" stroke-width="2"/>
+<line x1="34" y1="172" x2="46" y2="182" stroke="#A9852F" stroke-width="2"/>
+<line x1="34" y1="192" x2="46" y2="202" stroke="#A9852F" stroke-width="2"/>
+<line x1="24" y1="236" x2="56" y2="236" stroke="#A9852F" stroke-width="3"/>
+<line x1="24" y1="260" x2="56" y2="260" stroke="#A9852F" stroke-width="3"/>
+<line x1="24" y1="284" x2="56" y2="284" stroke="#A9852F" stroke-width="3"/>
+<line x1="24" y1="308" x2="56" y2="308" stroke="#A9852F" stroke-width="3"/>
+<line x1="24" y1="332" x2="56" y2="332" stroke="#A9852F" stroke-width="3"/>
+<line x1="24" y1="356" x2="56" y2="356" stroke="#A9852F" stroke-width="3"/>
+</g>
+</svg>

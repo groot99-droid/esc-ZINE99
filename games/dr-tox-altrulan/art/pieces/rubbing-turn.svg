@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 180" width="96" height="180" role="img" aria-labelledby="rubbing-turn-t rubbing-turn-d">
+<title id="rubbing-turn-t">Rubbing: the brass's turn handle</title>
+<desc id="rubbing-turn-d">The handle at the brass's edge that turns it on its pins: a worn grey iron grip and a curved arrow scratched in white, in the page's two inks.</desc>
+<defs><filter id="rubbing-turn-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feDiffuseLighting in="b" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="b" surfaceScale="5" specularConstant="0.3" specularExponent="18" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="30" y="40" width="36" height="130" rx="16" fill="#5a554e" filter="url(#rubbing-turn-mat1)"/>
+<path d="M22,64 A28,28 0 1 1 74,64" fill="none" stroke="#F4F1E8" stroke-width="4"/>
+<path d="M74,64 l-13,-2 l10,-10Z" fill="#F4F1E8"/>
+</svg>

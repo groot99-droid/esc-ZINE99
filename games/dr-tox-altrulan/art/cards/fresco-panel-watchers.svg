@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="fresco-panel-watchers-t fresco-panel-watchers-d">
+<title id="fresco-panel-watchers-t">Fresco walk: the Four Watchers (empty outlines)</title>
+<desc id="fresco-panel-watchers-d">A fresco panel: four robed outlines in sinopia line with nothing painted inside them, under an ochre arc: the Four Watchers, or with the Four Taken the same four outlines.</desc>
+<defs><filter id="fresco-panel-watchers-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="161" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.279"/><feFuncG type="linear" slope="1.279"/><feFuncB type="linear" slope="1.279"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="fresco-panel-watchers-pig2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="562" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-watchers-pig3" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="841" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feGaussianBlur in="d" stdDeviation="0.7"/></filter><filter id="fresco-panel-watchers-mot4" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="686"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-watchers-mot5" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="642"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="fresco-panel-watchers-grain6" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="273"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0"/></filter></defs>
+<rect x="0" y="0" width="480" height="360" fill="#EDE4D0" filter="url(#fresco-panel-watchers-mat1)"/>
+<path d="M284.1,0 L293.5,45 L301.2,90 L282,135 L304,180 L277.9,225 L294.3,270 L297.8,315 L290,360" fill="none" stroke="#c8bca2" stroke-width="2" opacity="0.9"/>
+<g filter="url(#fresco-panel-watchers-pig2)" opacity="0.9">
+<rect x="16" y="16" width="448" height="328" fill="#d4c39c" opacity="0.5"/>
+<path d="M54.6,78 L72.2,71.4 L89.8,80.2 L94.2,111 L85.4,126.4 L107.4,152.8 L114,254 L125,320 L23.8,320 L34.8,245.2 L39.2,152.8 L54.6,126.4 L45.8,104.4Z" fill="none" stroke="#9A4A30" stroke-width="5"/>
+<path d="M158.6,78 L176.2,71.4 L193.8,80.2 L198.2,111 L189.4,126.4 L211.4,152.8 L218,254 L229,320 L127.8,320 L138.8,245.2 L143.2,152.8 L158.6,126.4 L149.8,104.4Z" fill="none" stroke="#9A4A30" stroke-width="5"/>
+<path d="M262.6,78 L280.2,71.4 L297.8,80.2 L302.2,111 L293.4,126.4 L315.4,152.8 L322,254 L333,320 L231.8,320 L242.8,245.2 L247.2,152.8 L262.6,126.4 L253.8,104.4Z" fill="none" stroke="#9A4A30" stroke-width="5"/>
+<path d="M366.6,78 L384.2,71.4 L401.8,80.2 L406.2,111 L397.4,126.4 L419.4,152.8 L426,254 L437,320 L335.8,320 L346.8,245.2 L351.2,152.8 L366.6,126.4 L357.8,104.4Z" fill="none" stroke="#9A4A30" stroke-width="5"/>
+<path d="M30,60 Q240,10 450,60" fill="none" stroke="#C98F3B" stroke-width="6"/>
+</g>
+<g filter="url(#fresco-panel-watchers-pig3)" opacity="0.9">
+<rect x="8" y="8" width="464" height="344" fill="none" stroke="#9A4A30" stroke-width="8"/>
+</g>
+<g opacity="0.2">
+<rect x="0" y="0" width="480" height="360" fill="#ffffff" filter="url(#fresco-panel-watchers-mot4)"/>
+</g>
+<g opacity="0.1">
+<rect x="0" y="0" width="480" height="360" fill="#b9a98a" filter="url(#fresco-panel-watchers-mot5)"/>
+</g>
+<rect x="0" y="0" width="480" height="360" filter="url(#fresco-panel-watchers-grain6)"/>
+</svg>

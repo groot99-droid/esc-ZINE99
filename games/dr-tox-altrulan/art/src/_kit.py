@@ -121,7 +121,7 @@ def material(a, bevel=4.0, blur=2.5, tex=0.0, freq=0.05, octaves=3, elev=50, az=
     if spec:
         parts.append(f'<feSpecularLighting in="{hin}" surfaceScale="{f(s)}" specularConstant="{f(spec)}" '
                      f'specularExponent="{spec_exp}" lighting-color="{spec_color}" result="S">'
-                     f'<feDistantLight azimuth="{az}" elevation="{elev + 8}"/></feSpecularLighting>')
+                     f'<feDistantLight azimuth="{az}" elevation="{max(12, elev - 28)}"/></feSpecularLighting>')
         parts.append('<feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/>')
         out = "ms"
     parts.append(f'<feComposite in="{out}" in2="SourceAlpha" operator="in"/></filter>')
@@ -243,19 +243,20 @@ def hand_d(x, y, s=1.0, flip=False, spread=1.0):
 
 
 def toad_stamp(a, cx, cy, r, color=TERRADK, sw=2.5):
-    """The toad, only as a stamp pressed in a clay seal (DESIGN.md section 20): a few incised lines."""
-    a.ellipse(cx, cy + r * .08, r * .5, r * .36, fill="none", stroke=color, stroke_width=sw)
-    a.circle(cx - r * .2, cy - r * .22, r * .1, fill="none", stroke=color, stroke_width=sw * .8)
-    a.circle(cx + r * .2, cy - r * .22, r * .1, fill="none", stroke=color, stroke_width=sw * .8)
+    """The toad, only as a stamp pressed in a clay seal (DESIGN.md section 20): seen from above, a squat
+    warty body and four bent legs, a few incised lines and dots. No face."""
+    body = (f"M{f(cx)},{f(cy - r * .42)} C{f(cx + r * .36)},{f(cy - r * .42)} {f(cx + r * .4)},{f(cy + r * .32)} {f(cx)},{f(cy + r * .38)} "
+            f"C{f(cx - r * .4)},{f(cy + r * .32)} {f(cx - r * .36)},{f(cy - r * .42)} {f(cx)},{f(cy - r * .42)}Z")
+    a.path(body, fill="none", stroke=color, stroke_width=sw)
     for sx in (-1, 1):
-        a.path(f"M{f(cx + sx * r * .4)},{f(cy + r * .25)} l{f(sx * r * .2)},{f(r * .16)} m0,0 l{f(sx * r * .1)},{f(-r * .08)}",
-               fill="none", stroke=color, stroke_width=sw * .8, stroke_linecap="round")
-        a.path(f"M{f(cx + sx * r * .38)},{f(cy - r * .1)} l{f(sx * r * .2)},{f(-r * .14)}", fill="none", stroke=color,
-               stroke_width=sw * .8, stroke_linecap="round")
-    for k in range(5):
+        a.path(f"M{f(cx + sx * r * .26)},{f(cy - r * .16)} l{f(sx * r * .22)},{f(-r * .1)} l{f(sx * r * .02)},{f(-r * .16)}",
+               fill="none", stroke=color, stroke_width=sw * .8, stroke_linecap="round", stroke_linejoin="round")
+        a.path(f"M{f(cx + sx * r * .28)},{f(cy + r * .2)} l{f(sx * r * .2)},{f(r * .04)} l{f(-sx * r * .04)},{f(r * .2)}",
+               fill="none", stroke=color, stroke_width=sw * .8, stroke_linecap="round", stroke_linejoin="round")
+    for k in range(7):
         t = a.rng.uniform(0, 2 * math.pi)
-        rr = a.rng.uniform(0, r * .3)
-        a.circle(cx + rr * math.cos(t), cy + r * .08 + rr * .6 * math.sin(t), sw * .45, fill=color)
+        rr = a.rng.uniform(r * .04, r * .22)
+        a.circle(cx + rr * math.cos(t), cy + rr * 1.3 * math.sin(t), sw * .4, fill=color)
 
 
 def meander(a, x0, y, w, size=40, color=LIME3, sw=6, **kw):

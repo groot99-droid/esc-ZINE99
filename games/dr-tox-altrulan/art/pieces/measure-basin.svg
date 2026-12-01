@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" width="360" height="160" role="img" aria-labelledby="measure-basin-t measure-basin-d">
+<title id="measure-basin-t">The Measure: the altar's basin (an offering)</title>
+<desc id="measure-basin-d">The altar's basin, for Zora's offering: a broad shallow terracotta basin on a low foot, slipped cream inside with a ring of scratched waves, empty.</desc>
+<defs><filter id="measure-basin-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="594" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="5" specularConstant="0.3" specularExponent="22" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter><filter id="measure-basin-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.4" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="894" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.4" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.214"/><feFuncG type="linear" slope="1.214"/><feFuncB type="linear" slope="1.214"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feSpecularLighting in="h" surfaceScale="3" specularConstant="0.4" specularExponent="22" lighting-color="#fff6dc" result="S"><feDistantLight azimuth="225" elevation="22"/></feSpecularLighting><feComposite in="m" in2="S" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="ms"/><feComposite in="ms" in2="SourceAlpha" operator="in"/></filter></defs>
+<path d="M10,40 L350,40 Q340,120 180,140 Q20,120 10,40Z" fill="#B5653A" filter="url(#measure-basin-mat1)"/>
+<ellipse cx="180" cy="40" rx="170" ry="26" fill="#E9D9BC" filter="url(#measure-basin-mat2)"/>
+<path d="M50,44 q7,-6 14,0" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M77,44 q7,-6 14,0" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M104,44 q7,-6 14,0" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M131,44 q7,-6 14,0" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M158,44 q7,-6 14,0" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M185,44 q7,-6 14,0" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M212,44 q7,-6 14,0" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M239,44 q7,-6 14,0" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M266,44 q7,-6 14,0" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<path d="M293,44 q7,-6 14,0" fill="none" stroke="#8E4A2C" stroke-width="2.5"/>
+<rect x="140" y="136" width="80" height="20" rx="4" fill="#8E4A2C"/>
+</svg>

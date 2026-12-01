@@ -1,0 +1,1398 @@
+{
+ "game": "dr-tox-altrulan",
+ "count": 174,
+ "assets": [
+  {
+   "id": "title-altrulan",
+   "group": "title",
+   "title": "Title lettering: Dr. Tox: Altrulan",
+   "w": 1200,
+   "h": 420,
+   "row": "loading | Title lettering"
+  },
+  {
+   "id": "title-episodes",
+   "group": "title",
+   "title": "Episode strip: Rise, Fall and Finale played, Altrulan open",
+   "w": 1200,
+   "h": 180,
+   "row": "loading | Episode menu strip"
+  },
+  {
+   "id": "fresco-keeper",
+   "group": "figures",
+   "title": "Fresco walk: the keeper (walking)",
+   "w": 180,
+   "h": 240,
+   "row": "fresco | Figures: the keeper"
+  },
+  {
+   "id": "fresco-keeper-lean",
+   "group": "figures",
+   "title": "Fresco walk: the keeper (leaning in to look)",
+   "w": 180,
+   "h": 240,
+   "row": "fresco | Figures: the keeper"
+  },
+  {
+   "id": "fresco-keeper-trowel",
+   "group": "figures",
+   "title": "Fresco walk: the keeper (mending)",
+   "w": 180,
+   "h": 240,
+   "row": "fresco | Figures: the keeper"
+  },
+  {
+   "id": "mill-hands-rest",
+   "group": "figures",
+   "title": "The Mill: his hands, at rest on the edge",
+   "w": 330,
+   "h": 200,
+   "row": "mill | Figures: the Ghost's hands"
+  },
+  {
+   "id": "mill-hands-sign",
+   "group": "figures",
+   "title": "The Mill: his hands, signing (cast)",
+   "w": 330,
+   "h": 200,
+   "row": "mill | Figures: the Ghost's hands"
+  },
+  {
+   "id": "rootway-keeper",
+   "group": "figures",
+   "title": "Root-way: the keeper (walking)",
+   "w": 140,
+   "h": 200,
+   "row": "rootway | Figures: the band (relief glyphs)"
+  },
+  {
+   "id": "rootway-keeper-brace",
+   "group": "figures",
+   "title": "Root-way: the keeper (bracing)",
+   "w": 140,
+   "h": 200,
+   "row": "rootway | Figures: the band (relief glyphs)"
+  },
+  {
+   "id": "rootway-keeper-sit",
+   "group": "figures",
+   "title": "Root-way: the keeper (sitting at a rest)",
+   "w": 140,
+   "h": 200,
+   "row": "rootway | Figures: the band (relief glyphs)"
+  },
+  {
+   "id": "rootway-pilgrim-a",
+   "group": "figures",
+   "title": "Root-way: a pilgrim (walking, upright)",
+   "w": 140,
+   "h": 200,
+   "row": "rootway | Figures: the band (relief glyphs)"
+  },
+  {
+   "id": "rootway-pilgrim-b",
+   "group": "figures",
+   "title": "Root-way: a pilgrim (walking, hooded and bowed)",
+   "w": 140,
+   "h": 200,
+   "row": "rootway | Figures: the band (relief glyphs)"
+  },
+  {
+   "id": "rootway-pilgrim-carry",
+   "group": "figures",
+   "title": "Root-way: a pilgrim carrying another",
+   "w": 150,
+   "h": 200,
+   "row": "rootway | Figures: the band (relief glyphs)"
+  },
+  {
+   "id": "rootway-pilgrim-sit",
+   "group": "figures",
+   "title": "Root-way: a pilgrim (sitting at a rest)",
+   "w": 140,
+   "h": 200,
+   "row": "rootway | Figures: the band (relief glyphs)"
+  },
+  {
+   "id": "rootway-pilgrim-slow",
+   "group": "figures",
+   "title": "Root-way: the slowest pilgrim (stooped, with a stick)",
+   "w": 140,
+   "h": 200,
+   "row": "rootway | Figures: the band (relief glyphs)"
+  },
+  {
+   "id": "fresco-corridor-wall",
+   "group": "backdrops",
+   "title": "Fresco walk: the corridor wall (Fresco 1)",
+   "w": 2560,
+   "h": 720,
+   "row": "fresco | Backdrops: parallax, Fresco 1 (the corridor)"
+  },
+  {
+   "id": "fresco-drum-wall",
+   "group": "backdrops",
+   "title": "Fresco walk: the drum's scripture ring (Fresco 2)",
+   "w": 2560,
+   "h": 720,
+   "row": "fresco | Backdrops: parallax, Fresco 2 (the drum)"
+  },
+  {
+   "id": "fresco-scaffold",
+   "group": "backdrops",
+   "title": "Fresco walk: the scaffold (two planks, front layer)",
+   "w": 2560,
+   "h": 720,
+   "row": "fresco | Backdrops: the scaffold"
+  },
+  {
+   "id": "loading-mountains",
+   "group": "backdrops",
+   "title": "Loading backdrop: the Glass Mountains at dawn, seventh year",
+   "w": 1600,
+   "h": 900,
+   "row": "loading | Loading screen backdrop"
+  },
+  {
+   "id": "measure-floor-altar",
+   "group": "backdrops",
+   "title": "The Measure: the altar's terracotta floor (Measure 2)",
+   "w": 1280,
+   "h": 720,
+   "row": "measure | Backdrops"
+  },
+  {
+   "id": "measure-floor-spring",
+   "group": "backdrops",
+   "title": "The Measure: the spring in the cave (Measure 1)",
+   "w": 1280,
+   "h": 720,
+   "row": "measure | Backdrops"
+  },
+  {
+   "id": "mill-ground",
+   "group": "backdrops",
+   "title": "The Mill: the cast ground round the board, with a verse border",
+   "w": 1280,
+   "h": 720,
+   "row": "mill | Backdrops"
+  },
+  {
+   "id": "peal-sheet",
+   "group": "backdrops",
+   "title": "The Peal: the gold sheet (hammered, with a chased frame)",
+   "w": 1280,
+   "h": 720,
+   "row": "peal | Backdrops"
+  },
+  {
+   "id": "rootway-city-far",
+   "group": "backdrops",
+   "title": "Root-way: the city, far layer (frieze ground)",
+   "w": 2560,
+   "h": 720,
+   "row": "rootway | Backdrops: parallax, Root-way 1 (the city)"
+  },
+  {
+   "id": "rootway-city-mid",
+   "group": "backdrops",
+   "title": "Root-way: the city, middle layer (carved roofs)",
+   "w": 2560,
+   "h": 720,
+   "row": "rootway | Backdrops: parallax, Root-way 1 (the city)"
+  },
+  {
+   "id": "rootway-city-near",
+   "group": "backdrops",
+   "title": "Root-way: the city, near layer (fronds)",
+   "w": 2560,
+   "h": 720,
+   "row": "rootway | Backdrops: parallax, Root-way 1 (the city)"
+  },
+  {
+   "id": "rootway-face-far",
+   "group": "backdrops",
+   "title": "Root-way: the Mountain's face, far layer",
+   "w": 2560,
+   "h": 720,
+   "row": "rootway | Backdrops: parallax, Root-way 2 (the face)"
+  },
+  {
+   "id": "rootway-face-mid",
+   "group": "backdrops",
+   "title": "Root-way: the Mountain's face, middle layer (roots)",
+   "w": 2560,
+   "h": 720,
+   "row": "rootway | Backdrops: parallax, Root-way 2 (the face)"
+  },
+  {
+   "id": "rootway-face-near",
+   "group": "backdrops",
+   "title": "Root-way: the Mountain's face, near layer (fronds)",
+   "w": 2560,
+   "h": 720,
+   "row": "rootway | Backdrops: parallax, Root-way 2 (the face)"
+  },
+  {
+   "id": "rubbing-ground-door",
+   "group": "backdrops",
+   "title": "Rubbing: the ground round the sheet (the shrine door)",
+   "w": 1280,
+   "h": 720,
+   "row": "rubbing | Backdrops"
+  },
+  {
+   "id": "rubbing-ground-market",
+   "group": "backdrops",
+   "title": "Rubbing: the ground round the sheet (the market)",
+   "w": 1280,
+   "h": 720,
+   "row": "rubbing | Backdrops"
+  },
+  {
+   "id": "fresco-panel-breath",
+   "group": "cards",
+   "title": "Fresco walk: the Caged went up the Mountain on the Breath",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture (Fresco 2)"
+  },
+  {
+   "id": "fresco-panel-caged",
+   "group": "cards",
+   "title": "Fresco walk: the Caged comes up out of the cave",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture"
+  },
+  {
+   "id": "fresco-panel-demons",
+   "group": "cards",
+   "title": "Fresco walk: the Suit-Demons on their Mountains",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture"
+  },
+  {
+   "id": "fresco-panel-doorwarden",
+   "group": "cards",
+   "title": "Fresco walk: the Doorwarden's key",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture (Fresco 2)"
+  },
+  {
+   "id": "fresco-panel-halos",
+   "group": "cards",
+   "title": "Fresco walk: Aleglethan's halos round the Heart of the Mountain",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture (Fresco 2)"
+  },
+  {
+   "id": "fresco-panel-low",
+   "group": "cards",
+   "title": "Fresco walk: the Low breathed what the Mountains breathed out",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture"
+  },
+  {
+   "id": "fresco-panel-readers",
+   "group": "cards",
+   "title": "Fresco walk: the Readers and the Marchers (a crowd of lamps)",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture"
+  },
+  {
+   "id": "fresco-panel-scales",
+   "group": "cards",
+   "title": "Fresco walk: he weighed the peace and it was even",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture (Fresco 2)"
+  },
+  {
+   "id": "fresco-panel-shapes",
+   "group": "cards",
+   "title": "Fresco walk: his shapes were many (blank niches)",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture"
+  },
+  {
+   "id": "fresco-panel-sky",
+   "group": "cards",
+   "title": "Fresco walk: the Sky-Daughter (The First Word only)",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture (Fresco 2)"
+  },
+  {
+   "id": "fresco-panel-sower",
+   "group": "cards",
+   "title": "Fresco walk: the Ochre Sower",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture"
+  },
+  {
+   "id": "fresco-panel-watchers",
+   "group": "cards",
+   "title": "Fresco walk: the Four Watchers (empty outlines)",
+   "w": 480,
+   "h": 360,
+   "row": "fresco | Scene panels: the scripture"
+  },
+  {
+   "id": "rootway-crack-blank",
+   "group": "cards",
+   "title": "Root-way: crack panel, uncarved",
+   "w": 260,
+   "h": 170,
+   "row": "rootway | Rests: a heard crack (upper register panel)"
+  },
+  {
+   "id": "rootway-crack-chair",
+   "group": "cards",
+   "title": "Root-way: crack panel, a chair that holds her (Agathe)",
+   "w": 260,
+   "h": 170,
+   "row": "rootway | Rests: a heard crack (upper register panel)"
+  },
+  {
+   "id": "rootway-crack-chant",
+   "group": "cards",
+   "title": "Root-way: crack panel, a chant cut up by wind (Iskra)",
+   "w": 260,
+   "h": 170,
+   "row": "rootway | Rests: a heard crack (upper register panel)"
+  },
+  {
+   "id": "rootway-crack-cough",
+   "group": "cards",
+   "title": "Root-way: crack panel, warm stale air (Bram)",
+   "w": 260,
+   "h": 170,
+   "row": "rootway | Rests: a heard crack (upper register panel)"
+  },
+  {
+   "id": "rootway-crack-floodlight",
+   "group": "cards",
+   "title": "Root-way: crack panel, floodlight white and a line of shields (Zora)",
+   "w": 260,
+   "h": 170,
+   "row": "rootway | Rests: a heard crack (upper register panel)"
+  },
+  {
+   "id": "rootway-crack-stamp",
+   "group": "cards",
+   "title": "Root-way: crack panel, a stamp and forms; a queue beyond glass (Lucan)",
+   "w": 260,
+   "h": 170,
+   "row": "rootway | Rests: a heard crack (upper register panel)"
+  },
+  {
+   "id": "fresco-crack-branching",
+   "group": "pieces",
+   "title": "Fresco walk: a crack (branching)",
+   "w": 300,
+   "h": 300,
+   "row": "fresco | Cracks"
+  },
+  {
+   "id": "fresco-crack-hairline",
+   "group": "pieces",
+   "title": "Fresco walk: a crack (hairline)",
+   "w": 300,
+   "h": 300,
+   "row": "fresco | Cracks"
+  },
+  {
+   "id": "fresco-crack-mended",
+   "group": "pieces",
+   "title": "Fresco walk: a crack mended (fresh lime)",
+   "w": 300,
+   "h": 300,
+   "row": "fresco | Cracks"
+  },
+  {
+   "id": "fresco-crack-spread",
+   "group": "pieces",
+   "title": "Fresco walk: a crack (spread)",
+   "w": 300,
+   "h": 300,
+   "row": "fresco | Cracks"
+  },
+  {
+   "id": "fresco-flake",
+   "group": "pieces",
+   "title": "Fresco walk: a flaked hole (frame for what is under)",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Cracks"
+  },
+  {
+   "id": "fresco-wet-patch",
+   "group": "pieces",
+   "title": "Fresco walk: the day's wet plaster (giornata)",
+   "w": 420,
+   "h": 480,
+   "row": "fresco | The giornata"
+  },
+  {
+   "id": "measure-basin",
+   "group": "pieces",
+   "title": "The Measure: the altar's basin (an offering)",
+   "w": 360,
+   "h": 160,
+   "row": "measure | Pieces: the basin"
+  },
+  {
+   "id": "measure-bowl",
+   "group": "pieces",
+   "title": "The Measure: a pilgrim's bowl (empty)",
+   "w": 320,
+   "h": 190,
+   "row": "measure | Pieces: the bowl"
+  },
+  {
+   "id": "measure-bowl-full",
+   "group": "pieces",
+   "title": "The Measure: a pilgrim's bowl (measured)",
+   "w": 320,
+   "h": 190,
+   "row": "measure | Pieces: the bowl"
+  },
+  {
+   "id": "measure-flask",
+   "group": "pieces",
+   "title": "The Measure: the Ghost's flask (white, glaze line)",
+   "w": 180,
+   "h": 270,
+   "row": "measure | Pieces: the Ghost's flask"
+  },
+  {
+   "id": "measure-flask-true",
+   "group": "pieces",
+   "title": "The Measure: the Ghost's flask, filled to the line",
+   "w": 180,
+   "h": 270,
+   "row": "measure | Pieces: the Ghost's flask"
+  },
+  {
+   "id": "measure-level",
+   "group": "pieces",
+   "title": "The Measure: an amber level (in a vessel's mouth)",
+   "w": 120,
+   "h": 30,
+   "row": "measure | Pieces: levels and pours"
+  },
+  {
+   "id": "measure-pour-amber",
+   "group": "pieces",
+   "title": "The Measure: an amber pour",
+   "w": 160,
+   "h": 260,
+   "row": "measure | Pieces: levels and pours"
+  },
+  {
+   "id": "measure-pour-earth",
+   "group": "pieces",
+   "title": "The Measure: poured to the earth (a dull splash)",
+   "w": 260,
+   "h": 100,
+   "row": "measure | Pieces: levels and pours"
+  },
+  {
+   "id": "measure-pour-water",
+   "group": "pieces",
+   "title": "The Measure: a pour of spring water",
+   "w": 160,
+   "h": 260,
+   "row": "measure | Pieces: levels and pours"
+  },
+  {
+   "id": "measure-toad-empty",
+   "group": "pieces",
+   "title": "The Measure: an open Toad, spent",
+   "w": 260,
+   "h": 310,
+   "row": "measure | Pieces: the Toads"
+  },
+  {
+   "id": "measure-toad-last",
+   "group": "pieces",
+   "title": "The Measure: the Last Toad, sealed",
+   "w": 260,
+   "h": 310,
+   "row": "measure | Pieces: the Toads"
+  },
+  {
+   "id": "measure-toad-last-broken",
+   "group": "pieces",
+   "title": "The Measure: the Last Toad, its seal broken",
+   "w": 260,
+   "h": 310,
+   "row": "measure | Pieces: the Toads"
+  },
+  {
+   "id": "measure-toad-open",
+   "group": "pieces",
+   "title": "The Measure: an open Toad",
+   "w": 260,
+   "h": 310,
+   "row": "measure | Pieces: the Toads"
+  },
+  {
+   "id": "measure-vessel-3",
+   "group": "pieces",
+   "title": "The Measure: the cup (3 lulls, unmarked)",
+   "w": 200,
+   "h": 160,
+   "row": "measure | Pieces: the three vessels"
+  },
+  {
+   "id": "measure-vessel-5",
+   "group": "pieces",
+   "title": "The Measure: the jug (5 lulls, unmarked)",
+   "w": 240,
+   "h": 240,
+   "row": "measure | Pieces: the three vessels"
+  },
+  {
+   "id": "measure-vessel-8",
+   "group": "pieces",
+   "title": "The Measure: the jar (8 lulls, unmarked)",
+   "w": 280,
+   "h": 300,
+   "row": "measure | Pieces: the three vessels"
+  },
+  {
+   "id": "mill-board-nine",
+   "group": "pieces",
+   "title": "The Mill: nine men's morris board (bronze plaque)",
+   "w": 720,
+   "h": 720,
+   "row": "mill | Pieces: the boards"
+  },
+  {
+   "id": "mill-board-six",
+   "group": "pieces",
+   "title": "The Mill: six men's morris board (bronze plaque)",
+   "w": 720,
+   "h": 720,
+   "row": "mill | Pieces: the boards"
+  },
+  {
+   "id": "mill-bowl",
+   "group": "pieces",
+   "title": "The Mill: the Ghost's bowl (ripples, nobody in it)",
+   "w": 240,
+   "h": 140,
+   "row": "mill | Pieces: by the board"
+  },
+  {
+   "id": "mill-lamp",
+   "group": "pieces",
+   "title": "The Mill: the oil lamp (bronze)",
+   "w": 200,
+   "h": 160,
+   "row": "mill | Pieces: by the board"
+  },
+  {
+   "id": "mill-piece-hers",
+   "group": "pieces",
+   "title": "The Mill: her piece (polished bronze)",
+   "w": 96,
+   "h": 96,
+   "row": "mill | Pieces: the men"
+  },
+  {
+   "id": "mill-piece-his",
+   "group": "pieces",
+   "title": "The Mill: his piece (bronze gone to verdigris)",
+   "w": 96,
+   "h": 96,
+   "row": "mill | Pieces: the men"
+  },
+  {
+   "id": "peal-bell",
+   "group": "pieces",
+   "title": "The Peal: a bell (domed boss, unnumbered)",
+   "w": 160,
+   "h": 160,
+   "row": "peal | Pieces: the bells"
+  },
+  {
+   "id": "peal-bell-muffled",
+   "group": "pieces",
+   "title": "The Peal: the tenor, half-muffled",
+   "w": 160,
+   "h": 160,
+   "row": "peal | Pieces: the bells"
+  },
+  {
+   "id": "peal-dot",
+   "group": "pieces",
+   "title": "The Peal: a punched dot (a bell's number, counted)",
+   "w": 24,
+   "h": 24,
+   "row": "peal | Pieces: the bells"
+  },
+  {
+   "id": "peal-sally",
+   "group": "pieces",
+   "title": "The Peal: the sally (the rope's grip, in gold)",
+   "w": 80,
+   "h": 420,
+   "row": "peal | Pieces: the rope"
+  },
+  {
+   "id": "rootway-crown",
+   "group": "pieces",
+   "title": "Root-way: the broken crown with its bell frame (the goal)",
+   "w": 560,
+   "h": 400,
+   "row": "rootway | Pieces: the face"
+  },
+  {
+   "id": "rootway-face-ledge",
+   "group": "pieces",
+   "title": "Root-way: a ledge on the face",
+   "w": 360,
+   "h": 120,
+   "row": "rootway | Pieces: the face"
+  },
+  {
+   "id": "rootway-footprints",
+   "group": "pieces",
+   "title": "Root-way: the Ghost's wet footprints on a span",
+   "w": 200,
+   "h": 60,
+   "row": "rootway | Pieces: the Ghost"
+  },
+  {
+   "id": "rootway-ledge",
+   "group": "pieces",
+   "title": "Root-way: a rest ledge",
+   "w": 320,
+   "h": 96,
+   "row": "rootway | Pieces: rests"
+  },
+  {
+   "id": "rootway-node-brace",
+   "group": "pieces",
+   "title": "Root-way: a vine node with the keeper's staff braced",
+   "w": 96,
+   "h": 160,
+   "row": "rootway | Pieces: brace"
+  },
+  {
+   "id": "rootway-root-ladder",
+   "group": "pieces",
+   "title": "Root-way: a ladder of roots up the face",
+   "w": 180,
+   "h": 600,
+   "row": "rootway | Pieces: the face"
+  },
+  {
+   "id": "rootway-tower-live",
+   "group": "pieces",
+   "title": "Root-way: a Glass Mountain, breathing (pillar)",
+   "w": 220,
+   "h": 720,
+   "row": "rootway | Pieces: towers"
+  },
+  {
+   "id": "rootway-tower-still",
+   "group": "pieces",
+   "title": "Root-way: a Still Mountain (dry, broken floors)",
+   "w": 220,
+   "h": 720,
+   "row": "rootway | Pieces: towers"
+  },
+  {
+   "id": "rootway-vine-dry",
+   "group": "pieces",
+   "title": "Root-way: a dry span (a Still Mountain's)",
+   "w": 420,
+   "h": 240,
+   "row": "rootway | Pieces: vine spans"
+  },
+  {
+   "id": "rootway-vine-slack",
+   "group": "pieces",
+   "title": "Root-way: a vine span, slack (out-breath)",
+   "w": 420,
+   "h": 240,
+   "row": "rootway | Pieces: vine spans"
+  },
+  {
+   "id": "rootway-vine-swollen",
+   "group": "pieces",
+   "title": "Root-way: a vine span, swollen into a bridge (in-breath)",
+   "w": 420,
+   "h": 240,
+   "row": "rootway | Pieces: vine spans"
+  },
+  {
+   "id": "rubbing-garland",
+   "group": "pieces",
+   "title": "Rubbing: a garland over the plate",
+   "w": 400,
+   "h": 140,
+   "row": "rubbing | Pieces: garlands to lift"
+  },
+  {
+   "id": "rubbing-heelball",
+   "group": "pieces",
+   "title": "Rubbing: the heelball block (whole)",
+   "w": 180,
+   "h": 100,
+   "row": "rubbing | Pieces: the heelball"
+  },
+  {
+   "id": "rubbing-heelball-worn",
+   "group": "pieces",
+   "title": "Rubbing: the heelball block (worn down)",
+   "w": 180,
+   "h": 100,
+   "row": "rubbing | Pieces: the heelball"
+  },
+  {
+   "id": "rubbing-stroke",
+   "group": "pieces",
+   "title": "Rubbing: one wax stroke (brush stamp)",
+   "w": 128,
+   "h": 64,
+   "row": "rubbing | Pieces: a stroke"
+  },
+  {
+   "id": "rubbing-tear",
+   "group": "pieces",
+   "title": "Rubbing: a tear in the sheet",
+   "w": 200,
+   "h": 200,
+   "row": "rubbing | Pieces: a tear"
+  },
+  {
+   "id": "rubbing-turn",
+   "group": "pieces",
+   "title": "Rubbing: the brass's turn handle",
+   "w": 96,
+   "h": 180,
+   "row": "rubbing | Pieces: turn the brass"
+  },
+  {
+   "id": "rubbing-weight",
+   "group": "pieces",
+   "title": "Rubbing: a weight for a corner",
+   "w": 96,
+   "h": 96,
+   "row": "rubbing | Pieces: weights"
+  },
+  {
+   "id": "ending-scripture-kept",
+   "group": "endings",
+   "title": "Ending: Scripture Kept",
+   "w": 1200,
+   "h": 675,
+   "row": "loading | Ending lettering plates (menu spoilers)"
+  },
+  {
+   "id": "ending-the-last-toad",
+   "group": "endings",
+   "title": "Ending: The Last Toad",
+   "w": 1200,
+   "h": 675,
+   "row": "loading | Ending lettering plates (menu spoilers)"
+  },
+  {
+   "id": "ending-the-stamp",
+   "group": "endings",
+   "title": "Ending: The Stamp",
+   "w": 1200,
+   "h": 675,
+   "row": "loading | Ending lettering plates (menu spoilers)"
+  },
+  {
+   "id": "ending-two-readings",
+   "group": "endings",
+   "title": "Ending: Two Readings",
+   "w": 1200,
+   "h": 675,
+   "row": "loading | Ending lettering plates (menu spoilers)"
+  },
+  {
+   "id": "chapter-1",
+   "group": "chapters",
+   "title": "Chapter I: The Cave",
+   "w": 1280,
+   "h": 720,
+   "row": "shared | Chapter card (c1_cave)"
+  },
+  {
+   "id": "chapter-2",
+   "group": "chapters",
+   "title": "Chapter II: The Bells",
+   "w": 1280,
+   "h": 720,
+   "row": "shared | Chapter card (c2_bells)"
+  },
+  {
+   "id": "chapter-3",
+   "group": "chapters",
+   "title": "Chapter III: The Breathing City",
+   "w": 1280,
+   "h": 720,
+   "row": "shared | Chapter card (c3_city)"
+  },
+  {
+   "id": "chapter-4",
+   "group": "chapters",
+   "title": "Chapter IV: The Mountain",
+   "w": 1280,
+   "h": 720,
+   "row": "shared | Chapter card (c4_mountain)"
+  },
+  {
+   "id": "chapter-5",
+   "group": "chapters",
+   "title": "Chapter V: The Shrine",
+   "w": 1280,
+   "h": 720,
+   "row": "shared | Chapter card (c5_shrine)"
+  },
+  {
+   "id": "chapter-6",
+   "group": "chapters",
+   "title": "Chapter VI: The Ascent",
+   "w": 1280,
+   "h": 720,
+   "row": "shared | Chapter card (c6_ascent)"
+  },
+  {
+   "id": "fresco-daylight",
+   "group": "ui",
+   "title": "Fresco walk: the moving band of daylight",
+   "w": 420,
+   "h": 720,
+   "row": "fresco | The daylight band (the giornata's clock)"
+  },
+  {
+   "id": "fresco-prompt-look",
+   "group": "ui",
+   "title": "Fresco walk: choice LOOK",
+   "w": 240,
+   "h": 96,
+   "row": "fresco | Choices at a crack"
+  },
+  {
+   "id": "fresco-prompt-mend",
+   "group": "ui",
+   "title": "Fresco walk: choice MEND",
+   "w": 240,
+   "h": 96,
+   "row": "fresco | Choices at a crack"
+  },
+  {
+   "id": "fresco-prompt-pass",
+   "group": "ui",
+   "title": "Fresco walk: choice PASS",
+   "w": 240,
+   "h": 96,
+   "row": "fresco | Choices at a crack"
+  },
+  {
+   "id": "fresco-verse-band",
+   "group": "ui",
+   "title": "Fresco walk: a painted verse band (blank)",
+   "w": 640,
+   "h": 80,
+   "row": "fresco | Verses: lettered over a painted band"
+  },
+  {
+   "id": "hud-book-both",
+   "group": "ui",
+   "title": "The Book, open: two columns written",
+   "w": 360,
+   "h": 240,
+   "row": "shared | HUD: the Book"
+  },
+  {
+   "id": "hud-book-closed",
+   "group": "ui",
+   "title": "The Book, closed",
+   "w": 360,
+   "h": 240,
+   "row": "shared | HUD: the Book"
+  },
+  {
+   "id": "hud-book-open",
+   "group": "ui",
+   "title": "The Book, open: scripture (balance under 40)",
+   "w": 360,
+   "h": 240,
+   "row": "shared | HUD: the Book"
+  },
+  {
+   "id": "hud-book-ruled",
+   "group": "ui",
+   "title": "The Book, open: a second column faintly ruled (balance 40 or more)",
+   "w": 360,
+   "h": 240,
+   "row": "shared | HUD: the Book"
+  },
+  {
+   "id": "hud-caption",
+   "group": "ui",
+   "title": "Carved caption bar (blank)",
+   "w": 640,
+   "h": 96,
+   "row": "shared | HUD: captions"
+  },
+  {
+   "id": "hud-caption-year",
+   "group": "ui",
+   "title": "Caption: The seventh year of the Breath",
+   "w": 640,
+   "h": 96,
+   "row": "shared | HUD: captions"
+  },
+  {
+   "id": "hud-footprints",
+   "group": "ui",
+   "title": "The Ghost's wet footprints",
+   "w": 96,
+   "h": 96,
+   "row": "shared | HUD: the Ghost"
+  },
+  {
+   "id": "hud-lull",
+   "group": "ui",
+   "title": "One lull (a bead of amber in a socket)",
+   "w": 48,
+   "h": 48,
+   "row": "shared | HUD: the Toads and lulls"
+  },
+  {
+   "id": "hud-lull-spent",
+   "group": "ui",
+   "title": "One lull spent (an empty socket)",
+   "w": 48,
+   "h": 48,
+   "row": "shared | HUD: the Toads and lulls"
+  },
+  {
+   "id": "hud-prompt",
+   "group": "ui",
+   "title": "Verb prompt tablet (blank)",
+   "w": 360,
+   "h": 96,
+   "row": "shared | HUD: the verb prompt"
+  },
+  {
+   "id": "hud-readings",
+   "group": "ui",
+   "title": "Readings: hers full, his groove to level (no number)",
+   "w": 480,
+   "h": 72,
+   "row": "shared | HUD: the readings balance"
+  },
+  {
+   "id": "hud-readings-fill",
+   "group": "ui",
+   "title": "Readings: the Ghost's reading (groove fill)",
+   "w": 424,
+   "h": 12,
+   "row": "shared | HUD: the readings balance"
+  },
+  {
+   "id": "hud-sign",
+   "group": "ui",
+   "title": "The Ghost's sign caption (blank, under his hands)",
+   "w": 560,
+   "h": 96,
+   "row": "shared | HUD: the Ghost's signs"
+  },
+  {
+   "id": "hud-store",
+   "group": "ui",
+   "title": "The store's shelf: four places and the Last Toad's stand",
+   "w": 600,
+   "h": 150,
+   "row": "shared | HUD: the Toads and lulls"
+  },
+  {
+   "id": "hud-toad-empty",
+   "group": "ui",
+   "title": "The store: an open Toad, empty",
+   "w": 96,
+   "h": 96,
+   "row": "shared | HUD: the Toads and lulls"
+  },
+  {
+   "id": "hud-toad-last",
+   "group": "ui",
+   "title": "The store: the Last Toad, sealed",
+   "w": 96,
+   "h": 96,
+   "row": "shared | HUD: the Toads and lulls"
+  },
+  {
+   "id": "hud-toad-last-broken",
+   "group": "ui",
+   "title": "The store: the Last Toad, its seal broken",
+   "w": 96,
+   "h": 96,
+   "row": "shared | HUD: the Toads and lulls"
+  },
+  {
+   "id": "hud-toad-open",
+   "group": "ui",
+   "title": "The store: an open Toad (with lulls in it)",
+   "w": 96,
+   "h": 96,
+   "row": "shared | HUD: the Toads and lulls"
+  },
+  {
+   "id": "hud-word-breath",
+   "group": "ui",
+   "title": "The shrine's greeting: BREATH",
+   "w": 240,
+   "h": 96,
+   "row": "shared | HUD: the Word as liturgy"
+  },
+  {
+   "id": "hud-word-hope",
+   "group": "ui",
+   "title": "The shrine's greeting: HOPE",
+   "w": 240,
+   "h": 96,
+   "row": "shared | HUD: the Word as liturgy"
+  },
+  {
+   "id": "hud-word-name",
+   "group": "ui",
+   "title": "The Name: three empty rings, never said",
+   "w": 240,
+   "h": 96,
+   "row": "shared | HUD: the Word as liturgy"
+  },
+  {
+   "id": "loading-breath-even",
+   "group": "ui",
+   "title": "Loading line: the breath even, gilded",
+   "w": 1200,
+   "h": 140,
+   "row": "loading | Animated element: the breath line, last state"
+  },
+  {
+   "id": "loading-breath-rising",
+   "group": "ui",
+   "title": "Loading line: the breath rising",
+   "w": 1200,
+   "h": 140,
+   "row": "loading | Animated element: the breath line, second state"
+  },
+  {
+   "id": "loading-breath-still",
+   "group": "ui",
+   "title": "Loading line: the breath stilled",
+   "w": 1200,
+   "h": 140,
+   "row": "loading | Animated element: the breath line, first state"
+  },
+  {
+   "id": "measure-hint",
+   "group": "ui",
+   "title": "The Measure: the hint outline (slip trail)",
+   "w": 200,
+   "h": 200,
+   "row": "measure | Hints"
+  },
+  {
+   "id": "measure-slip-band",
+   "group": "ui",
+   "title": "The Measure: the slip band for tallies (blank)",
+   "w": 1280,
+   "h": 96,
+   "row": "measure | The slip band: tallies"
+  },
+  {
+   "id": "measure-tally",
+   "group": "ui",
+   "title": "The Measure: a tally (one pour)",
+   "w": 24,
+   "h": 60,
+   "row": "measure | The slip band: tallies"
+  },
+  {
+   "id": "measure-tally-crossed",
+   "group": "ui",
+   "title": "The Measure: a crossed tally (a lull poured to the earth)",
+   "w": 48,
+   "h": 60,
+   "row": "measure | The slip band: tallies"
+  },
+  {
+   "id": "mill-bar",
+   "group": "ui",
+   "title": "The Mill: a mill (raised bar over three in a row)",
+   "w": 640,
+   "h": 48,
+   "row": "mill | Marks: a mill"
+  },
+  {
+   "id": "mill-hint",
+   "group": "ui",
+   "title": "The Mill: a boss marked (place or move here)",
+   "w": 96,
+   "h": 96,
+   "row": "mill | Marks: a point"
+  },
+  {
+   "id": "peal-call-bob",
+   "group": "ui",
+   "title": "The Peal: the call BOB",
+   "w": 240,
+   "h": 88,
+   "row": "peal | Calls"
+  },
+  {
+   "id": "peal-call-plain",
+   "group": "ui",
+   "title": "The Peal: the call PLAIN",
+   "w": 240,
+   "h": 88,
+   "row": "peal | Calls"
+  },
+  {
+   "id": "peal-pair-hint",
+   "group": "ui",
+   "title": "The Peal: the pair the method wants (glow in the gold)",
+   "w": 200,
+   "h": 80,
+   "row": "peal | Hints"
+  },
+  {
+   "id": "peal-punch",
+   "group": "ui",
+   "title": "The Peal: the punched mark where the next call goes",
+   "w": 48,
+   "h": 48,
+   "row": "peal | Calls"
+  },
+  {
+   "id": "peal-ridge-node",
+   "group": "ui",
+   "title": "The Peal: a node of the raised ridge (the treble's path)",
+   "w": 48,
+   "h": 48,
+   "row": "peal | The rows: the raised ridge"
+  },
+  {
+   "id": "peal-row",
+   "group": "ui",
+   "title": "The Peal: a row strip (chased rule, blank)",
+   "w": 720,
+   "h": 56,
+   "row": "peal | The rows: a touch"
+  },
+  {
+   "id": "rootway-border",
+   "group": "ui",
+   "title": "Root-way: the meander border (tiles)",
+   "w": 1280,
+   "h": 80,
+   "row": "rootway | Progress: the meander border"
+  },
+  {
+   "id": "rootway-breath-in",
+   "group": "ui",
+   "title": "Root-way: upper register, the in-breath",
+   "w": 320,
+   "h": 72,
+   "row": "rootway | The breath cycle"
+  },
+  {
+   "id": "rootway-breath-out",
+   "group": "ui",
+   "title": "Root-way: upper register, the out-breath",
+   "w": 320,
+   "h": 72,
+   "row": "rootway | The breath cycle"
+  },
+  {
+   "id": "rootway-marker",
+   "group": "ui",
+   "title": "Root-way: the amber progress marker",
+   "w": 64,
+   "h": 64,
+   "row": "rootway | Progress: the meander border"
+  },
+  {
+   "id": "fresco-under-angels",
+   "group": "documents",
+   "title": "Under the crack: the cult's painted angels",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-conduit",
+   "group": "documents",
+   "title": "Under the crack: an RCC plate on a conduit",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-cycle",
+   "group": "documents",
+   "title": "Under the crack: CYCLE 41, stencilled",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-emitter",
+   "group": "documents",
+   "title": "Under the crack: a hard-light emitter housing stamped RCC",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-glass",
+   "group": "documents",
+   "title": "Under the crack: the hub's glass, its etched panel code",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-grille",
+   "group": "documents",
+   "title": "Under the crack: an air-handler grille",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-lacquer",
+   "group": "documents",
+   "title": "Under the crack: a black lacquered plate",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-names",
+   "group": "documents",
+   "title": "Under the crack: a ring of painted names (one of the 999)",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-pips",
+   "group": "documents",
+   "title": "Under the crack: brass pip tokens set in the plaster",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-ring",
+   "group": "documents",
+   "title": "Under the crack: STAY OUTSIDE THE RING",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-tract",
+   "group": "documents",
+   "title": "Under the crack: a printed tract page",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "fresco-under-two-marks",
+   "group": "documents",
+   "title": "Under the crack: TWO MARKS. NOT THREE.",
+   "w": 320,
+   "h": 240,
+   "row": "fresco | Under the cracks: the Age"
+  },
+  {
+   "id": "rubbing-dedication-paper",
+   "group": "documents",
+   "title": "Rubbing: the brass's other face (RCC dedication plate) (blank sheet)",
+   "w": 800,
+   "h": 600,
+   "row": "rubbing | Sheets: Rubbing 1, other face"
+  },
+  {
+   "id": "rubbing-dedication-rubbed",
+   "group": "documents",
+   "title": "Rubbing: the brass's other face (RCC dedication plate) (rubbed)",
+   "w": 800,
+   "h": 600,
+   "row": "rubbing | Sheets: Rubbing 1, other face"
+  },
+  {
+   "id": "rubbing-doorplate-paper",
+   "group": "documents",
+   "title": "Rubbing: the door's small plate (blank sheet)",
+   "w": 800,
+   "h": 600,
+   "row": "rubbing | Sheets: Rubbing 2, the plate"
+  },
+  {
+   "id": "rubbing-doorplate-rubbed",
+   "group": "documents",
+   "title": "Rubbing: the door's small plate (rubbed)",
+   "w": 800,
+   "h": 600,
+   "row": "rubbing | Sheets: Rubbing 2, the plate"
+  },
+  {
+   "id": "rubbing-halos-paper",
+   "group": "documents",
+   "title": "Rubbing: the relief of Aleglethan's halos (blank sheet)",
+   "w": 800,
+   "h": 600,
+   "row": "rubbing | Sheets: Rubbing 2, the relief"
+  },
+  {
+   "id": "rubbing-halos-rubbed",
+   "group": "documents",
+   "title": "Rubbing: the relief of Aleglethan's halos (rubbed)",
+   "w": 800,
+   "h": 600,
+   "row": "rubbing | Sheets: Rubbing 2, the relief"
+  },
+  {
+   "id": "rubbing-twelve-paper",
+   "group": "documents",
+   "title": "Rubbing: the brass of the Twelve (blank sheet)",
+   "w": 800,
+   "h": 600,
+   "row": "rubbing | Sheets: Rubbing 1, front"
+  },
+  {
+   "id": "rubbing-twelve-rubbed",
+   "group": "documents",
+   "title": "Rubbing: the brass of the Twelve (rubbed)",
+   "w": 800,
+   "h": 600,
+   "row": "rubbing | Sheets: Rubbing 1, front"
+  }
+ ]
+}

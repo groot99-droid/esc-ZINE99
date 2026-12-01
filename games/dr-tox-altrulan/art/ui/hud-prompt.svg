@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96" role="img" aria-labelledby="hud-prompt-t hud-prompt-d">
+<title id="hud-prompt-t">Verb prompt tablet (blank)</title>
+<desc id="hud-prompt-d">A small dressed stone tablet with a bevelled edge and an incised border, blank: the one verb prompt of the 3D layer is laid over it in incised capitals.</desc>
+<defs><filter id="hud-prompt-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="53" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.7" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.253"/><feFuncG type="linear" slope="1.253"/><feFuncB type="linear" slope="1.253"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="12" y="14" width="344" height="80" rx="6" fill="#000" opacity="0.3"/>
+<rect x="6" y="6" width="344" height="80" rx="6" fill="#DCD3BF" filter="url(#hud-prompt-mat1)"/>
+<rect x="20" y="18" width="316" height="56" rx="3" fill="none" stroke="#8a7f69" stroke-width="2" opacity="0.7"/>
+</svg>

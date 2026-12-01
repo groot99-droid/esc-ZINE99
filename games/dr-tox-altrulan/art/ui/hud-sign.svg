@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" width="560" height="96" role="img" aria-labelledby="hud-sign-t hud-sign-d">
+<title id="hud-sign-t">The Ghost's sign caption (blank, under his hands)</title>
+<desc id="hud-sign-d">The strip a sign is captioned on: a band of still water seen side-on, two small open hands cut in sunk relief at its left, and a blank pale field for the sign in lower case.</desc>
+<defs><filter id="hud-sign-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="147" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.4" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.266"/><feFuncG type="linear" slope="1.266"/><feFuncB type="linear" slope="1.266"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="hud-sign-mat2" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b"/><feDiffuseLighting in="b" surfaceScale="-3" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.201"/><feFuncG type="linear" slope="1.201"/><feFuncB type="linear" slope="1.201"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="4" y="10" width="552" height="76" rx="8" fill="#d8e3e2" filter="url(#hud-sign-mat1)"/>
+<path d="M20,30 q20,-6 40,0 t40,0 t40,0" fill="none" stroke="#a9bfbd" stroke-width="2"/>
+<path d="M26,44 q20,-6 40,0 t40,0 t40,0" fill="none" stroke="#a9bfbd" stroke-width="2"/>
+<path d="M32,58 q20,-6 40,0 t40,0 t40,0" fill="none" stroke="#a9bfbd" stroke-width="2"/>
+<path d="M38,72 q20,-6 40,0 t40,0 t40,0" fill="none" stroke="#a9bfbd" stroke-width="2"/>
+<g filter="url(#hud-sign-mat2)">
+<path d="M44.1,80 L42.8,61.4 L31.7,52.7 L28,45.3 L31.7,44 L43.5,50.2 L39.7,31.6 L42.8,29.2 L47.2,45.3 L49,25.4 L53.4,24.2 L54.6,44 L58.3,26.7 L62.7,27.9 L61.4,45.9 L67.6,32.9 L70.7,35.4 L65.2,52.7 L64.5,80Z" fill="#8fa6a3"/>
+<path d="M105.9,80 L107.2,61.4 L118.3,52.7 L122,45.3 L118.3,44 L106.5,50.2 L110.3,31.6 L107.2,29.2 L102.8,45.3 L101,25.4 L96.6,24.2 L95.4,44 L91.7,26.7 L87.3,27.9 L88.6,45.9 L82.4,32.9 L79.3,35.4 L84.8,52.7 L85.5,80Z" fill="#8fa6a3"/>
+</g>
+<rect x="140" y="22" width="400" height="52" rx="4" fill="#eef2ef" opacity="0.8"/>
+</svg>

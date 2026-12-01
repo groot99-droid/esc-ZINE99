@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 720" width="2560" height="720" role="img" aria-labelledby="rootway-face-far-t rootway-face-far-d">
+<title id="rootway-face-far-t">Root-way: the Mountain's face, far layer</title>
+<desc id="rootway-face-far-d">The frieze's ground for Root-way 2, up the Mountain's face: the tower's old mullion grid cut in shallow relief and overgrown with carved tendrils, the city far below as low mounds at the foot.</desc>
+<defs><filter id="rootway-face-far-mat1" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="33" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.8" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1.5" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.253"/><feFuncG type="linear" slope="1.253"/><feFuncB type="linear" slope="1.253"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rootway-face-far-mot2" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.01" numOctaves="3" seed="478"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.1"/><feComposite in="SourceGraphic" operator="in"/></filter><filter id="rootway-face-far-mat3" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="621" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.3" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="1.6" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter><filter id="rootway-face-far-mat4" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="96" result="n"/><feComposite in="n" in2="b" operator="arithmetic" k1="0" k2="0.4" k3="1" k4="0" result="h"/><feDiffuseLighting in="h" surfaceScale="2.2" diffuseConstant="1" lighting-color="#ffffff" result="L"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComponentTransfer in="L" result="L2"><feFuncR type="linear" slope="1.240"/><feFuncG type="linear" slope="1.240"/><feFuncB type="linear" slope="1.240"/></feComponentTransfer><feBlend in="SourceGraphic" in2="L2" mode="multiply" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+<rect x="0" y="0" width="2560" height="720" fill="#D6CCB6" filter="url(#rootway-face-far-mat1)"/>
+<g opacity="0.2">
+<rect x="0" y="0" width="2560" height="720" fill="#A89C84" filter="url(#rootway-face-far-mot2)"/>
+</g>
+<g filter="url(#rootway-face-far-mat3)" opacity="0.85">
+<ellipse cx="82.3" cy="640" rx="67.6" ry="91.7" fill="#d1c7b0"/>
+<ellipse cx="282" cy="640" rx="93.6" ry="96.3" fill="#d1c7b0"/>
+<ellipse cx="517.2" cy="640" rx="92.7" ry="85" fill="#d1c7b0"/>
+<ellipse cx="728.8" cy="640" rx="61.6" ry="75.1" fill="#d1c7b0"/>
+<ellipse cx="904.4" cy="640" rx="76.3" ry="74.6" fill="#d1c7b0"/>
+<ellipse cx="1109.5" cy="640" rx="91.8" ry="87" fill="#d1c7b0"/>
+<ellipse cx="1300" cy="640" rx="100.9" ry="92.6" fill="#d1c7b0"/>
+<ellipse cx="1478" cy="640" rx="73.1" ry="41.5" fill="#d1c7b0"/>
+<ellipse cx="1627.8" cy="640" rx="90.1" ry="86.4" fill="#d1c7b0"/>
+<ellipse cx="1829.4" cy="640" rx="80" ry="97.3" fill="#d1c7b0"/>
+<ellipse cx="2035.5" cy="640" rx="70" ry="61.7" fill="#d1c7b0"/>
+<ellipse cx="2211.4" cy="640" rx="85.3" ry="71.9" fill="#d1c7b0"/>
+<ellipse cx="2411.5" cy="640" rx="92.7" ry="48.8" fill="#d1c7b0"/>
+</g>
+<g filter="url(#rootway-face-far-mat4)">
+<rect x="0" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="96" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="192" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="288" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="384" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="480" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="576" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="672" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="768" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="864" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="960" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="1056" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="1152" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="1248" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="1344" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="1440" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="1536" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="1632" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="1728" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="1824" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="1920" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="2016" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="2112" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="2208" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="2304" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="2400" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="2496" y="0" width="10" height="720" fill="#d1c7b0"/>
+<rect x="0" y="60" width="2560" height="8" fill="#d1c7b0"/>
+<rect x="0" y="180" width="2560" height="8" fill="#d1c7b0"/>
+<rect x="0" y="300" width="2560" height="8" fill="#d1c7b0"/>
+<rect x="0" y="420" width="2560" height="8" fill="#d1c7b0"/>
+<rect x="0" y="540" width="2560" height="8" fill="#d1c7b0"/>
+<rect x="0" y="660" width="2560" height="8" fill="#d1c7b0"/>
+</g>
+<path d="M2550.194756680836,0 C2590.194756680836,200 2510.194756680836,420 2570.194756680836,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M721.5950973873837,0 C761.5950973873837,200 681.5950973873837,420 741.5950973873837,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M436.04408157624107,0 C476.04408157624107,200 396.04408157624107,420 456.04408157624107,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M581.5757526349685,0 C621.5757526349685,200 541.5757526349685,420 601.5757526349685,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M289.8394168317057,0 C329.8394168317057,200 249.8394168317057,420 309.8394168317057,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M1233.33148147756,0 C1273.33148147756,200 1193.33148147756,420 1253.33148147756,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M43.16199894952916,0 C83.16199894952916,200 3.1619989495291634,420 63.16199894952916,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M945.4761545476509,0 C985.4761545476509,200 905.4761545476509,420 965.4761545476509,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M1293.796081859888,0 C1333.796081859888,200 1253.796081859888,420 1313.796081859888,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M2218.2911012131685,0 C2258.2911012131685,200 2178.2911012131685,420 2238.2911012131685,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M2039.0471217192753,0 C2079.0471217192753,200 1999.0471217192753,420 2059.0471217192753,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M2319.248935271119,0 C2359.248935271119,200 2279.248935271119,420 2339.248935271119,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M797.316523723762,0 C837.316523723762,200 757.316523723762,420 817.316523723762,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M1691.9925690149605,0 C1731.9925690149605,200 1651.9925690149605,420 1711.9925690149605,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M1275.325124837843,0 C1315.325124837843,200 1235.325124837843,420 1295.325124837843,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M926.800865563845,0 C966.800865563845,200 886.800865563845,420 946.800865563845,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M69.38281490322026,0 C109.38281490322026,200 29.382814903220265,420 89.38281490322026,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+<path d="M1665.7818091348236,0 C1705.7818091348236,200 1625.7818091348236,420 1685.7818091348236,720" fill="none" stroke="#c9bea6" stroke-width="6" opacity="0.8"/>
+</svg>
