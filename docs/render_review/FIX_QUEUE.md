@@ -52,6 +52,10 @@ Rules (unchanged): never edit a build file, assets.json, designs or data (propos
 | behind-the-peephole | river-wall | Overview is slabs on grey void; end_open_door tile is empty grey sky over a brown strip, no building, no window |
 | wrymwretch | seabed | Flat teal fill; no monolith, no sea floor, no coral; both overview and s_seabed are unreadable |
 | wrymwretch | sky-above-realms | Overview and s_first_light/s_end_architect are flat grey fields with one tiny shard; only s_end_dormant shows the six slabs |
+| dr-tox-finale | central-hub | Overview is a pale empty room with a glass veil; no lit drum machine, grating or dark industrial mood; s3_hub_door is a frame of shattered triangles. |
+| dr-tox-finale | final-arcology | Grey slabs; reference (glass wall, lit atrium, louvred vent, shanties) not recognisable; tiles show wall faces and a bare floor. |
+| man-eater | perimeter | Tree line is a tiny clump, no fence or lamp; scene tiles are empty snow or oversized tree trunks. |
+| man-eater | truck-cab | Neither overview nor n3_glovebox reads as the cab in the reference; dark blocks, steering wheel a blue disc, no letters or lantern. |
 
 ## Top fixes per game (verbatim from each report)
 

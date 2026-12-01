@@ -178,5 +178,25 @@
   "game": "wrymwretch",
   "location": "sky-above-realms",
   "verdict": "Overview and s_first_light/s_end_architect are flat grey fields with one tiny shard; only s_end_dormant shows the six slabs"
+ },
+ {
+  "game": "dr-tox-finale",
+  "location": "central-hub",
+  "verdict": "Overview is a pale empty room with a glass veil; no lit drum machine, grating or dark industrial mood; s3_hub_door is a frame of shattered triangles."
+ },
+ {
+  "game": "dr-tox-finale",
+  "location": "final-arcology",
+  "verdict": "Grey slabs; reference (glass wall, lit atrium, louvred vent, shanties) not recognisable; tiles show wall faces and a bare floor."
+ },
+ {
+  "game": "man-eater",
+  "location": "perimeter",
+  "verdict": "Tree line is a tiny clump, no fence or lamp; scene tiles are empty snow or oversized tree trunks."
+ },
+ {
+  "game": "man-eater",
+  "location": "truck-cab",
+  "verdict": "Neither overview nor n3_glovebox reads as the cab in the reference; dark blocks, steering wheel a blue disc, no letters or lantern."
  }
 ]
