@@ -950,5 +950,91 @@
       "job_id": "21f37357-9a0d-4ebd-bc8b-ec1171e42fed",
       "image": "assets/objects/library-ladder.jpg"
     }
+  ],
+  "dressing": [
+    {
+      "id": "bell-staff",
+      "name": "Tall staffs with bells and paper lanterns",
+      "image": "assets/objects/bell-staff.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "clay-oil-lamp",
+      "name": "Clay oil lamp in a wall niche",
+      "image": "assets/objects/clay-oil-lamp.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "clay-pitcher-basin",
+      "name": "Clay water pitcher and basin",
+      "image": "assets/objects/clay-pitcher-basin.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "floor-book-stack",
+      "name": "Book stacks on the floor",
+      "image": "assets/objects/floor-book-stack.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "heavy-reading-table",
+      "name": "Heavy reading table",
+      "image": "assets/objects/heavy-reading-table.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "long-narrow-bed",
+      "name": "Long narrow bed, headboard, footboard",
+      "image": "assets/objects/long-narrow-bed.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "low-wooden-bench",
+      "name": "Single low wooden bench",
+      "image": "assets/objects/low-wooden-bench.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "scrubbed-worktable",
+      "name": "Scrubbed wooden worktable",
+      "image": "assets/objects/scrubbed-worktable.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "sleeping-mat-bedroll",
+      "name": "Sleeping mat (bedroll)",
+      "image": "assets/objects/sleeping-mat-bedroll.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "small-iron-stove",
+      "name": "Small iron stove",
+      "image": "assets/objects/small-iron-stove.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "small-wooden-stool",
+      "name": "Small wooden stools",
+      "image": "assets/objects/small-wooden-stool.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "storyteller-seat",
+      "name": "Storyteller's carved seat",
+      "image": "assets/objects/storyteller-seat.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    }
   ]
 }

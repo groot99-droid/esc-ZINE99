@@ -880,5 +880,56 @@
       "job_id": "e9fcc61d-cb93-49c0-bf12-d830e52ca5fb",
       "image": "assets/objects/vat-unit.jpg"
     }
+  ],
+  "dressing": [
+    {
+      "id": "broken-barricade",
+      "name": "Broken barricades (sawhorse, barrier fragments, pallet)",
+      "image": "assets/objects/broken-barricade.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "floodlight-housing",
+      "name": "Hard white floodlight housings (north and south, high)",
+      "image": "assets/objects/floodlight-housing.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "red-emergency-lamp",
+      "name": "Red emergency lamp (caged, small)",
+      "image": "assets/objects/red-emergency-lamp.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "road-flare",
+      "name": "Road flare, burning, on the bank or pipe ledge",
+      "image": "assets/objects/road-flare.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "salvaged-tools-bundle",
+      "name": "Salvaged tools: shovels, crowbars, hammers, coils of rope",
+      "image": "assets/objects/salvaged-tools-bundle.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "screen-door",
+      "name": "Screen door on a storefront or porch",
+      "image": "assets/objects/screen-door.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "water-drum",
+      "name": "Plain unmarked water drums",
+      "image": "assets/objects/water-drum.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    }
   ]
 }

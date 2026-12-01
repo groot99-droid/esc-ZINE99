@@ -73,3 +73,11 @@ the One Set of Prints ending, `e_prints_bunk`).
 
 Every game has one build file per location in its `assets/assets.json`, 126 in all, covering its
 304 3D scenes. No scene has been run in Blender yet.
+
+## `dressing`: reference images for the render-side dressing layer
+
+`assets/assets.json` may carry a `dressing` list beside `locations` and `objects`: reference images (made with Flux in ComfyUI)
+for the realism-list props that the render-side dressing layer places in a scene. They are not Meshy props and no build file
+places them, so `check_assets.py` does not ask for a placing location, but every entry needs a well-formed unique `id`, an `image`
+that exists and is a square PNG or JPEG at least 768 px wide, and no URL; an image on disk that is in none of the three lists is
+still reported. Each entry's model, seed and problems live in the game's `assets/models.json` ledger.

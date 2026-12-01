@@ -116,9 +116,30 @@ def check(slug: str, problems: list[str]):
     for sid, lay in layer.items():
         if lay == "3d" and sid not in covered:
             problems.append(f"{slug}: 3D scene '{sid}' has no location")
+    # `dressing`: reference images for props that the render-side dressing layer places (realism list).
+    # They are not Meshy props and no build file places them, so they are exempt from the "placed" rule, but each
+    # image must exist and be a square PNG or JPEG like an object image, and its id must be well formed and unique.
+    dressing_ids = set()
+    for it in m.get("dressing", []):
+        iid = it.get("id", "")
+        where = f"{slug} dressing '{iid}'"
+        if not ID.match(iid):
+            problems.append(f"{where}: id must be lower-case words joined by hyphens")
+        if iid in dressing_ids or iid in object_ids:
+            problems.append(f"{where}: id is listed twice")
+        dressing_ids.add(iid)
+        img = folder / str(it.get("image", ""))
+        if not img.is_file():
+            problems.append(f"{where}: image {it.get('image')} is missing")
+            continue
+        wh = image_size(img)
+        if not wh:
+            problems.append(f"{where}: {it.get('image')} is not a PNG or JPEG")
+        elif not (abs(wh[0] - wh[1]) <= 2 and wh[0] >= 768):
+            problems.append(f"{where}: image should be square and at least 768 wide, is {wh[0]}x{wh[1]}")
     on_disk = {p.relative_to(folder).as_posix() for p in (folder / "assets").rglob("*")
                if p.suffix.lower() in (".jpg", ".jpeg", ".png")}
-    listed = {str(it.get("image")) for k in ("locations", "objects") for it in m.get(k, [])}
+    listed = {str(it.get("image")) for k in ("locations", "objects", "dressing") for it in m.get(k, [])}
     for stray in sorted(on_disk - listed):
         problems.append(f"{slug}: {stray} is on disk but not in assets.json")
 

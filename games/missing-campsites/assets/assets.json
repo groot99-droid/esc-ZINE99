@@ -918,5 +918,98 @@
       "job_id": "b3c2dde9-cb39-436b-8217-1e1a39c2a4cc",
       "image": "assets/objects/hiking-pack.jpg"
     }
+  ],
+  "dressing": [
+    {
+      "id": "bookshelf-unit",
+      "name": "Bookshelves: study 1.6 m wide, hall shelf 0.5 x 0.35 x 2.0 m",
+      "image": "assets/objects/bookshelf-unit.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "counter-bulb-shade",
+      "name": "Light over the counter (small shaded bulb)",
+      "image": "assets/objects/counter-bulb-shade.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "crate-coffee-table",
+      "name": "Crate coffee table in pine ply, 0.6 x 0.8 x 0.45 m, with a closed laptop",
+      "image": "assets/objects/crate-coffee-table.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "doormat",
+      "name": "Doormat",
+      "image": "assets/objects/doormat.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "folding-chair-black",
+      "name": "Folding chairs, black",
+      "image": "assets/objects/folding-chair-black.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "grey-car",
+      "name": "Grey car in the pull-in (8.2, -9), 1.8 x 4.4 x 1.4 m, glass cab, lit headlamp lenses",
+      "image": "assets/objects/grey-car.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "log-seat",
+      "name": "Logs (seats), 1.6 m x 0.45 m",
+      "image": "assets/objects/log-seat.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "olive-door",
+      "name": "Door, painted olive (0.42, 0.42, 0.32), 1.0 x 2.1 m, with frame, peephole, handle, hinges",
+      "image": "assets/objects/olive-door.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "split-wood-pile",
+      "name": "Firewood bundle and stacked split-wood pile (0.9 x 0.7 x 0.9 m)",
+      "image": "assets/objects/split-wood-pile.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "study-desk-chair",
+      "name": "Study desk 1.4 x 0.6 x 0.75 m, chair",
+      "image": "assets/objects/study-desk-chair.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "wall-bars-section",
+      "name": "Wall bars (gym bars) along the side walls",
+      "image": "assets/objects/wall-bars-section.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "wall-bracket-bulb",
+      "name": "Landing light fixtures (bare bulb on a wall bracket)",
+      "image": "assets/objects/wall-bracket-bulb.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "worn-sofa",
+      "name": "Worn sofa, brown fabric, 0.9 x 2.2 x 0.85 m",
+      "image": "assets/objects/worn-sofa.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    }
   ]
 }

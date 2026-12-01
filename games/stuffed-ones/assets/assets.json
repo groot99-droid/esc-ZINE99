@@ -799,5 +799,77 @@
       "job_id": "741a9770-6336-49fe-95ae-403a0bb51c99",
       "image": "assets/objects/broken-crib.jpg"
     }
+  ],
+  "dressing": [
+    {
+      "id": "base-cupboard-run",
+      "name": "Base cupboards (white painted) with grey laminate counter",
+      "image": "assets/objects/base-cupboard-run.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "bedside-table",
+      "name": "Bedside table",
+      "image": "assets/objects/bedside-table.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "cream-stove",
+      "name": "Old cream stove (cooker)",
+      "image": "assets/objects/cream-stove.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "enamel-sink-tap",
+      "name": "Enamel sink with tap, under a small window",
+      "image": "assets/objects/enamel-sink-tap.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "hall-table",
+      "name": "Hall table",
+      "image": "assets/objects/hall-table.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "low-game-table",
+      "name": "Low game table",
+      "image": "assets/objects/low-game-table.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "old-refrigerator",
+      "name": "Refrigerator, old rounded",
+      "image": "assets/objects/old-refrigerator.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "open-shelves-stoneware",
+      "name": "Open shelves with stoneware (plates, jars, jugs, bowls)",
+      "image": "assets/objects/open-shelves-stoneware.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "pine-dresser",
+      "name": "Small pine dresser",
+      "image": "assets/objects/pine-dresser.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "rocking-chair",
+      "name": "Two wooden rocking chairs on the porch",
+      "image": "assets/objects/rocking-chair.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    }
   ]
 }

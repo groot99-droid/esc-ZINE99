@@ -899,5 +899,84 @@
       "job_id": "0a2353bd-6393-4448-a394-1affeb53d9ac",
       "image": "assets/objects/crystal-cluster.jpg"
     }
+  ],
+  "dressing": [
+    {
+      "id": "book-shelf",
+      "name": "Book shelf with books",
+      "image": "assets/objects/book-shelf.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "culture-bench",
+      "name": "Benches with glass culture chambers holding glowing fungus",
+      "image": "assets/objects/culture-bench.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "emitter-crate",
+      "name": "Emitter crates (timber, stencilled)",
+      "image": "assets/objects/emitter-crate.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "hanging-bare-bulb",
+      "name": "Hanging bare bulb with cord",
+      "image": "assets/objects/hanging-bare-bulb.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "narrow-cot-linen",
+      "name": "Narrow cot with linen, bed head",
+      "image": "assets/objects/narrow-cot-linen.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "pit-prop-set",
+      "name": "Pit-props: timber posts and caps",
+      "image": "assets/objects/pit-prop-set.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "plain-crate",
+      "name": "Scattered crates",
+      "image": "assets/objects/plain-crate.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "radio-cabinet",
+      "name": "Radio cabinet or side bench",
+      "image": "assets/objects/radio-cabinet.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "red-indicator-light",
+      "name": "Red indicator lights",
+      "image": "assets/objects/red-indicator-light.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "vitrine-plinth-case",
+      "name": "Vitrine plinth and glass case",
+      "image": "assets/objects/vitrine-plinth-case.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "writing-desk-chair",
+      "name": "Writing desk and chair",
+      "image": "assets/objects/writing-desk-chair.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    }
   ]
 }

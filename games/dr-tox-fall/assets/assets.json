@@ -884,5 +884,49 @@
       "job_id": "e9cfff61-9469-4548-90af-ad976175c3bc",
       "image": "assets/objects/gala-lectern.jpg"
     }
+  ],
+  "dressing": [
+    {
+      "id": "annex-wall-monitor",
+      "name": "Annex wall monitor or screen for the file and the log",
+      "image": "assets/objects/annex-wall-monitor.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "banquet-chair",
+      "name": "Banquet chairs (slim, wooden, cushioned)",
+      "image": "assets/objects/banquet-chair.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "roof-turbine-vent",
+      "name": "Roof turbine vents and small chimney caps (round)",
+      "image": "assets/objects/roof-turbine-vent.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "sandbag-pile",
+      "name": "Sandbags",
+      "image": "assets/objects/sandbag-pile.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "steel-shelving-rack",
+      "name": "Steel shelving racks with binders, cardboard boxes, document boxes",
+      "image": "assets/objects/steel-shelving-rack.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "tube-light-bar",
+      "name": "Tube light bar (twin tube, bare, wired)",
+      "image": "assets/objects/tube-light-bar.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    }
   ]
 }

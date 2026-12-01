@@ -923,5 +923,21 @@
       "job_id": "d1e69374-a644-491a-b87b-bbf21b26946d",
       "image": "assets/objects/mossy-boulder.jpg"
     }
+  ],
+  "dressing": [
+    {
+      "id": "log-bench",
+      "name": "Log benches (7 m)",
+      "image": "assets/objects/log-bench.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "weapon-rack",
+      "name": "Weapon racks (3 m, silver)",
+      "image": "assets/objects/weapon-rack.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    }
   ]
 }

@@ -864,5 +864,84 @@
       "job_id": "6f8be89a-2b44-40c5-9ffc-6c1190d220bc",
       "image": "assets/objects/core-lamp.jpg"
     }
+  ],
+  "dressing": [
+    {
+      "id": "amber-lantern",
+      "name": "Amber lanterns",
+      "image": "assets/objects/amber-lantern.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "axial-fan-housing",
+      "name": "Axial fans in housings, big",
+      "image": "assets/objects/axial-fan-housing.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "bedside-patient-monitor",
+      "name": "Bedside patient monitors and infusion pumps (screens)",
+      "image": "assets/objects/bedside-patient-monitor.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "core-table",
+      "name": "Core table: plain steel frame, scarred wood top",
+      "image": "assets/objects/core-table.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "crt-monitor-cart",
+      "name": "CRT monitor on a steel cart",
+      "image": "assets/objects/crt-monitor-cart.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "long-wooden-bench",
+      "name": "Long wooden benches facing the lectern",
+      "image": "assets/objects/long-wooden-bench.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "service-door-steel",
+      "name": "Service door, steel, at -x",
+      "image": "assets/objects/service-door-steel.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "small-generator-amber-lamp",
+      "name": "Small generator with amber lamp",
+      "image": "assets/objects/small-generator-amber-lamp.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "steel-cell-door",
+      "name": "Steel cell doors, bolted, with a hatch",
+      "image": "assets/objects/steel-cell-door.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "tarp-tent",
+      "name": "Tarp tents",
+      "image": "assets/objects/tarp-tent.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    },
+    {
+      "id": "tract-booklet",
+      "name": "Stapled booklet (the tract) on the lectern",
+      "image": "assets/objects/tract-booklet.jpg",
+      "source": "realism list: reference image made with Flux schnell in ComfyUI for an image-to-3D model; the model is placed by the render-side dressing layer, not by a build file",
+      "ledger": "assets/models.json"
+    }
   ]
 }
